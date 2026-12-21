@@ -1,16 +1,35 @@
 {
-  "generatedAt": "2026-12-14T19:42:16Z",
-  "previousGeneratedAt": "2026-12-07T13:51:46Z",
+  "generatedAt": "2026-12-21T10:54:55Z",
+  "previousGeneratedAt": "2026-12-14T19:42:16Z",
   "orgs": [
     "YYC-Cube",
     "YanYuCloudCube"
   ],
-  "total": 125,
+  "total": 172,
   "byOrg": {
-    "YYC-Cube": 119,
+    "YYC-Cube": 166,
     "YanYuCloudCube": 6
   },
   "repos": [
+    {
+      "org": "YYC-Cube",
+      "name": "Family-AI-Chat",
+      "fullName": "YYC-Cube/Family-AI-Chat",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/Family-AI-Chat",
+      "stars": 0,
+      "forks": 0,
+      "language": "",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T05:03:09Z",
+      "pushedAt": "2026-12-17T05:03:11Z",
+      "updatedAt": "2026-12-17T05:03:11Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
     {
       "org": "YYC-Cube",
       "name": "NVIDIA-DGX-Workbench",
@@ -83,7 +102,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-11T04:50:31Z",
-      "pushedAt": "2026-12-07T13:51:47Z",
+      "pushedAt": "2026-12-14T19:42:17Z",
       "updatedAt": "2026-11-10T16:46:16Z",
       "defaultBranch": "main",
       "pages": {
@@ -114,6 +133,25 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-3D-Modeling-Website-With-Animation",
+      "fullName": "YYC-Cube/YYC3-3D-Modeling-Website-With-Animation",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-3D-Modeling-Website-With-Animation",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T09:40:54Z",
+      "pushedAt": "2026-12-17T09:44:46Z",
+      "updatedAt": "2026-12-17T17:36:30Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-Administration",
       "fullName": "YYC-Cube/YYC3-Administration",
       "description": "**YYC3-Administration**是一个基于 React + TypeScript + Vite 构建的现代化 **AI 营销自动化终端系统**，专为服务行业设计的企业级管理平台。  集成多模型 AI 能力、双主题引擎、全维度数据驾驶舱和开发者工作区，遵循 **五维驱动 · 五高五标五化** 架构理念。",
@@ -124,7 +162,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-02T22:21:44Z",
-      "pushedAt": "2026-12-10T19:09:38Z",
+      "pushedAt": "2026-12-14T23:54:42Z",
       "updatedAt": "2026-12-07T18:01:42Z",
       "defaultBranch": "main",
       "pages": {
@@ -146,7 +184,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-20T20:15:20Z",
-      "pushedAt": "2026-11-26T21:02:16Z",
+      "pushedAt": "2026-12-17T05:15:29Z",
       "updatedAt": "2026-11-20T01:56:25Z",
       "defaultBranch": "main",
       "pages": {
@@ -187,7 +225,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-07-24T06:00:18Z",
-      "pushedAt": "2026-12-07T07:58:00Z",
+      "pushedAt": "2026-12-17T14:58:33Z",
       "updatedAt": "2026-10-29T11:32:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -265,6 +303,25 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-AI-Baby-Application",
+      "fullName": "YYC-Cube/YYC3-AI-Baby-Application",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-AI-Baby-Application",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T04:24:58Z",
+      "pushedAt": "2026-12-17T14:10:44Z",
+      "updatedAt": "2026-12-17T14:08:50Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-AI-Call",
       "fullName": "YYC-Cube/YYC3-AI-Call",
       "description": "YYC³ AI Intelligent Calling 是一个企业级智能外呼系统，基于先进的人工智能技术和现代化的技术栈构建。系统采用 Next.js 15 全栈框架，集成 Zhipu AI（智谱AI）大模型，为教育机构、企业客服、医疗健康等行业提供高效、智能、安全的自动化呼叫解决方案。",
@@ -275,7 +332,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2025-10-25T21:54:20Z",
-      "pushedAt": "2026-12-14T01:17:11Z",
+      "pushedAt": "2026-12-21T01:16:14Z",
       "updatedAt": "2026-11-19T19:43:57Z",
       "defaultBranch": "main",
       "pages": {
@@ -404,7 +461,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-17T08:09:25Z",
-      "pushedAt": "2026-12-05T06:37:56Z",
+      "pushedAt": "2026-12-16T20:54:53Z",
       "updatedAt": "2026-11-17T10:27:58Z",
       "defaultBranch": "main",
       "pages": {
@@ -564,6 +621,63 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-AI-Music-Production-App",
+      "fullName": "YYC-Cube/YYC3-AI-Music-Production-App",
+      "description": "**YYC³ AI Music Production App**（包名 yyc3-music）是一套面向创作者的一站式 AI 音乐生产工作台。它把「灵感描述 → AI 作曲 → 人声录制 → 混音母带 → 作品管理」串成同一条链路，全部能力都在浏览器端完成，无需本地音频工程软件。",
+      "url": "https://github.com/YYC-Cube/YYC3-AI-Music-Production-App",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T08:41:37Z",
+      "pushedAt": "2026-12-21T01:14:59Z",
+      "updatedAt": "2026-12-18T09:09:13Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-AI-Music-Radio-App",
+      "fullName": "YYC-Cube/YYC3-AI-Music-Radio-App",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-AI-Music-Radio-App",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T08:01:32Z",
+      "pushedAt": "2026-12-18T20:11:55Z",
+      "updatedAt": "2026-12-17T17:36:35Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-AI-Music-Video-Creator",
+      "fullName": "YYC-Cube/YYC3-AI-Music-Video-Creator",
+      "description": "**YYC3-AI-Music-Video**是一个本地优先的 AI 音乐视频创作平台。你在浏览器中编排音频与画面参数，由本机 Celery Worker 驱动 ComfyUI 与 FFmpeg 完成渲染，最终导出节拍同步的 MP4。全部算力留在自有 GPU 上，无需云端额度、不上传素材、无内容审核排队。",
+      "url": "https://github.com/YYC-Cube/YYC3-AI-Music-Video-Creator",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T08:40:20Z",
+      "pushedAt": "2026-12-18T15:22:31Z",
+      "updatedAt": "2026-12-18T09:16:03Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-AI-PAI",
       "fullName": "YYC-Cube/YYC3-AI-PAI",
       "description": "YYC³ AI-PAI 是一款面向开发者的 **AI 驱动智能应用平台**，集成了代码编辑、AI 辅助、实时协作、性能监控、多主题系统等核心能力。采用 Next.js + React + shadcn/ui + Radix UI + pnpm 技术栈，提供赛博朋克与极简双主题体验。",
@@ -652,6 +766,44 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-Aural-3D-Music-Player",
+      "fullName": "YYC-Cube/YYC3-Aural-3D-Music-Player",
+      "description": "YYC³ Aural · 3D Music Player 是 YYC³（YanYuCloudCube™）旗下的沉浸式音乐播放器：以 3D 专辑封面轮播为核心交互，配合封面取色的环境光背景、实时可视化律动与完整播放器控制（播放/暂停/上下曲/进度/音量/静音/拖拽切换/键盘操作）",
+      "url": "https://github.com/YYC-Cube/YYC3-Aural-3D-Music-Player",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T07:20:17Z",
+      "pushedAt": "2026-12-18T01:02:35Z",
+      "updatedAt": "2026-12-18T01:13:29Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-AXIS-AI-Automation-App",
+      "fullName": "YYC-Cube/YYC3-AXIS-AI-Automation-App",
+      "description": "**YYC3-AXIS-AI-Automation-App** AXIS 是一个「智能自动化助手」移动端高保真交互原型（Simulation Mode），基于 React 19 + Vite 8 + Tailwind CSS 4 构建。拥有：完整任务流演示；AI 助手演示能力；语音交互原型；纯 SVG 动效orb；明确的仿真边界；设置中心：底部弹层（Sheet）式设置面板与语音偏好设置。",
+      "url": "https://github.com/YYC-Cube/YYC3-AXIS-AI-Automation-App",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:53:20Z",
+      "pushedAt": "2026-12-17T18:58:14Z",
+      "updatedAt": "2026-12-18T20:32:56Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-Baby-MoChen",
       "fullName": "YYC-Cube/YYC3-Baby-MoChen",
       "description": "**YanYuCloudCube-MoChen** 是一款面向家庭的婴幼儿成长记录应用：记录喂养、睡眠、护理、健康与成长数据，自动生成图表与统计，支持成长相册、家庭成员共享与多账号数据隔离。桌面端采用左侧导航，移动端采用底部五格标签栏，同一套代码同时产出**静态站**与**全栈站**两种形态。",
@@ -684,7 +836,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-18T15:58:32Z",
-      "pushedAt": "2026-12-06T20:07:22Z",
+      "pushedAt": "2026-12-20T20:06:13Z",
       "updatedAt": "2026-11-19T19:40:09Z",
       "defaultBranch": "main",
       "pages": {
@@ -740,6 +892,25 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-Bot-Showroom",
+      "fullName": "YYC-Cube/YYC3-Bot-Showroom",
+      "description": "**YYC3 Bot Showroom** GSBcoin · 是一个数字资产教育演示原型，包含桌面端营销站点与移动端「Bot Showroom」仪表盘，基于 React 19 + Vite 8 + Tailwind CSS 4。所有资产价格均为固定示例值，不接入真实行情、不执行交易。",
+      "url": "https://github.com/YYC-Cube/YYC3-Bot-Showroom",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:31:31Z",
+      "pushedAt": "2026-12-17T19:00:12Z",
+      "updatedAt": "2026-12-18T18:25:20Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-Brain-Compute-System",
       "fullName": "YYC-Cube/YYC3-Brain-Compute-System",
       "description": "YYC³ Brain Computer System 是一个基于 React 18 + Vite 6 + TypeScript + TailwindCSS 4 的本地闭环 DevOps 智能管理平台，覆盖设备管理、数据监控、操作审计、权限管理、AI决策、CLI终端等全链路 DevOps 能力。",
@@ -750,7 +921,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-04T13:32:12Z",
-      "pushedAt": "2026-12-13T08:49:18Z",
+      "pushedAt": "2026-12-20T23:34:41Z",
       "updatedAt": "2026-10-29T21:33:41Z",
       "defaultBranch": "main",
       "pages": {
@@ -758,6 +929,25 @@
         "status": null,
         "url": "https://brain.yyc3.vip/",
         "cname": "brain.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Buraco-Negro-OS",
+      "fullName": "YYC-Cube/YYC3-Buraco-Negro-OS",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Buraco-Negro-OS",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:14:26Z",
+      "pushedAt": "2026-12-18T00:35:10Z",
+      "updatedAt": "2026-12-18T08:42:55Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -854,7 +1044,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-03-26T10:52:40Z",
-      "pushedAt": "2026-12-10T06:22:54Z",
+      "pushedAt": "2026-12-14T21:14:12Z",
       "updatedAt": "2026-10-29T11:31:45Z",
       "defaultBranch": "main",
       "pages": {
@@ -917,7 +1107,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-19T20:20:58Z",
-      "pushedAt": "2026-12-13T20:03:48Z",
+      "pushedAt": "2026-12-21T06:16:21Z",
       "updatedAt": "2026-11-17T00:13:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -969,6 +1159,25 @@
         "status": null,
         "url": "https://clube.yyc3.top/",
         "cname": "clube.yyc3.top"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Coffee-Table-Book-Design-Template",
+      "fullName": "YYC-Cube/YYC3-Coffee-Table-Book-Design-Template",
+      "description": "**YYC3 Coffee Table Book Designer**是一个浏览器端「咖啡桌画册」排版设计器模板：拖拽式画布、页面/模板侧栏、属性面板与照片库，基于 React 19 + Vite 8 + Tailwind CSS 4 + Radix UI 组件套件。",
+      "url": "https://github.com/YYC-Cube/YYC3-Coffee-Table-Book-Design-Template",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T10:46:34Z",
+      "pushedAt": "2026-12-18T07:31:28Z",
+      "updatedAt": "2026-12-18T19:36:46Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1059,8 +1268,27 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-02T19:17:48Z",
-      "pushedAt": "2026-12-13T06:07:48Z",
+      "pushedAt": "2026-12-16T20:57:20Z",
       "updatedAt": "2026-11-08T18:53:20Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Connorsmash",
+      "fullName": "YYC-Cube/YYC3-Connorsmash",
+      "description": "**YYC3-Connorsmash** Rooftop Rumble（Knockout Arcade）是一款原创街机平台格斗游戏：可挑战 CPU，或与好友共享键盘双人对战。基于 React 19 + Vite 8 + Tailwind CSS 4，纯浏览器本地运行。Developed by YYC³ Team · YYC³ (YanYuCloudCube™).完整格斗引擎；8 位可选角色；3 个战斗场地；纯代码视觉；对局流程：暂停、重开、胜负结算与阵容锁定（Lineup）。",
+      "url": "https://github.com/YYC-Cube/YYC3-Connorsmash",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:53:56Z",
+      "pushedAt": "2026-12-17T21:37:54Z",
+      "updatedAt": "2026-12-18T20:57:22Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": false
@@ -1166,7 +1394,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:42:08Z",
-      "pushedAt": "2026-12-10T09:32:56Z",
+      "pushedAt": "2026-12-17T14:47:36Z",
       "updatedAt": "2026-10-29T15:48:23Z",
       "defaultBranch": "main",
       "pages": {
@@ -1185,7 +1413,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-15T00:14:33Z",
-      "pushedAt": "2026-12-12T04:10:37Z",
+      "pushedAt": "2026-12-17T04:10:23Z",
       "updatedAt": "2026-12-04T07:24:56Z",
       "defaultBranch": "main",
       "pages": {
@@ -1204,7 +1432,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-08T19:36:38Z",
-      "pushedAt": "2026-12-11T03:27:56Z",
+      "pushedAt": "2026-12-14T23:07:48Z",
       "updatedAt": "2026-11-08T21:56:13Z",
       "defaultBranch": "main",
       "pages": {
@@ -1212,6 +1440,25 @@
         "status": null,
         "url": "http://music.yyc3.fun/",
         "cname": "music.yyc3.fun"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Drama-Verse-Mobile",
+      "fullName": "YYC-Cube/YYC3-Drama-Verse-Mobile",
+      "description": "**YYC3-DramaVerse Moblie**是一个短剧流媒体 App 的移动端全流程 UI 原型：60+ 屏幕覆盖启动引导、登录注册、订阅支付、剧集浏览与播放、直播、下载、评论互动与全部异常/空状态，基于 React 18 + Vite 6 + Tailwind CSS 4 + Radix UI 组件套件。",
+      "url": "https://github.com/YYC-Cube/YYC3-Drama-Verse-Mobile",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T08:45:17Z",
+      "pushedAt": "2026-12-18T19:01:21Z",
+      "updatedAt": "2026-12-21T06:39:10Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1270,7 +1517,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-06-08T11:03:21Z",
-      "pushedAt": "2026-11-16T09:54:19Z",
+      "pushedAt": "2026-12-20T18:18:47Z",
       "updatedAt": "2026-10-29T11:35:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -1355,7 +1602,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-29T15:28:48Z",
-      "pushedAt": "2026-12-10T07:44:13Z",
+      "pushedAt": "2026-12-17T07:44:08Z",
       "updatedAt": "2026-11-23T16:22:05Z",
       "defaultBranch": "main",
       "pages": {
@@ -1374,7 +1621,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-08-19T20:14:40Z",
-      "pushedAt": "2026-12-14T01:28:38Z",
+      "pushedAt": "2026-12-21T01:25:35Z",
       "updatedAt": "2026-10-29T11:31:52Z",
       "defaultBranch": "main",
       "pages": {
@@ -1418,7 +1665,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-05-27T01:25:18Z",
-      "pushedAt": "2026-12-10T17:53:43Z",
+      "pushedAt": "2026-12-21T01:08:39Z",
       "updatedAt": "2026-10-29T21:35:45Z",
       "defaultBranch": "main",
       "pages": {
@@ -1440,7 +1687,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-03T01:45:27Z",
-      "pushedAt": "2026-12-13T19:05:02Z",
+      "pushedAt": "2026-12-20T19:05:27Z",
       "updatedAt": "2026-10-29T11:32:02Z",
       "defaultBranch": "main",
       "pages": {
@@ -1448,6 +1695,44 @@
         "status": null,
         "url": "https://trading.yyc3.vip/",
         "cname": "trading.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Fitfuel-Prototype",
+      "fullName": "YYC-Cube/YYC3-Fitfuel-Prototype",
+      "description": "**YYC3-Fitfuel-Prototype** Fitfuel 健身训练应用高保真原型：覆盖训练主页、训练预览与动作播放、间歇/休息、进度与计划、个人主页与人工升级等完整用户旅程。多场景训练主页：home-standard / home-gap / home-rest 三种首页状态，适配标准训练、碎片时间与休息日 训练执行闭环：训练预览 → 动作播放（exercise-player）→ 中场确认（mid-session）→ 训练完成（workout-complete）完整流程 时间检查与打断处理。",
+      "url": "https://github.com/YYC-Cube/YYC3-Fitfuel-Prototype",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:52:59Z",
+      "pushedAt": "2026-12-17T18:55:05Z",
+      "updatedAt": "2026-12-18T20:30:11Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Full-Screen-Design",
+      "fullName": "YYC-Cube/YYC3-Full-Screen-Design",
+      "description": "**YYC3-Full-Screen-Design** Dailytrack 学生学习任务追踪应用全屏高保真原型：从 splash / 登录注册到任务首页、添加任务、任务详情与个人主页的完整移动端旅程。8 个全屏页面：splash → login / register → home → tasks → add → details → profile 完整旅程； 学科任务管理；三级优先级； 任务 CRUD：内置任务表单（标题、学科、描述、截止日期、优先级），含到期日本地化展示（en-GB 格式）； 状态色彩系统；零依赖自绘图标；",
+      "url": "https://github.com/YYC-Cube/YYC3-Full-Screen-Design",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:34:05Z",
+      "pushedAt": "2026-12-17T18:59:18Z",
+      "updatedAt": "2026-12-18T20:39:31Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1474,6 +1759,63 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-FX-Halftone-With-Noise",
+      "fullName": "YYC-Cube/YYC3-FX-Halftone-With-Noise",
+      "description": "**YYC3-FX-Halftone-With-Noise**是基于 WebGL（three.js）的半调网点 + 噪声视觉效果生成器：实时调参预览，支持形状模式切换与 PNG / JPEG / SVG 多格式导出，并可生成 React / HTML 嵌入代码。",
+      "url": "https://github.com/YYC-Cube/YYC3-FX-Halftone-With-Noise",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T10:25:56Z",
+      "pushedAt": "2026-12-18T19:05:39Z",
+      "updatedAt": "2026-12-18T19:07:01Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Game-Online",
+      "fullName": "YYC-Cube/YYC3-Game-Online",
+      "description": "**YYC3-Game-Online** 游戏充值商店（Top-up Store）高保真原型：首页、游戏目录、游戏详情与结账四页流程，内置 Mobile Legends / Free Fire / PUBG Mobile / Valorant / Genshin Impact / Roblox 六款游戏的钻石/UC/VP 等充值套餐模拟下单。Developed by YYC³ Team · YYC³ (YanYuCloudCube™)：四页充值流程；六款游戏数据；印尼盾定价；结账表单；目录搜索与分类；零依赖自绘图标；",
+      "url": "https://github.com/YYC-Cube/YYC3-Game-Online",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:15:05Z",
+      "pushedAt": "2026-12-17T20:47:54Z",
+      "updatedAt": "2026-12-18T20:49:17Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Games-Social-Media-Hub",
+      "fullName": "YYC-Cube/YYC3-Games-Social-Media-Hub",
+      "description": "**YYC3-Games-Social-Media-Hub** Playroom — 游戏与社交聚合门户原型：数百款网页游戏（js13kGames 存档 + 官方热门游戏）的发现、搜索、分类与收藏管理，并集成 TikTok / Snapchat / YouTube 社交入口。Developed by YYC³ Team · YYC³ (YanYuCloudCube™)：三大视图导航； 智能分类；搜索与收藏；社交卡片；键盘快捷键与渐进加载：键盘 shortcut 导航支持，列表按 limit（默认 36）分页渐进展示。",
+      "url": "https://github.com/YYC-Cube/YYC3-Games-Social-Media-Hub",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:54:39Z",
+      "pushedAt": "2026-12-17T21:20:08Z",
+      "updatedAt": "2026-12-18T20:51:40Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-Growth-Guardian-System",
       "fullName": "YYC-Cube/YYC3-Growth-Guardian-System",
       "description": "YYC³智能插拔式移动AI系统是一个现代化的、可扩展的AI服务平台，采用微服务架构和容器化部署，提供：  - **智能拖拽AI组件** - 支持React DnD的可拖拽AI助手 - **事件驱动核心引擎** - 混合事件驱动和目标驱动架构 - **动态工具生态** - 自动工具发现与注册系统 - **RAG知识库** - 向量存储和检索增强生成 - **多模态交互** - 文本、语音、图像、文件全支持 - **微服务架构** - 完整的服务编排和API网关 - **实时学习系统** - 三层学习架构（行为、策略、知识）",
@@ -1493,9 +1835,28 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-GuoGao-Community",
+      "fullName": "YYC-Cube/YYC3-GuoGao-Community",
+      "description": "**YYC3-GuoGao-Community**国高 · 科研用户社区——让每一份反馈，推动产品进步。基于 Next.js 16 + Payload CMS 的科研用户反馈社区平台（Figma Make 导出工程），由 YYC³ Team · YYC³ (YanYuCloudCube™) 开发。",
+      "url": "https://github.com/YYC-Cube/YYC3-GuoGao-Community",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:19:13Z",
+      "pushedAt": "2026-12-17T23:23:39Z",
+      "updatedAt": "2026-12-17T23:40:03Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-HaiLan-Pro",
       "fullName": "YYC-Cube/YYC3-HaiLan-Pro",
-      "description": "海蓝 (HaiLan) · 私密健康管理 PWA · React 18.2 + Vite 6 + TypeScript + Tailwind 4 · 隐私优先架构",
+      "description": "**YYC3-HaiLan Pro** · 私密健康管理 PWA · React 18.2 + Vite 6 + TypeScript + Tailwind 4 · 隐私优先架构",
       "url": "https://github.com/YYC-Cube/YYC3-HaiLan-Pro",
       "stars": 0,
       "forks": 0,
@@ -1503,14 +1864,52 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-01-28T10:01:05Z",
-      "pushedAt": "2026-12-03T05:20:18Z",
-      "updatedAt": "2026-11-19T17:07:35Z",
+      "pushedAt": "2026-12-17T19:59:28Z",
+      "updatedAt": "2026-12-17T20:15:52Z",
       "defaultBranch": "main",
       "pages": {
         "enabled": true,
         "status": null,
         "url": "https://hailan.yyc3.top/",
         "cname": "hailan.yyc3.top"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-HaiLanPro",
+      "fullName": "YYC-Cube/YYC3-HaiLanPro",
+      "description": "**YYC3-HaiLan Pro**Privacy-first health management PWA prototype (HaiLan Pro) — React 18 · Vite · Tailwind CSS, browser-side AES-GCM encryption, ZK proofs & anonymous DID. Figma Make ready.",
+      "url": "https://github.com/YYC-Cube/YYC3-HaiLanPro",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T04:32:07Z",
+      "pushedAt": "2026-12-21T10:04:31Z",
+      "updatedAt": "2026-12-17T20:15:13Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Halftone-Image-Converter",
+      "fullName": "YYC-Cube/YYC3-Halftone-Image-Converter",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Halftone-Image-Converter",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:00:05Z",
+      "pushedAt": "2026-12-17T13:47:49Z",
+      "updatedAt": "2026-12-17T17:37:07Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1525,7 +1924,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-22T22:27:07Z",
-      "pushedAt": "2026-12-07T04:34:40Z",
+      "pushedAt": "2026-12-21T04:34:35Z",
       "updatedAt": "2026-11-11T08:17:50Z",
       "defaultBranch": "main",
       "pages": {
@@ -1533,6 +1932,44 @@
         "status": null,
         "url": "https://h-agent.yyc3.vip/",
         "cname": "h-agent.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-HITS-By-VK",
+      "fullName": "YYC-Cube/YYC3-HITS-By-VK",
+      "description": "**YYC3-HITS-By-VK**——浏览器端音乐视频剪辑工作台：三轨时间线（视频 / 文字 / 音频）、调色滤镜、淡入淡出与播放预览，基于 React 19 + Vite 8（Figma Make 导出工程），由 YYC³ Team · YYC³ (YanYuCloudCube™) 开发。三轨时间线：视频（visual）、文字（text）、音频（audio）三条轨道，剪辑（Clip）含起始时间、时长、偏移等属性。素材管理；媒体库（图片 / 视频 / 音频），内置示例素材；变换/调色；淡入淡出；播放器；画幅/导出；撤销 / 重做；AI 工具入口等面板；",
+      "url": "https://github.com/YYC-Cube/YYC3-HITS-By-VK",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T10:54:07Z",
+      "pushedAt": "2026-12-17T19:27:47Z",
+      "updatedAt": "2026-12-18T20:43:25Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-HR-Dashboard-Mobile-App",
+      "fullName": "YYC-Cube/YYC3-HR-Dashboard-Mobile-App",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-HR-Dashboard-Mobile-App",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T07:06:06Z",
+      "pushedAt": "2026-12-17T07:09:24Z",
+      "updatedAt": "2026-12-17T17:37:12Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1555,6 +1992,25 @@
         "status": null,
         "url": "https://i18n.yyc3.vip/",
         "cname": "i18n.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Immersive-Psychology-Experience",
+      "fullName": "YYC-Cube/YYC3-Immersive-Psychology-Experience",
+      "description": "**YYC3-Immersive-Psychology-Experience** — 沉浸式心理学研究提案体验；以滚动叙事 + 交互选择呈现「年轻人情绪智力与自我概念关系」研究提案，含 Canvas 粒子动画、里程碑研究与测量工具展示，基于 React 19 + Vite 8（Figma Make 导出工程，原作 Farahin Khatik · M.A. Psychology），由 YYC³ Team · YYC³ (YanYuCloudCube™) 开发维护。10 章节沉浸叙事；Canvas 粒子场；研究里程碑时间线；测量工具；交互选择；无障碍与节能等。",
+      "url": "https://github.com/YYC-Cube/YYC3-Immersive-Psychology-Experience",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:33:49Z",
+      "pushedAt": "2026-12-17T19:49:23Z",
+      "updatedAt": "2026-12-18T20:47:00Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1635,7 +2091,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-02-17T06:13:54Z",
-      "pushedAt": "2026-12-11T17:32:36Z",
+      "pushedAt": "2026-12-21T01:37:57Z",
       "updatedAt": "2026-10-29T11:33:11Z",
       "defaultBranch": "main",
       "pages": {
@@ -1643,6 +2099,101 @@
         "status": null,
         "url": "https://nexus.yyc3.vip/",
         "cname": "nexus.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-IPTV-App-Like-IBO-Player",
+      "fullName": "YYC-Cube/YYC3-IPTV-App-Like-IBO-Player",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-IPTV-App-Like-IBO-Player",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T07:20:41Z",
+      "pushedAt": "2026-12-17T07:22:14Z",
+      "updatedAt": "2026-12-17T17:37:16Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Jarvis-New-UI",
+      "fullName": "YYC-Cube/YYC3-Jarvis-New-UI",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Jarvis-New-UI",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T06:25:52Z",
+      "pushedAt": "2026-12-17T15:42:09Z",
+      "updatedAt": "2026-12-17T17:37:18Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-KanCade",
+      "fullName": "YYC-Cube/YYC3-KanCade",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-KanCade",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:16:31Z",
+      "pushedAt": "2026-12-18T08:50:40Z",
+      "updatedAt": "2026-12-17T17:37:21Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Karting-Game",
+      "fullName": "YYC-Cube/YYC3-Karting-Game",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Karting-Game",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:54:10Z",
+      "pushedAt": "2026-12-18T00:34:36Z",
+      "updatedAt": "2026-12-17T17:37:23Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Kinetic-Cylindrical-Gallery",
+      "fullName": "YYC-Cube/YYC3-Kinetic-Cylindrical-Gallery",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Kinetic-Cylindrical-Gallery",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T10:26:37Z",
+      "pushedAt": "2026-12-18T00:34:55Z",
+      "updatedAt": "2026-12-17T17:37:25Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1805,7 +2356,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-15T07:43:54Z",
-      "pushedAt": "2026-12-09T09:50:17Z",
+      "pushedAt": "2026-12-17T01:20:55Z",
       "updatedAt": "2026-10-29T11:32:48Z",
       "defaultBranch": "main",
       "pages": {
@@ -1813,6 +2364,25 @@
         "status": null,
         "url": "https://mh3.yyc3.top/",
         "cname": "mh3.yyc3.top"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Minecraft-TNT-Cannon",
+      "fullName": "YYC-Cube/YYC3-Minecraft-TNT-Cannon",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Minecraft-TNT-Cannon",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:54:55Z",
+      "pushedAt": "2026-12-18T00:34:41Z",
+      "updatedAt": "2026-12-17T17:37:27Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -1827,7 +2397,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-11T21:04:45Z",
-      "pushedAt": "2026-12-09T09:52:29Z",
+      "pushedAt": "2026-12-16T21:46:49Z",
       "updatedAt": "2026-10-30T11:48:49Z",
       "defaultBranch": "main",
       "pages": {
@@ -1883,6 +2453,44 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-Modern-HRMS-Attendance-Dashboard",
+      "fullName": "YYC-Cube/YYC3-Modern-HRMS-Attendance-Dashboard",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Modern-HRMS-Attendance-Dashboard",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T06:29:26Z",
+      "pushedAt": "2026-12-18T21:06:23Z",
+      "updatedAt": "2026-12-17T17:37:30Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Mood-Based-Music-Player",
+      "fullName": "YYC-Cube/YYC3-Mood-Based-Music-Player",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Mood-Based-Music-Player",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T08:42:15Z",
+      "pushedAt": "2026-12-18T00:35:06Z",
+      "updatedAt": "2026-12-17T17:37:32Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-MovAISys",
       "fullName": "YYC-Cube/YYC3-MovAISys",
       "description": "YYC³ MovAISys 是一个教科书级的企业级智能浮窗系统，采用现代化技术栈构建，提供完整的AI能力集成和交互体验!",
@@ -1902,6 +2510,25 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-Movie-Creator",
+      "fullName": "YYC-Cube/YYC3-Movie-Creator",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Movie-Creator",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:33:21Z",
+      "pushedAt": "2026-12-18T00:35:01Z",
+      "updatedAt": "2026-12-17T17:37:35Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-MusAI",
       "fullName": "YYC-Cube/YYC3-MusAI",
       "description": "**YYC3-MusAI是 YYC³ AI Family 项目中的智能音乐播放器，集成了先进的 AI 功能和现代化的用户体验。项目采用前后端分离架构，支持多种部署方式，提供完整的开发、测试、预发布和生产环境配置。",
@@ -1912,7 +2539,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-11-08T21:49:20Z",
-      "pushedAt": "2026-12-13T18:17:24Z",
+      "pushedAt": "2026-12-20T18:21:57Z",
       "updatedAt": "2026-11-09T21:03:04Z",
       "defaultBranch": "main",
       "pages": {
@@ -1964,6 +2591,47 @@
         "status": null,
         "url": "https://music.yyc3.top/",
         "cname": "music.yyc3.top"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Music-Player-APP",
+      "fullName": "YYC-Cube/YYC3-Music-Player-APP",
+      "description": "**YYC3-Music-Player-APP** AURA is free. There are no accounts, payments or tracking. It is yours: use it, change it, copy it, share it or build on it however you like, as if you made it yourself. The only request of the license is to keep the copyright notice in copies of the source.",
+      "url": "https://github.com/YYC-Cube/YYC3-Music-Player-APP",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T08:04:55Z",
+      "pushedAt": "2026-12-17T23:07:03Z",
+      "updatedAt": "2026-12-18T01:14:17Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-MusicPlayer",
+      "fullName": "YYC-Cube/YYC3-MusicPlayer",
+      "description": "YYC³ Sound Wave 是 YYC³（YanYuCloudCube™）音乐社区社区版前端 —— 一个以霓虹玻璃拟态（neon-glassmorphism）构建的沉浸式音乐播放器界面。",
+      "url": "https://github.com/YYC-Cube/YYC3-MusicPlayer",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T08:46:51Z",
+      "pushedAt": "2026-12-18T20:26:26Z",
+      "updatedAt": "2026-12-18T18:30:19Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": true,
+        "status": null,
+        "url": "https://yyc-cube.github.io/YYC3-MusicPlayer/",
+        "cname": ""
       }
     },
     {
@@ -2027,6 +2695,25 @@
         "status": null,
         "url": "https://claw.yyc3.vip/",
         "cname": "claw.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Neon-Cars-Racers",
+      "fullName": "YYC-Cube/YYC3-Neon-Cars-Racers",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Neon-Cars-Racers",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:55:15Z",
+      "pushedAt": "2026-12-18T00:35:07Z",
+      "updatedAt": "2026-12-17T17:37:43Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -2129,7 +2816,7 @@
       "archived": false,
       "private": false,
       "createdAt": "2026-10-21T19:32:05Z",
-      "pushedAt": "2026-12-03T02:56:52Z",
+      "pushedAt": "2026-12-16T21:05:07Z",
       "updatedAt": "2026-10-30T12:56:59Z",
       "defaultBranch": "br_3.22.0-ohos-1.0.4",
       "pages": {
@@ -2137,6 +2824,25 @@
         "status": null,
         "url": "https://yyc-cube.github.io/YYC3-OpenHarmony/",
         "cname": ""
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-ORBIT-FOUR",
+      "fullName": "YYC-Cube/YYC3-ORBIT-FOUR",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-ORBIT-FOUR",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:34:19Z",
+      "pushedAt": "2026-12-18T00:35:08Z",
+      "updatedAt": "2026-12-17T17:37:46Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
       }
     },
     {
@@ -2229,6 +2935,44 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-Plataforma-Miguel-Commerce-AI",
+      "fullName": "YYC-Cube/YYC3-Plataforma-Miguel-Commerce-AI",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Plataforma-Miguel-Commerce-AI",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:50:26Z",
+      "pushedAt": "2026-12-18T00:35:15Z",
+      "updatedAt": "2026-12-17T17:37:48Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Portafolio-Web",
+      "fullName": "YYC-Cube/YYC3-Portafolio-Web",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Portafolio-Web",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:53:35Z",
+      "pushedAt": "2026-12-18T00:35:15Z",
+      "updatedAt": "2026-12-17T17:37:50Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-PortAISys",
       "fullName": "YYC-Cube/YYC3-PortAISys",
       "description": "YYC³ PortAISys — 便携式智能AI系统：五维闭环架构 · 多模型 AI 智能体 · 插件化拖拽浮窗 · 企业级安全（Portable Intelligent AI System）",
@@ -2317,6 +3061,63 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-Resume-Portfolio",
+      "fullName": "YYC-Cube/YYC3-Resume-Portfolio",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Resume-Portfolio",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:18:03Z",
+      "pushedAt": "2026-12-18T00:34:56Z",
+      "updatedAt": "2026-12-17T17:37:53Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Riyaa-Sharma-Photography-Protfolio",
+      "fullName": "YYC-Cube/YYC3-Riyaa-Sharma-Photography-Protfolio",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Riyaa-Sharma-Photography-Protfolio",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:34:47Z",
+      "pushedAt": "2026-12-18T08:51:11Z",
+      "updatedAt": "2026-12-17T17:37:55Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-RuangIlkom-Community-Chat",
+      "fullName": "YYC-Cube/YYC3-RuangIlkom-Community-Chat",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-RuangIlkom-Community-Chat",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:50:54Z",
+      "pushedAt": "2026-12-18T00:35:19Z",
+      "updatedAt": "2026-12-17T17:37:57Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-Saas-Landing",
       "fullName": "YYC-Cube/YYC3-Saas-Landing",
       "description": "YYC³（YanYuCloudCube）是一个现代化的企业级 SaaS 平台，专注于为企业提供 AI 驱动的智能化业务管理解决方案。通过整合智能数据分析、AI 协作助手、智能客服和工作流自动化，帮助企业实现数字化转型与业务增长。",
@@ -2335,6 +3136,28 @@
         "status": null,
         "url": "https://saas.yyc3.vip/",
         "cname": "saas.yyc3.vip"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-SaaS-Website-Builder-Dashboard",
+      "fullName": "YYC-Cube/YYC3-SaaS-Website-Builder-Dashboard",
+      "description": "**YYC3-SaaS-Website-Builder-Dashboard**是面向代理机构与销售团队的 SaaS 网站搭建工作台（社区版）：按行业选择模板、配色主题、页面与功能，实时预览生成的站点效果，并即时计算报价、交付工期与项目阶段，用于生成方案与报价单。",
+      "url": "https://github.com/YYC-Cube/YYC3-SaaS-Website-Builder-Dashboard",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T06:23:54Z",
+      "pushedAt": "2026-12-20T18:04:02Z",
+      "updatedAt": "2026-12-18T18:33:31Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": true,
+        "status": null,
+        "url": "https://yyc-cube.github.io/YYC3-SaaS-Website-Builder-Dashboard/",
+        "cname": ""
       }
     },
     {
@@ -2503,6 +3326,44 @@
     },
     {
       "org": "YYC-Cube",
+      "name": "YYC3-Tarjeta-Musical",
+      "fullName": "YYC-Cube/YYC3-Tarjeta-Musical",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Tarjeta-Musical",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:38:00Z",
+      "pushedAt": "2026-12-18T08:52:00Z",
+      "updatedAt": "2026-12-17T17:38:07Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-TTS",
+      "fullName": "YYC-Cube/YYC3-TTS",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-TTS",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:13:48Z",
+      "pushedAt": "2026-12-18T08:51:45Z",
+      "updatedAt": "2026-12-17T17:38:04Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
       "name": "YYC3-UI-Design-System",
       "fullName": "YYC-Cube/YYC3-UI-Design-System",
       "description": "Three Theme System: Future (Futuristic Tech), Cyber (Cyberpunk), Business (Professional Business)",
@@ -2521,6 +3382,47 @@
         "status": null,
         "url": "https://design-ui.yyc3.top/",
         "cname": "design-ui.yyc3.top"
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Video-Editor-UI",
+      "fullName": "YYC-Cube/YYC3-Video-Editor-UI",
+      "description": "",
+      "url": "https://github.com/YYC-Cube/YYC3-Video-Editor-UI",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T11:01:18Z",
+      "pushedAt": "2026-12-18T18:36:19Z",
+      "updatedAt": "2026-12-17T17:38:10Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": false
+      }
+    },
+    {
+      "org": "YYC-Cube",
+      "name": "YYC3-Website-Builder-App",
+      "fullName": "YYC-Cube/YYC3-Website-Builder-App",
+      "description": "**YYC3-Website-Builder-App**是 YYC³ 智能应用链中的可视化网站构建应用：让用户以完全掌控的设计与功能，构建、定制并管理网站。内置区块化编辑器（导航 / Hero / 特性 / 评价 / 定价 / CTA / 联系表单 / 页脚等 13 类区块）、多页面管理、多端预览（桌面 / 平板 / 移动）、撤销重做与实时样式编辑。",
+      "url": "https://github.com/YYC-Cube/YYC3-Website-Builder-App",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "archived": false,
+      "private": false,
+      "createdAt": "2026-12-17T06:47:45Z",
+      "pushedAt": "2026-12-20T22:11:26Z",
+      "updatedAt": "2026-12-18T19:33:32Z",
+      "defaultBranch": "main",
+      "pages": {
+        "enabled": true,
+        "status": null,
+        "url": "https://yyc-cube.github.io/YYC3-Website-Builder-App/",
+        "cname": ""
       }
     },
     {
