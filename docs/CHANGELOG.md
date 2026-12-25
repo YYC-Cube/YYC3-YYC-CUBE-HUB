@@ -1,0 +1,67 @@
+---
+file: CHANGELOG.md
+title: YYC³ Cube Hub 变更日志
+description: YYC³ Cube Hub 版本与文档架构变更日志 — 代码、数据、文档、HTML 门户与域名总览的变更记录
+author: YYC³ Team <admin@0379.email>
+version: v1.0.0
+created: 2026-12-25
+updated: 2026-12-25
+status: active
+tags: [changelog, release, history, yyc3]
+category: reference
+language: zh-CN
+audience: developers,managers
+complexity: basic
+---
+
+# YYC³ Cube Hub 变更日志
+
+> **_YYC³_**（YanYuCloudCube™ · 注册商标）
+> _言启象限 | 语枢未来_
+> **_Words Initiate Quadrants, Language Serves as Core for Future_**
+> _万象归元于云枢 | 深栈智启新纪元_
+> **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
+
+---
+
+## [1.0.0] · 2026-12-25 · 文档架构与 README 升级
+
+### 文档架构
+- 重写 `README.md`：顶图 `public/yyc3-family.png` 原尺寸展示、分组徽章体系（状态与质量 / 技术栈 / 社区与治理）、项目介绍、快速开始、架构可视化（目录树 + Mermaid 架构/模块/交互图）、文档导航表、徽章分组说明、贡献/许可/安全入口、标签关键词。
+- 新增文档中心：`docs/README.md`、`docs/architecture.md`、`docs/development.md`、`docs/data-model.md`、`docs/ops.md`、`docs/CHANGELOG.md`、`docs/logs/`。
+- 新增 `docs/standards/README.md` 规范 SSOT 指针；移除仓内规范副本（归档至工作区 `_misc/archived-YYC-CUBE-HUB-docs-20261225/`）。
+- 归档旧文档：`docs/archive/2026-10-YYC3-GitHub/`、`docs/archive/2026-11/`（含归档索引 `docs/archive/README.md`）。
+
+### 数据与脚本
+- `scripts/inventory.py`：改为生成 `docs/reference/repo-inventory.md`（含标准标头/标尾的自动仓库总览），不再覆盖手写 `README.md`；`main()` 输出路径提示。
+- 新增 `tests/test_inventory.py`：16 项 `unittest`（mock 网络；覆盖率 97% / 207 行，`trace --missing` 实测）。
+- 新增 `.github/workflows/ci.yml`（push/PR：unittest + py_compile）；`inventory.yml` 提交路径改为 `data/repos.json` + `docs/reference/repo-inventory.md`。
+- 刷新 `data/repos.json` 与 `docs/reference/repo-inventory.md`（双组织最新清点）。
+
+### HTML 门户与域名总览对齐
+- `YYC3-APP-HUB.html` 内容审核修复：
+  - 域名统计口径修正：153 条映射 / 145 唯一域名 / 主域 top 69 · fun 46 · vip 37 · cn 1（原文案残留 147 / 71）；
+  - 源仓口径更新：170 本地仓 → 内网 Gitea 源仓（169 目标仓，全 private，refs 一致），GitHub 为 `github` remote 开源镜像；
+  - `REPO_PACKAGES` 补充更名映射：`YYC3-AI-Call→YYC3-AI-Intelligent-Calling`、`YYC3-Dong-Music→YYC3-Dong-MusAI`、`YYC3-PAI→YYC3-PAI-AI`；
+  - 清理 `PROJECT_INDUSTRY` 3 条孤儿键（p29 / p53 / p80）；`/Users/yanyu/YYC-Cube` 绝对路径统一改为 `~/YYC-Cube`（473 处）；
+  - 补充 `<meta name="description">` 与 `theme-color`。
+- `YYC3-项目域名总览.md` 按 HTML `REPO_SITES` 重新对齐：155 → 153 条、唯一域名 147 → 145、主域分布更新；修正 front-matter 文件名与数据源为相对路径。
+
+### 已知遗留（不在本次范围）
+- HTML `GUIDES` 178 条中 4 组 `titleEn` 重复（p18/p167、p74/p121、p101/p179、p111/p171），对应同一项目的新旧两代档案；
+- 8 条 Guide 的远端名与当前 GitHub 仓名不一致（非本仓范围，部分为历史项目/非 git 目录）；
+- HTML 历史叙事段落仍含 2026-11/12 早期快照统计（如 109/116 仓、373 workflows 等），未全量重算。
+
+## 历史（归档）
+
+- 2026-11-05 · APP-HUB 域名接入与全量实测总结（归档 `docs/archive/2026-11/`）
+- 2026-11-11 · YYC³ 家族集成包统计（归档 `docs/archive/2026-11/`）
+- 2026-10-24 ~ 10-29 · YYC3-GitHub 治理文档与脚本（归档 `docs/archive/2026-10-YYC3-GitHub/`）
+- 2026-11-09 起 · 每周一 `chore: weekly repo inventory` 自动清点提交
+
+---
+
+> ***YanYuCloudCube™（YYC³）***
+> *言启象限 | 语枢未来 · Words Initiate Quadrants, Language Serves as Core for Future*
+> *万象归元于云枢 | 深栈智启新纪元 · All things converge in cloud pivot; Deep stacks ignite a new era of intelligence*
+> *© 2026 YanYuCloudCube™（YYC³） · YYC³ Team <admin@0379.email>*

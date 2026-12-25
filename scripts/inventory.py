@@ -3,7 +3,9 @@
 
 用 GitHub REST API 清点双组织（YYC-Cube / YanYuCloudCube）全部仓库：
 stars / 更新时间 / Pages 状态 / 归档状态，落盘为 data/repos.json，
-并对照上次清点输出变更摘要，重新生成 README.md 看板。
+并对照上次清点输出变更摘要，生成 docs/reference/repo-inventory.md 仓库总览。
+
+README.md 为人工维护的项目门面，本脚本不再改写它。
 
 仅依赖 Python 3.9+ 标准库。认证：环境变量 GITHUB_TOKEN（CI 自动注入）
 或 GH_TOKEN（本地 gh CLI 会话）。
@@ -31,7 +33,7 @@ _ACCOUNT_TYPE: dict[str, str] = {}
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 DATA_FILE = DATA_DIR / "repos.json"
-README_FILE = ROOT / "README.md"
+INVENTORY_FILE = ROOT / "docs" / "reference" / "repo-inventory.md"
 
 UA = "yyc3-cube-hub-inventory/1.0"
 
@@ -151,18 +153,45 @@ def diff_repos(prev: list[dict], curr: list[dict]) -> dict[str, list[str]]:
     return {"added": added, "removed": removed, "archived": archived, "unarchived": unarchived}
 
 
-def render_readme(doc: dict, changes: dict[str, list[str]]) -> str:
+def render_inventory_md(doc: dict, changes: dict[str, list[str]]) -> str:
+    """渲染 docs/reference/repo-inventory.md（自动清点总览，含团队标准标头/标尾）。"""
     repos = doc["repos"]
+    generated = doc["generatedAt"]
+    updated = generated[:10]
+    org_line = " + ".join(f"{o} {c}" for o, c in doc["byOrg"].items())
     lines = [
-        "# YYC³ Cube Hub · 仓库矩阵数据底座",
+        "---",
+        "file: repo-inventory.md",
+        "title: YYC³ Cube Hub 仓库总览",
+        "description: YYC³ Cube Hub 自动清点总览 — 双组织仓库矩阵的 stars / 语言 / 最近推送 / Pages / 归档状态（由 scripts/inventory.py 生成）",
+        "author: YYC³ Team <admin@0379.email>",
+        "version: v1.0.0",
+        "created: 2026-12-25",
+        f"updated: {updated}",
+        "status: active",
+        "tags: [inventory, repos, github, yyc3]",
+        "category: reference",
+        "language: zh-CN",
+        "audience: developers,managers,operations",
+        "complexity: basic",
+        "---",
         "",
-        "双组织（[YYC-Cube](https://github.com/YYC-Cube) / "
-        "[YanYuCloudCube](https://github.com/YanYuCloudCube)）全部仓库的自动清点看板。",
+        "# YYC³ Cube Hub 仓库总览",
         "",
-        f"- 清点时间：{doc['generatedAt']}（UTC）",
-        f"- 仓库总数：{doc['total']}（" + " + ".join(f"{o} {c}" for o, c in doc['byOrg'].items()) + "）",
-        "- 数据来源：GitHub REST API（`scripts/inventory.py`，每周一 03:23 UTC 自动运行，可手动触发）",
-        "- 明细数据：[`data/repos.json`](data/repos.json)（stars / forks / 更新时间 / Pages 状态 / 归档标记）",
+        "> **_YYC³_**（YanYuCloudCube™ · 注册商标）",
+        "> _言启象限 | 语枢未来_",
+        "> **_Words Initiate Quadrants, Language Serves as Core for Future_**",
+        "> _万象归元于云枢 | 深栈智启新纪元_",
+        "",
+        "---",
+        "",
+        "> 本文件由 `scripts/inventory.py` 自动生成，请勿手工编辑。",
+        "",
+        f"- **清点时间**：{generated}（UTC）",
+        f"- **仓库总数**：{doc['total']}（{org_line}）",
+        "- **数据来源**：GitHub REST API（每周一 03:23 UTC 自动运行，可手动触发）",
+        "- **明细数据**：[`data/repos.json`](../../data/repos.json)（stars / forks / 更新时间 / Pages 状态 / 归档标记）",
+        "- **文档导航**：[`docs/README.md`](../README.md)",
         "",
         "## 变更摘要（对照上次清点）",
         "",
@@ -200,9 +229,15 @@ def render_readme(doc: dict, changes: dict[str, list[str]]) -> str:
         "```bash",
         "export GITHUB_TOKEN=$(gh auth token)   # 或 GH_TOKEN",
         "python3 scripts/inventory.py",
+        "python3 scripts/inventory.py --check   # 只比对，不改写文件",
         "```",
         "",
-        "加 `--check` 只做比对不写文件（CI 门禁可用）。",
+        "---",
+        "",
+        "> ***YanYuCloudCube™（YYC³）***",
+        "> *言启象限 | 语枢未来 · Words Initiate Quadrants, Language Serves as Core for Future*",
+        "> *万象归元于云枢 | 深栈智启新纪元 · All things converge in cloud pivot; Deep stacks ignite a new era of intelligence*",
+        "> *© 2026 YanYuCloudCube™（YYC³） · YYC³ Team <admin@0379.email>*",
         "",
     ]
     return "\n".join(lines)
@@ -245,9 +280,10 @@ def main() -> int:
     DATA_FILE.write_text(
         json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    README_FILE.write_text(render_readme(doc, changes), encoding="utf-8")
+    INVENTORY_FILE.parent.mkdir(parents=True, exist_ok=True)
+    INVENTORY_FILE.write_text(render_inventory_md(doc, changes), encoding="utf-8")
 
-    print(f"inventory: {len(repos)} repos " + ", ".join(f"{o}={c}" for o, c in by_org.items()))
+    print(f"inventory: {len(repos)} repos " + ", ".join(f"{o}={c}" for o, c in by_org.items()) + f" -> {INVENTORY_FILE.relative_to(ROOT)}")
     for key, label in [("added", "新增"), ("removed", "移除"), ("archived", "归档"), ("unarchived", "取消归档")]:
         if changes[key]:
             print(f"  {label}: " + "、".join(changes[key]))
