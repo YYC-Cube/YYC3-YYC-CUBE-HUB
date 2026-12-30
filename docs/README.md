@@ -57,7 +57,7 @@ flowchart LR
 
 | 资产 | 说明 |
 |---|---|
-| [仓库总览（自动生成）](reference/repo-inventory.md) | 双组织全量仓库清单（stars / 语言 / 最近推送 / Pages / 归档），由 `scripts/inventory.py` 每周一自动刷新 |
+| [仓库总览（自动生成）](reference/repo-inventory.md) | 双组织全量仓库清单（stars / 语言 / 最近推送 / Pages / 归档），由 `scripts/inventory.py` 生成（本地运行 → Gitea PR；`inventory.yml` 仅手动只读 `--check`） |
 | [YYC3-APP-HUB.html](../YYC3-APP-HUB.html) | 单文件交互式「项目全景分析中心」：178 份项目档案、149 项五维评分、154 条域名映射 |
 | [YYC3-项目域名总览.md](../YYC3-项目域名总览.md) | 由 `YYC3-APP-HUB.html` 的 `REPO_SITES` 导出的域名总览（154 条映射 / 146 唯一域名 / 4 主域） |
 | [data/repos.json](../data/repos.json) | 机器可读的仓库清点明细（JSON） |

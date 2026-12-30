@@ -80,7 +80,7 @@ python3 -m trace --count --missing --summary --coverdir=/tmp/yyc3-cube-hub-trace
 | 工作流 | 触发 | 作用 |
 |---|---|---|
 | `.github/workflows/ci.yml` | `push: main` / `pull_request` / 手动 | `unittest` 16 项 + `py_compile scripts/inventory.py` |
-| `.github/workflows/inventory.yml` | 每周一 03:23 UTC / 手动 | 清点双组织 → 提交 `data/repos.json` + `docs/reference/repo-inventory.md`（有变化时） |
+| `.github/workflows/inventory.yml` | 仅手动 `workflow_dispatch` | 运行 `inventory.py --check` 只读校验（不提交）；数据刷新=本地运行 → Gitea PR |
 
 CI 徽章链接见 [README.md](../README.md#徽章体系)。
 

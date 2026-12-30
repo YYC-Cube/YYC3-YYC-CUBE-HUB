@@ -1,16 +1,17 @@
-name: repo-inventory
+name: repo-inventory-check
 
+# 2026-12-30 协同对齐：Gitea 为唯一写入端、GitHub 为只读镜像（ff-only）。
+# 原每周一 cron 在 GitHub 侧直接 commit main 会与 Gitea 分叉（12-28 已发生一次非 ff，靠回拉收口）。
+# 现改为只读校验：仅手动触发时运行 inventory.py --check，比对双组织仓库与 data/repos.json 是否一致。
+# 数据刷新：本地 GITHUB_TOKEN=$(gh auth token) python3 scripts/inventory.py → Gitea 分支 + PR。
 on:
-  schedule:
-    # 每周一 03:23 UTC（周度清点，避开整点/半点拥塞）
-    - cron: "23 3 * * 1"
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  inventory:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,19 +20,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Inventory both orgs
+      - name: Check repo inventory (read-only)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/inventory.py
-
-      - name: Commit updates (if any)
-        run: |
-          if git diff --quiet -- data/repos.json docs/reference/repo-inventory.md; then
-            echo "inventory unchanged"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/repos.json docs/reference/repo-inventory.md
-          git commit -m "chore: weekly repo inventory $(date -u +%F)"
-          git push
+        run: python3 scripts/inventory.py --check

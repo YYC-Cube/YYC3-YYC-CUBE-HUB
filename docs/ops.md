@@ -39,7 +39,7 @@ complexity: intermediate
 
 | 任务 | 位置 | 频率 | 动作 |
 |---|---|---|---|
-| 仓库清点 | `.github/workflows/inventory.yml` | 每周一 03:23 UTC（可 `workflow_dispatch` 手动触发） | `scripts/inventory.py` → 提交 `data/repos.json` + `docs/reference/repo-inventory.md` |
+| 仓库清点（只读校验） | `.github/workflows/inventory.yml` | 仅 `workflow_dispatch` | `scripts/inventory.py --check` 只读比对；**不在 GitHub 侧提交**。数据刷新：本地 `GITHUB_TOKEN=$(gh auth token) python3 scripts/inventory.py` → Gitea 分支 + PR |
 | 质量门禁 | `.github/workflows/ci.yml` | `push: main` / `pull_request` / 手动 | `python3 -m unittest discover -s tests -v` + `py_compile` |
 | GitHub 镜像 | NAS cron `/home/YYC3/yyc3-github-mirror/mirror-main` | 每 10 分钟 | Gitea `main` → GitHub `main`（ff-only） |
 | NAS 备份 | `~/.yyc3/scripts/sync-cube-nas.sh`（本机） | 手动/按需 | GNU rsync → NAS 共享（`--delete` 需先 dry-run） |

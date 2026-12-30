@@ -106,7 +106,7 @@ flowchart LR
 | `YYC3-APP-HUB.html` | 单文件交互式项目全景分析中心（178 档案 / 149 评分 / 154 域名映射） |
 | `YYC3-项目域名总览.md` | 由 HTML `REPO_SITES` 导出的域名清单（154 条 / 146 唯一域名 / 4 主域） |
 | `.github/workflows/ci.yml` | push / PR 触发：`unittest` + `py_compile` |
-| `.github/workflows/inventory.yml` | 每周一 03:23 UTC 清点，自动提交 `data/repos.json` 与自动总览 |
+| `.github/workflows/inventory.yml` | 仅 `workflow_dispatch`：`inventory.py --check` 只读校验（不提交；数据刷新走本地 → Gitea PR） |
 | `docs/` | 架构 / 开发 / 数据 / 运维 / 参考 / 归档 / 日志 / 规范指针 |
 
 ## 4. 交互时序

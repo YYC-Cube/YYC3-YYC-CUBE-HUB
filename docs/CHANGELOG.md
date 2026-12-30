@@ -3,7 +3,7 @@ file: CHANGELOG.md
 title: YYC³ Cube Hub 变更日志
 description: YYC³ Cube Hub 版本与文档架构变更日志 — 代码、数据、文档、HTML 门户与域名总览的变更记录
 author: YYC³ Team <admin@0379.email>
-version: v1.1.0
+version: v1.2.0
 created: 2026-12-25
 updated: 2026-12-30
 status: active
@@ -23,6 +23,12 @@ complexity: basic
 > **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
 
 ---
+
+## [1.2.0] · 2026-12-30 · 清点工作流改只读（协同仓对齐续）
+
+- `.github/workflows/inventory.yml` 改为 `repo-inventory-check`：移除每周 cron 与 GitHub 侧自动 commit/push（原会在 GitHub main 直推造成与 Gitea 分叉，12-28 已发生一次非 ff）；保留 `workflow_dispatch`，只跑 `inventory.py --check` 只读校验。
+- 数据刷新口径改为：本地 `GITHUB_TOKEN=$(gh auth token) python3 scripts/inventory.py` → Gitea 分支 + PR（README / docs/ops.md / development.md / architecture.md / data-model.md / docs/README.md 同步）。
+- 备注（同日 12-30 待裁执行）：GitHub-only legacy 3 仓（`YYC3-HaiLan-Pro` / `YYC3-Intelligent-Education-Platform` / `YYC3-Team-Standards`）已归档；Gitea 仓名大小写对齐 3 仓（`YYC3-LeisureManage` / `YYC3-Family-AI-Agents` / `YYC3-Skills-Standard`）。
 
 ## [1.1.0] · 2026-12-30 · 协同仓对齐与文档同步（Gitea 源 / 文档权威改指）
 
