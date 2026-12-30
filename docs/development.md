@@ -40,10 +40,10 @@ complexity: basic
 | 远端 | 地址 | 说明 |
 |---|---|---|
 | 源仓（SSOT） | `http://192.168.3.45:8026/yyc3/YYC-CUBE-HUB.git` | 内网 NAS Gitea 源仓（`origin`） |
-| 开源镜像 | `https://github.com/YYC-Cube/YYC-CUBE-HUB.git` | GitHub 镜像（`github` remote）；由 NAS 定时任务仅同步 `main`（ff-only） |
+| 开源镜像 | `https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB.git` | GitHub 镜像（`github` remote）；由 NAS 定时任务仅同步 `main`（ff-only） |
 
 ```bash
-git clone https://github.com/YYC-Cube/YYC-CUBE-HUB.git
+git clone https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB.git
 cd YYC-CUBE-HUB
 ```
 
@@ -94,7 +94,7 @@ CI 徽章链接见 [README.md](../README.md#徽章体系)。
 | 全景门户数据 | `YYC3-APP-HUB.html`（数据块：`GUIDES` / `REPO_SITES` / `REPO_PACKAGES` / `PROJECT_INDUSTRY` 等；改完跑脚本校验语法） |
 | 域名总览 | 以 HTML `REPO_SITES` 为准同步 [YYC3-项目域名总览.md](../YYC3-项目域名总览.md) |
 | 旧文档 | 移入 `docs/archive/` 并在 [archive/README.md](archive/README.md) 登记 |
-| 团队规范 | 只改 SSOT `~/YYC-Cube/YYC3-团队通用-标准规范/`；本仓仅保留 [指针](standards/README.md) |
+| 团队规范 | 只改 SSOT `~/YYC-Cube/docs/`（26 目录，v1.0.5）；本仓仅保留 [指针](standards/README.md) |
 
 ## 7. 编码与提交规范
 

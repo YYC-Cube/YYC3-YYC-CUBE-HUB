@@ -97,8 +97,8 @@ complexity: intermediate
 
 | 文件 | 主键 / 口径 | 维护方式 |
 |---|---|---|
-| `YYC3-APP-HUB.html` → `REPO_SITES` | `titleEn` → 域名（153 条 / 145 唯一域名） | 人工维护，改后校验脚本语法 |
-| `YYC3-项目域名总览.md` | 同 `REPO_SITES` 派生 | 按 HTML 同步导出（2026-12-25 对齐为 153 条） |
+| `YYC3-APP-HUB.html` → `REPO_SITES` | `titleEn` → 域名（154 条 / 146 唯一域名） | 人工维护，改后校验脚本语法 |
+| `YYC3-项目域名总览.md` | 同 `REPO_SITES` 派生 | 按 HTML 同步导出（2026-12-25 对齐为 154 条） |
 | `data/repos.json` | `fullName` | 每周脚本自动刷新 |
 
 ---

@@ -58,15 +58,15 @@ flowchart LR
 | 资产 | 说明 |
 |---|---|
 | [仓库总览（自动生成）](reference/repo-inventory.md) | 双组织全量仓库清单（stars / 语言 / 最近推送 / Pages / 归档），由 `scripts/inventory.py` 每周一自动刷新 |
-| [YYC3-APP-HUB.html](../YYC3-APP-HUB.html) | 单文件交互式「项目全景分析中心」：178 份项目档案、149 项五维评分、153 条域名映射 |
-| [YYC3-项目域名总览.md](../YYC3-项目域名总览.md) | 由 `YYC3-APP-HUB.html` 的 `REPO_SITES` 导出的域名总览（153 条映射 / 145 唯一域名 / 4 主域） |
+| [YYC3-APP-HUB.html](../YYC3-APP-HUB.html) | 单文件交互式「项目全景分析中心」：178 份项目档案、149 项五维评分、154 条域名映射 |
+| [YYC3-项目域名总览.md](../YYC3-项目域名总览.md) | 由 `YYC3-APP-HUB.html` 的 `REPO_SITES` 导出的域名总览（154 条映射 / 146 唯一域名 / 4 主域） |
 | [data/repos.json](../data/repos.json) | 机器可读的仓库清点明细（JSON） |
 
 ## 🗄️ 治理与归档
 
 | 文档 | 说明 |
 |---|---|
-| [团队标准规范指针](standards/README.md) | 指向 `~/YYC-Cube/YYC3-团队通用-标准规范/`（SSOT v2.0.0）；**本仓不自备规范副本** |
+| [团队标准规范指针](standards/README.md) | 指向 `~/YYC-Cube/docs/`（SSOT 26 目录 / v1.0.5；Gitea `yyc3/YYC3-Team-Docs`）；**本仓不自备规范副本** |
 | [归档索引](archive/README.md) | 2026-10 / 2026-11 历史文档与脚本归档说明 |
 | [会话日志](logs/2026-12-25-文档架构与README升级-会话日志.md) | 2026-12-25 文档架构与 README 升级的完整变更与验证记录 |
 | [贡献指南](../CONTRIBUTING.md) · [行为准则](../CODE_OF_CONDUCT.md) · [安全政策](../SECURITY.md) · [许可证](../LICENSE) | 社区健康文件 |
@@ -81,7 +81,7 @@ flowchart LR
 
 ## 文档写作与校验
 
-- 文档统一采用团队标头（front-matter 固定 13 字段）与四行署名标尾，规范见 [团队标准规范指针](standards/README.md)（SSOT：`~/YYC-Cube/YYC3-团队通用-标准规范/YYC3-团队通用-标规文档/YYC3-团队通用-标头标尾.md`）。
+- 文档统一采用团队标头（front-matter 固定 13 字段）与四行署名标尾，规范见 [团队标准规范指针](standards/README.md)（SSOT：`~/YYC-Cube/docs/YYC3-团队通用-标规文档/YYC3-团队通用-标头标尾.md`）。
 - 相对链接必须指向仓库内真实存在的文件；锚点必须与目标标题一致。
 - 每次文档/代码变更在 [CHANGELOG.md](CHANGELOG.md) 记录一行；跨会话任务在 `docs/logs/` 留档。
 

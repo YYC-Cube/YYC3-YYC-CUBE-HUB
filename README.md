@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/YYC³-Family-00d4ff?style=flat-square" alt="YYC³ Family">
-  <img src="https://img.shields.io/github/license/YYC-Cube/YYC-CUBE-HUB?style=flat-square" alt="License">
-  <img src="https://img.shields.io/github/last-commit/YYC-Cube/YYC-CUBE-HUB?style=flat-square" alt="Last Commit">
-  <img src="https://img.shields.io/github/languages/top/YYC-Cube/YYC-CUBE-HUB?style=flat-square" alt="Language">
+  <img src="https://img.shields.io/github/license/YYC-Cube/YYC3-YYC-CUBE-HUB?style=flat-square" alt="License">
+  <img src="https://img.shields.io/github/last-commit/YYC-Cube/YYC3-YYC-CUBE-HUB?style=flat-square" alt="Last Commit">
+  <img src="https://img.shields.io/github/languages/top/YYC-Cube/YYC3-YYC-CUBE-HUB?style=flat-square" alt="Language">
   <img src="https://img.shields.io/badge/status-active-brightgreen?style=flat-square" alt="Status">
 </p>
 
@@ -50,21 +50,23 @@
 
 ## 项目介绍
 
-**YYC³ Cube Hub**（`YYC-CUBE-HUB`）是双组织（[YYC-Cube](https://github.com/YYC-Cube) / [YanYuCloudCube](https://github.com/YanYuCloudCube)）全部开源仓库的**自动清点看板**与**项目全景门户**：
+**YYC³ Cube Hub**（GitHub 仓名 `YYC3-YYC-CUBE-HUB`；Gitea 源仓名 `YYC-CUBE-HUB`）是双组织（[YYC-Cube](https://github.com/YYC-Cube) / [YanYuCloudCube](https://github.com/YanYuCloudCube)）全部开源仓库的**自动清点看板**与**项目全景门户**：
 
 - **数据底座**：基于 GitHub REST API 自动清点全部仓库（stars / forks / 语言 / 最近推送 / Pages 状态 / 归档状态），落盘 `data/repos.json`，每周检测新增 / 移除 / 归档 / 取消归档，并生成自动仓库总览；
-- **全景门户**：提供单文件自包含的 [`YYC3-APP-HUB.html`](YYC3-APP-HUB.html)（178 份项目档案 · 149 项五维评分 · 153 条域名映射 · 自动化运维蓝图）；
-- **域名资产**：[`YYC3-项目域名总览.md`](YYC3-项目域名总览.md) 与 HUB 的 `REPO_SITES` 保持一致（153 条映射 / 145 唯一域名 / 4 主域：`yyc3.top` 69 · `yyc3.fun` 46 · `yyc3.vip` 37 · `yyc3.cn` 1）；
+- **全景门户**：提供单文件自包含的 [`YYC3-APP-HUB.html`](YYC3-APP-HUB.html)（178 份项目档案 · 149 项五维评分 · 154 条域名映射 · 自动化运维蓝图）；
+- **域名资产**：[`YYC3-项目域名总览.md`](YYC3-项目域名总览.md) 与 HUB 的 `REPO_SITES` 保持一致（154 条映射 / 146 唯一域名 / 4 主域：`yyc3.top` 69 · `yyc3.fun` 47 · `yyc3.vip` 37 · `yyc3.cn` 1）；
 - **工程保障**：Python 标准库零依赖、SSRF 白名单、16 项单元测试（覆盖率 97%）、GitHub Actions CI 与每周定时清点。
 
-### 当前快照（2026-12-25）
+### 当前快照（数据 2026-12-28 清点 · 2026-12-30 复核）
 
 | 指标 | 值 |
 |---|---|
-| 清点时间 | `2026-12-25T07:11:00Z`（UTC） |
-| 仓库总数（公开口径） | **176**（YYC-Cube 170 + YanYuCloudCube 6） |
-| Pages 启用 | 157 |
-| 最近变更（对照上周） | 新增 7 · 移除 3 · 已归档 1 |
+| 清点时间 | `2026-12-28T11:56:00Z`（UTC，`data/repos.json`） |
+| 仓库总数（公开口径） | **177**（YYC-Cube 171 + YanYuCloudCube 6） |
+| Pages 启用 | 158 |
+| 已归档 | 8 |
+| 最近变更（对照上周） | 新增 1（`YYC3-Deckbeat`） |
+| 2026-12-30 复核 | GitHub 公开仓 **178**（YYC-Cube 172 + YanYuCloudCube 6）；3 仓已删（`YanYuCloud` / `YanYuCloudCube` / `YYC3-Claude-Code`）；GitHub 归档仓本地副本移 `_archive/cold/` |
 | 明细数据 | [`data/repos.json`](data/repos.json) |
 | 自动仓库总览 | [`docs/reference/repo-inventory.md`](docs/reference/repo-inventory.md) |
 
@@ -99,10 +101,10 @@ yyc3 yyc3-cube repo-inventory github-api dashboard python automation data-founda
 
 | 徽章 | 含义 | 链接 |
 |---|---|---|
-| [![CI](https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC-CUBE-HUB/ci.yml?style=flat-square&label=CI)](https://github.com/YYC-Cube/YYC-CUBE-HUB/actions/workflows/ci.yml) | 持续集成：单元测试 + 编译检查 | [ci.yml](.github/workflows/ci.yml) |
-| [![repo-inventory](https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC-CUBE-HUB/inventory.yml?style=flat-square&label=repo-inventory)](https://github.com/YYC-Cube/YYC-CUBE-HUB/actions/workflows/inventory.yml) | 每周仓库清点任务 | [inventory.yml](.github/workflows/inventory.yml) |
-| ![Version](https://img.shields.io/badge/version-v1.0.0-blue?style=flat-square) | 文档/仓库版本 | [CHANGELOG.md](docs/CHANGELOG.md) |
-| [![License](https://img.shields.io/github/license/YYC-Cube/YYC-CUBE-HUB?style=flat-square)](LICENSE) | 开源许可证（MIT） | [LICENSE](LICENSE) |
+| [![CI](https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-YYC-CUBE-HUB/ci.yml?style=flat-square&label=CI)](https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB/actions/workflows/ci.yml) | 持续集成：单元测试 + 编译检查 | [ci.yml](.github/workflows/ci.yml) |
+| [![repo-inventory](https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-YYC-CUBE-HUB/inventory.yml?style=flat-square&label=repo-inventory)](https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB/actions/workflows/inventory.yml) | 每周仓库清点任务 | [inventory.yml](.github/workflows/inventory.yml) |
+| ![Version](https://img.shields.io/badge/version-v1.1.0-blue?style=flat-square) | 文档/仓库版本 | [CHANGELOG.md](docs/CHANGELOG.md) |
+| [![License](https://img.shields.io/github/license/YYC-Cube/YYC3-YYC-CUBE-HUB?style=flat-square)](LICENSE) | 开源许可证（MIT） | [LICENSE](LICENSE) |
 | ![Coverage](https://img.shields.io/badge/coverage-97%25-brightgreen?style=flat-square) | `inventory.py` 行覆盖率（`trace --missing` 实测 207 行） | [测试与覆盖率](docs/development.md#4-测试与覆盖率) |
 | ![Docs](https://img.shields.io/badge/docs-100%25%20complete-brightgreen?style=flat-square) | 文档架构完善度（架构/开发/数据/运维/参考/归档/日志） | [文档导航](#文档导航) |
 | ![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square) | 仓库活跃状态 | [CHANGELOG.md](docs/CHANGELOG.md) |
@@ -147,8 +149,8 @@ yyc3 yyc3-cube repo-inventory github-api dashboard python automation data-founda
 YYC-CUBE-HUB/
 ├── 🏠 README.md                         # 项目门面（顶图 / 徽章 / 架构 / 文档导航）
 ├── 📜 LICENSE · CONTRIBUTING.md · SECURITY.md · CODE_OF_CONDUCT.md
-├── 🗺️ YYC3-APP-HUB.html                 # 单文件全景分析中心（178 档案 / 149 评分 / 153 域名映射）
-├── 🌐 YYC3-项目域名总览.md               # REPO_SITES 导出清单（153 条 / 145 唯一域名）
+├── 🗺️ YYC3-APP-HUB.html                 # 单文件全景分析中心（178 档案 / 149 评分 / 154 域名映射）
+├── 🌐 YYC3-项目域名总览.md               # REPO_SITES 导出清单（154 条 / 146 唯一域名）
 ├── 📊 data/
 │   └── repos.json                       # 清点明细（自动生成）
 ├── ⚙️ scripts/
@@ -176,7 +178,7 @@ YYC-CUBE-HUB/
 flowchart TB
   subgraph SRC["🌐 数据源"]
     GH["GitHub REST API<br/>YYC-Cube (个人) + YanYuCloudCube (组织)"]
-    ARCH["📚 项目档案 / 域名映射<br/>YYC3-APP-HUB.html · REPO_SITES 153 条"]
+    ARCH["📚 项目档案 / 域名映射<br/>YYC3-APP-HUB.html · REPO_SITES 154 条"]
   end
   subgraph AUTO["⚙️ 自动化层"]
     CI["GitHub Actions<br/>ci.yml · inventory.yml"]
@@ -281,9 +283,9 @@ sequenceDiagram
 | 🧑‍💻 | [docs/development.md](docs/development.md) | 环境、运行、测试、CI、调试 |
 | 🗃️ | [docs/data-model.md](docs/data-model.md) | `data/repos.json` 数据字典 |
 | 🚀 | [docs/ops.md](docs/ops.md) | 定时清点、镜像与运维排查 |
-| 📊 | [docs/reference/repo-inventory.md](docs/reference/repo-inventory.md) | 自动仓库总览（176 仓） |
+| 📊 | [docs/reference/repo-inventory.md](docs/reference/repo-inventory.md) | 自动仓库总览（177 仓，2026-12-28 清点） |
 | 🗺️ | [YYC3-APP-HUB.html](YYC3-APP-HUB.html) | 项目全景分析中心 |
-| 🌐 | [YYC3-项目域名总览.md](YYC3-项目域名总览.md) | 域名总览（153 条） |
+| 🌐 | [YYC3-项目域名总览.md](YYC3-项目域名总览.md) | 域名总览（154 条） |
 | 🗄️ | [docs/archive/README.md](docs/archive/README.md) | 旧文档归档索引 |
 | 📏 | [docs/standards/README.md](docs/standards/README.md) | 团队标准规范 SSOT 指针 |
 | 📝 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | 变更日志 |
@@ -304,12 +306,12 @@ sequenceDiagram
 
 | 远端 | 地址 | 说明 |
 |---|---|---|
-| 开源镜像 | `https://github.com/YYC-Cube/YYC-CUBE-HUB.git` | GitHub |
+| 开源镜像 | `https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB.git` | GitHub |
 | 源仓（SSOT） | `http://192.168.3.45:8026/yyc3/YYC-CUBE-HUB.git` | 内网 NAS Gitea（private） |
 
 ```bash
-git clone https://github.com/YYC-Cube/YYC-CUBE-HUB.git
-cd YYC-CUBE-HUB
+git clone https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB.git
+cd YYC3-YYC-CUBE-HUB
 ```
 
 ### 运行
@@ -351,9 +353,9 @@ open YYC3-APP-HUB.html   # macOS；或直接用浏览器打开
 | [docs/data-model.md](docs/data-model.md) | `data/repos.json` 字段字典、差分规则与 `--check` 口径 |
 | [docs/ops.md](docs/ops.md) | 定时清点、CI 工作流、Gitea 源仓 → GitHub 镜像、徽章与排查 |
 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | 版本与文档架构变更日志 |
-| [docs/reference/repo-inventory.md](docs/reference/repo-inventory.md) | 自动仓库总览（176 仓，2026-12-25 清点） |
-| [YYC3-APP-HUB.html](YYC3-APP-HUB.html) | 项目全景分析中心（178 档案 / 149 评分 / 153 域名映射） |
-| [YYC3-项目域名总览.md](YYC3-项目域名总览.md) | 项目域名总览（153 条映射 / 145 唯一域名） |
+| [docs/reference/repo-inventory.md](docs/reference/repo-inventory.md) | 自动仓库总览（177 仓，2026-12-28 清点） |
+| [YYC3-APP-HUB.html](YYC3-APP-HUB.html) | 项目全景分析中心（178 档案 / 149 评分 / 154 域名映射） |
+| [YYC3-项目域名总览.md](YYC3-项目域名总览.md) | 项目域名总览（154 条映射 / 146 唯一域名） |
 | [docs/archive/README.md](docs/archive/README.md) | 2026-10 / 2026-11 旧文档归档索引 |
 | [docs/standards/README.md](docs/standards/README.md) | 团队标准规范 SSOT 指针（本仓不自备副本） |
 | [docs/logs/2026-12-25-文档架构与README升级-会话日志.md](docs/logs/2026-12-25-文档架构与README升级-会话日志.md) | 本次文档升级的会话留档 |

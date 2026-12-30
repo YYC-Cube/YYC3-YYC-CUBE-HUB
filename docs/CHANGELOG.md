@@ -3,9 +3,9 @@ file: CHANGELOG.md
 title: YYC³ Cube Hub 变更日志
 description: YYC³ Cube Hub 版本与文档架构变更日志 — 代码、数据、文档、HTML 门户与域名总览的变更记录
 author: YYC³ Team <admin@0379.email>
-version: v1.0.0
+version: v1.1.0
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-30
 status: active
 tags: [changelog, release, history, yyc3]
 category: reference
@@ -23,6 +23,17 @@ complexity: basic
 > **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
 
 ---
+
+## [1.1.0] · 2026-12-30 · 协同仓对齐与文档同步（Gitea 源 / 文档权威改指）
+
+### 文档与数据
+- `YYC3-APP-HUB.html` 与 `YYC3-项目域名总览.md` 随 docs/ 权威副本同步：修正 4 处旧 `personal/` 路径、5 处 GitHub 归档仓路径（→ `_archive/cold/`）与 1 处旧 API-Console 嵌套路径；`REPO_PATH` 缺路径补正（Open-Repository-APP / apps/comic / _archive 等）；域名总览 v1.0.2（154 条 / 146 唯一域，`yyc3.fun` 47）。
+- `docs/standards/README.md` 指针更新：SSOT → `~/YYC-Cube/docs/`（26 目录，v1.0.5；Gitea `yyc3/YYC3-Team-Docs`，不入 GitHub 镜像）；旧 v2.0.0 / GitHub `YYC3-Team-Standards` 口径作废。
+- 数字口径：153→154 条映射 / 145→146 唯一域（`yyc3.fun` 46→47）；仓库快照对齐 2026-12-28 清点（177）。
+
+### 命名与远程
+- GitHub 仓已更名 `YYC-Cube/YYC3-YYC-CUBE-HUB`：README 徽章/链接与 docs 全部对齐新名；NAS `repo-map.tsv` 目标同步新名。
+- 仓库对齐：GitHub 已删/归档仓不建 Gitea（10 个冗余 Gitea 仓已备份后移除）；GitHub 归档仓本地副本移 `_archive/cold/`（6 仓）。
 
 ## [1.0.0] · 2026-12-25 · 文档架构与 README 升级
 

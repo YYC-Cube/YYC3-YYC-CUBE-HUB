@@ -38,7 +38,7 @@ YYC³ Cube Hub 是双组织（[YYC-Cube](https://github.com/YYC-Cube) / [YanYuCl
 flowchart TB
   subgraph SRC["🌐 数据源"]
     GH["GitHub REST API<br/>YYC-Cube (个人) + YanYuCloudCube (组织)"]
-    ARCH["📚 项目档案 / 域名映射<br/>YYC3-APP-HUB.html · REPO_SITES 153 条"]
+    ARCH["📚 项目档案 / 域名映射<br/>YYC3-APP-HUB.html · REPO_SITES 154 条"]
   end
   subgraph AUTO["⚙️ 自动化层"]
     CI["GitHub Actions<br/>ci.yml · inventory.yml"]
@@ -103,8 +103,8 @@ flowchart LR
 | `tests/test_inventory.py` | `unittest` 单元测试（URL 白名单、分页解析、差分、渲染、网络 mock、main 流程） |
 | `data/repos.json` | 机器可读清点结果（顶层元信息 + `repos[]` 明细） |
 | `docs/reference/repo-inventory.md` | 自动生成的仓库总览（含变更摘要、统计表、复现命令） |
-| `YYC3-APP-HUB.html` | 单文件交互式项目全景分析中心（178 档案 / 149 评分 / 153 域名映射） |
-| `YYC3-项目域名总览.md` | 由 HTML `REPO_SITES` 导出的域名清单（153 条 / 145 唯一域名 / 4 主域） |
+| `YYC3-APP-HUB.html` | 单文件交互式项目全景分析中心（178 档案 / 149 评分 / 154 域名映射） |
+| `YYC3-项目域名总览.md` | 由 HTML `REPO_SITES` 导出的域名清单（154 条 / 146 唯一域名 / 4 主域） |
 | `.github/workflows/ci.yml` | push / PR 触发：`unittest` + `py_compile` |
 | `.github/workflows/inventory.yml` | 每周一 03:23 UTC 清点，自动提交 `data/repos.json` 与自动总览 |
 | `docs/` | 架构 / 开发 / 数据 / 运维 / 参考 / 归档 / 日志 / 规范指针 |

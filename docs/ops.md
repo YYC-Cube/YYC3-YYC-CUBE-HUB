@@ -29,7 +29,7 @@ complexity: intermediate
 | 角色 | 地址 | 说明 |
 |---|---|---|
 | **源仓（SSOT）** | `http://192.168.3.45:8026/yyc3/YYC-CUBE-HUB.git`（NAS Gitea，private） | 本机 `origin`；所有提交先进此仓 |
-| **开源镜像** | `https://github.com/YYC-Cube/YYC-CUBE-HUB` | 本机 `github` remote；由 NAS 定时任务同步 `main` |
+| **开源镜像** | `https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB` | 本机 `github` remote；由 NAS 定时任务同步 `main` |
 | 备份 | NAS 共享 `/Volume3/YYC3-YYC-Cube-Gitea-Sync` | 含 `.git` 的全量文件级备份 |
 
 - **镜像策略**：NAS cron `/home/YYC3/yyc3-github-mirror/mirror-main`（每 10 分钟）只对 `main` 做 **ff-only** 推送（不 force、不删分支、不推 tag）；分叉/落后只记日志不覆盖。

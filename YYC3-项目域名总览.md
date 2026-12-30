@@ -1,11 +1,11 @@
 ---
 file: YYC3-项目域名总览.md
-title: YYC³ 项目域名总览（2026-12-25 对齐）
-description: 基于 YYC3-APP-HUB.html 的 REPO_SITES 映射导出的全部项目域名总览（153 条映射 / 145 唯一域名）
+title: YYC³ 项目域名总览（2026-12-30 复核）
+description: 基于 YYC3-APP-HUB.html 的 REPO_SITES 映射导出的全部项目域名总览（154 条 / 146 唯一域）
 author: YYC³ Team <admin@0379.email>
-version: v1.1.0
+version: v1.0.2
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-30
 status: active
 tags: [domain, projects, hub, inventory, yyc3]
 category: reference
@@ -14,7 +14,7 @@ audience: developers,managers,operations
 complexity: basic
 ---
 
-# YYC³ 项目域名总览（2026-12-25 对齐）
+# YYC³ 项目域名总览（2026-12-24）
 
 > **_YYC³_**（YanYuCloudCube™ · 注册商标）
 > _言启象限 | 语枢未来_
@@ -22,29 +22,30 @@ complexity: basic
 > _万象归元于云枢 | 深栈智启新纪元_
 > **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
 
----
-
 ## 1. 说明
 
-- **数据来源**：[`YYC3-APP-HUB.html`](./YYC3-APP-HUB.html) 的 `REPO_SITES` 映射（同仓根目录，单文件自包含）。
-- **对齐口径**：2026-12-25 按当前 HUB 的 `REPO_SITES` 重新导出，与 HUB 一致（153 条映射 / 145 唯一域名）；2026-12-24 版遗留的 2 条孤儿条目（`YYC3-Customer-Care-Cente`、`YYC3-Intelligent-Education-Platform`）已在 HUB 清理，本清单同步移除。
+- **数据来源**：`/Users/yanyu/YYC-Cube/docs/YYC3-APP-HUB.html` 的 `REPO_SITES` 映射（docs/ 权威副本；原根路径已随 2026-12-30 根清理移 `_archive/residue/`）。
 - **统计口径**：按 `REPO_SITES` 条目逐条导出（同一域名映射多个项目时保留多条）。
+- **生成日期**：2026-12-24。
+- **更新记录**：
+  - 2026-12-30（v1.0.2）——来源路径随根清理改指 `docs/YYC3-APP-HUB.html`；复核 `REPO_SITES` 仍 **154 条映射 / 146 唯一域**（无增删）；同步说明：`YanYuCloud` / `YanYuCloudCube` / `YYC3-Claude-Code` 已删（Gitea 同名仓已清），GitHub 归档仓本地副本已移 `_archive/cold/`（域名登记保留为历史档案）。
+  - 2026-12-28（v1.0.1）——与 HUB `REPO_SITES` 全量同步：新增 `YYC3-Deckbeat` → `deckbeat.yyc3.fun`（apps/media 新建仓 · `public/CNAME` 实证）；移除 2 条孤儿条目（`YYC3-Customer-Care-Cente` / `YYC3-Intelligent-Education-Platform`，2026-12-28 已从 HUB `REPO_SITES` 清理，见 HUB 落地计划 4.1）。
 
 ## 2. 统计摘要
 
 | 指标 | 数值 |
 | --- | --- |
-| 项目域名映射条目 | 153 |
-| 去重后唯一域名 | 145 |
+| 项目域名映射条目 | 154 |
+| 去重后唯一域名 | 146 |
 | 主域名种类 | 4 |
 | 共享同一域名的项目组 | 8 |
 
 ### 主域分布
 
 | 主域名 | 映射条目数 |
-| --- | ---: |
+| --- | --- |
 | `yyc3.top` | 69 |
-| `yyc3.fun` | 46 |
+| `yyc3.fun` | 47 |
 | `yyc3.vip` | 37 |
 | `yyc3.cn` | 1 |
 
@@ -124,7 +125,7 @@ complexity: basic
 | 68 | Borderless Holographic AI Nexus | `YYC3-Borderless-Holographic-AI-Nexus` | `zero.yyc3.top` | AI 应用 |
 | 69 | YYC³ NovaMind | `YYC3-Novamind` | `zy.yyc3.top` | AI 应用 |
 
-### 3.2 `yyc3.fun`（46 条）
+### 3.2 `yyc3.fun`（47 条）
 
 | 序号 | 项目名称 | 项目标识（titleEn） | 域名 | 分类 |
 | ---: | --- | --- | --- | --- |
@@ -137,91 +138,92 @@ complexity: basic
 | 76 | Buraco-Negro-OS | `YYC3-Buraco-Negro-OS` | `buraco.yyc3.fun` | 开发模板 |
 | 77 | Coffee-Table-Book-Design-Template | `YYC3-Coffee-Table-Book-Design-Template` | `coffee-book.yyc3.fun` | 开发模板 |
 | 78 | Connorsmash | `YYC3-Connorsmash` | `connorsmash.yyc3.fun` | 开发模板 |
-| 79 | Drama-Verse-Mobile | `YYC3-Drama-Verse-Mobile` | `drama-verse.yyc3.fun` | 开发模板 |
-| 80 | Dynasty | `YYC3-Dynasty` | `dynasty.yyc3.fun` | 业务系统 |
-| 81 | Fitfuel-Prototype | `YYC3-Fitfuel-Prototype` | `fitfuel.yyc3.fun` | 开发模板 |
-| 82 | Full-Screen-Design | `YYC3-Full-Screen-Design` | `fullscreen.yyc3.fun` | 开发模板 |
-| 83 | FX-Halftone-With-Noise | `YYC3-FX-Halftone-With-Noise` | `fx-halftone.yyc3.fun` | 开发模板 |
-| 84 | Game-Online | `YYC3-Game-Online` | `game-online.yyc3.fun` | 开发模板 |
-| 85 | Games-Social-Media-Hub | `YYC3-Games-Social-Media-Hub` | `games-hub.yyc3.fun` | 开发模板 |
-| 86 | GuoGao-Community | `YYC3-GuoGao-Community` | `guogao.yyc3.fun` | 开发模板 |
-| 87 | Halftone-Image-Converter | `YYC3-Halftone-Image-Converter` | `halftone.yyc3.fun` | 开发模板 |
-| 88 | HITS-By-VK | `YYC3-HITS-By-VK` | `hits.yyc3.fun` | 开发模板 |
-| 89 | HR-Dashboard-Mobile-App | `YYC3-HR-Dashboard-Mobile-App` | `hr-dashboard.yyc3.fun` | 开发模板 |
-| 90 | Modern-HRMS-Attendance-Dashboard | `YYC3-Modern-HRMS-Attendance-Dashboard` | `hrms.yyc3.fun` | 开发模板 |
-| 91 | IPTV-App-Like-IBO-Player | `YYC3-IPTV-App-Like-IBO-Player` | `iptv.yyc3.fun` | 开发模板 |
-| 92 | Jarvis-New-UI | `YYC3-Jarvis-New-UI` | `jarvis.yyc3.fun` | 开发模板 |
-| 93 | KanCade | `YYC3-KanCade` | `kancade.yyc3.fun` | 开发模板 |
-| 94 | Karting-Game | `YYC3-Karting-Game` | `karting.yyc3.fun` | 开发模板 |
-| 95 | Kinetic-Cylindrical-Gallery | `YYC3-Kinetic-Cylindrical-Gallery` | `kinetic-gallery.yyc3.fun` | 开发模板 |
-| 96 | Plataforma-Miguel-Commerce-AI | `YYC3-Plataforma-Miguel-Commerce-AI` | `miguel-commerce.yyc3.fun` | 开发模板 |
-| 97 | Mood-Based-Music-Player | `YYC3-Mood-Based-Music-Player` | `mood-music.yyc3.fun` | 开发模板 |
-| 98 | Movie-Creator | `YYC3-Movie-Creator` | `movie-creator.yyc3.fun` | 开发模板 |
-| 99 | AI-Music-Radio-App | `YYC3-AI-Music-Radio-App` | `music-radio.yyc3.fun` | 开发模板 |
-| 100 | AI-Music-Video-Creator | `YYC3-AI-Music-Video-Creator` | `music-video.yyc3.fun` | 开发模板 |
-| 101 | Dong-Music | `YYC3-Dong-Music` | `music.yyc3.fun` | AI 应用 |
-| 102 | Neon-Cars-Racers | `YYC3-Neon-Cars-Racers` | `neon-racers.yyc3.fun` | 开发模板 |
-| 103 | ORBIT-FOUR | `YYC3-ORBIT-FOUR` | `orbit-four.yyc3.fun` | 开发模板 |
-| 104 | Portafolio-Web | `YYC3-Portafolio-Web` | `portafolio.yyc3.fun` | 开发模板 |
-| 105 | Immersive-Psychology-Experience | `YYC3-Immersive-Psychology-Experience` | `psychology.yyc3.fun` | 开发模板 |
-| 106 | Resume-Portfolio | `YYC3-Resume-Portfolio` | `resume.yyc3.fun` | 开发模板 |
-| 107 | Riyaa-Sharma-Photography-Protfolio | `YYC3-Riyaa-Sharma-Photography-Protfolio` | `riyaa-photo.yyc3.fun` | 开发模板 |
-| 108 | RuangIlkom-Community-Chat | `YYC3-RuangIlkom-Community-Chat` | `ruangilkom.yyc3.fun` | 开发模板 |
-| 109 | SaaS-Website-Builder-Dashboard | `YYC3-SaaS-Website-Builder-Dashboard` | `saas-builder.yyc3.fun` | 开发模板 |
-| 110 | Sound-Wave | `YYC3-Sound-Wave` | `soundwave.yyc3.fun` | 开发模板 |
-| 111 | Tarjeta-Musical | `YYC3-Tarjeta-Musical` | `tarjeta-musical.yyc3.fun` | 开发模板 |
-| 112 | Minecraft-TNT-Cannon | `YYC3-Minecraft-TNT-Cannon` | `tnt-cannon.yyc3.fun` | 开发模板 |
-| 113 | TTS | `YYC3-TTS` | `tts.yyc3.fun` | 开发模板 |
-| 114 | Video-Editor-UI | `YYC3-Video-Editor-UI` | `video-editor.yyc3.fun` | 开发模板 |
-| 115 | Website-Builder-App | `YYC3-Website-Builder-App` | `website-builder.yyc3.fun` | 开发模板 |
+| 79 | Deckbeat 音乐播放器 | `YYC3-Deckbeat` | `deckbeat.yyc3.fun` | AI 应用 |
+| 80 | Drama-Verse-Mobile | `YYC3-Drama-Verse-Mobile` | `drama-verse.yyc3.fun` | 开发模板 |
+| 81 | Dynasty | `YYC3-Dynasty` | `dynasty.yyc3.fun` | 业务系统 |
+| 82 | Fitfuel-Prototype | `YYC3-Fitfuel-Prototype` | `fitfuel.yyc3.fun` | 开发模板 |
+| 83 | Full-Screen-Design | `YYC3-Full-Screen-Design` | `fullscreen.yyc3.fun` | 开发模板 |
+| 84 | FX-Halftone-With-Noise | `YYC3-FX-Halftone-With-Noise` | `fx-halftone.yyc3.fun` | 开发模板 |
+| 85 | Game-Online | `YYC3-Game-Online` | `game-online.yyc3.fun` | 开发模板 |
+| 86 | Games-Social-Media-Hub | `YYC3-Games-Social-Media-Hub` | `games-hub.yyc3.fun` | 开发模板 |
+| 87 | GuoGao-Community | `YYC3-GuoGao-Community` | `guogao.yyc3.fun` | 开发模板 |
+| 88 | Halftone-Image-Converter | `YYC3-Halftone-Image-Converter` | `halftone.yyc3.fun` | 开发模板 |
+| 89 | HITS-By-VK | `YYC3-HITS-By-VK` | `hits.yyc3.fun` | 开发模板 |
+| 90 | HR-Dashboard-Mobile-App | `YYC3-HR-Dashboard-Mobile-App` | `hr-dashboard.yyc3.fun` | 开发模板 |
+| 91 | Modern-HRMS-Attendance-Dashboard | `YYC3-Modern-HRMS-Attendance-Dashboard` | `hrms.yyc3.fun` | 开发模板 |
+| 92 | IPTV-App-Like-IBO-Player | `YYC3-IPTV-App-Like-IBO-Player` | `iptv.yyc3.fun` | 开发模板 |
+| 93 | Jarvis-New-UI | `YYC3-Jarvis-New-UI` | `jarvis.yyc3.fun` | 开发模板 |
+| 94 | KanCade | `YYC3-KanCade` | `kancade.yyc3.fun` | 开发模板 |
+| 95 | Karting-Game | `YYC3-Karting-Game` | `karting.yyc3.fun` | 开发模板 |
+| 96 | Kinetic-Cylindrical-Gallery | `YYC3-Kinetic-Cylindrical-Gallery` | `kinetic-gallery.yyc3.fun` | 开发模板 |
+| 97 | Plataforma-Miguel-Commerce-AI | `YYC3-Plataforma-Miguel-Commerce-AI` | `miguel-commerce.yyc3.fun` | 开发模板 |
+| 98 | Mood-Based-Music-Player | `YYC3-Mood-Based-Music-Player` | `mood-music.yyc3.fun` | 开发模板 |
+| 99 | Movie-Creator | `YYC3-Movie-Creator` | `movie-creator.yyc3.fun` | 开发模板 |
+| 100 | AI-Music-Radio-App | `YYC3-AI-Music-Radio-App` | `music-radio.yyc3.fun` | 开发模板 |
+| 101 | AI-Music-Video-Creator | `YYC3-AI-Music-Video-Creator` | `music-video.yyc3.fun` | 开发模板 |
+| 102 | Dong-Music | `YYC3-Dong-Music` | `music.yyc3.fun` | AI 应用 |
+| 103 | Neon-Cars-Racers | `YYC3-Neon-Cars-Racers` | `neon-racers.yyc3.fun` | 开发模板 |
+| 104 | ORBIT-FOUR | `YYC3-ORBIT-FOUR` | `orbit-four.yyc3.fun` | 开发模板 |
+| 105 | Portafolio-Web | `YYC3-Portafolio-Web` | `portafolio.yyc3.fun` | 开发模板 |
+| 106 | Immersive-Psychology-Experience | `YYC3-Immersive-Psychology-Experience` | `psychology.yyc3.fun` | 开发模板 |
+| 107 | Resume-Portfolio | `YYC3-Resume-Portfolio` | `resume.yyc3.fun` | 开发模板 |
+| 108 | Riyaa-Sharma-Photography-Protfolio | `YYC3-Riyaa-Sharma-Photography-Protfolio` | `riyaa-photo.yyc3.fun` | 开发模板 |
+| 109 | RuangIlkom-Community-Chat | `YYC3-RuangIlkom-Community-Chat` | `ruangilkom.yyc3.fun` | 开发模板 |
+| 110 | SaaS-Website-Builder-Dashboard | `YYC3-SaaS-Website-Builder-Dashboard` | `saas-builder.yyc3.fun` | 开发模板 |
+| 111 | Sound-Wave | `YYC3-Sound-Wave` | `soundwave.yyc3.fun` | 开发模板 |
+| 112 | Tarjeta-Musical | `YYC3-Tarjeta-Musical` | `tarjeta-musical.yyc3.fun` | 开发模板 |
+| 113 | Minecraft-TNT-Cannon | `YYC3-Minecraft-TNT-Cannon` | `tnt-cannon.yyc3.fun` | 开发模板 |
+| 114 | TTS | `YYC3-TTS` | `tts.yyc3.fun` | 开发模板 |
+| 115 | Video-Editor-UI | `YYC3-Video-Editor-UI` | `video-editor.yyc3.fun` | 开发模板 |
+| 116 | Website-Builder-App | `YYC3-Website-Builder-App` | `website-builder.yyc3.fun` | 开发模板 |
 
 ### 3.3 `yyc3.vip`（37 条）
 
 | 序号 | 项目名称 | 项目标识（titleEn） | 域名 | 分类 |
 | ---: | --- | --- | --- | --- |
-| 116 | Administration | `YYC3-Administration` | `admin.yyc3.vip` | 业务系统 |
-| 117 | YYC3 Agent Builder Visual AI Workflow Builder | `YYC3 Agent Builder Visual AI Workflow Builder` | `agent.yyc3.vip` | AI 平台 |
-| 118 | YYC³ Agent Builder 是一个基于 Next.js 16 + Re | `YYC3-Agent-Builder` | `agent.yyc3.vip` | AI 应用 |
-| 119 | AI Agent Archive | `YYC3-AI-Agent-Archive` | `ai-agent.yyc3.vip` | 基础设施 |
-| 120 | AI Call | `YYC3-AI-Call` | `ai-call.yyc3.vip` | AI 应用 |
-| 121 | Baby | `YYC3-Baby` | `baby.yyc3.vip` | AI 应用 |
-| 122 | Brain Compute System | `YYC3-Brain-Compute-System` | `brain.yyc3.vip` | AI 平台 |
-| 123 | Catering Platform | `YYC3-Catering-Platform` | `cater.yyc3.vip` | 业务系统 |
-| 124 | Customer Care Center | `YYC3-Customer-Care-Center` | `ccc.yyc3.vip` | 业务系统 |
-| 125 | NemoClaw | `YYC3-NemoClaw` | `claw.yyc3.vip` | 基础设施 |
-| 126 | AI Dev | `YYC3-AI-Dev` | `dev.yyc3.vip` | AI 平台 |
-| 127 | YYC³ Cube Hub | `YYC-CUBE-HUB` | `docs.yyc3.vip` | 基础设施 |
-| 128 | Dynasty Framework | `YYC3-Dynasty-Framework` | `dynasty.yyc3.vip` | 业务系统 |
-| 129 | Enterprise Management System | `YYC3-Enterprise-Management-System` | `ems.yyc3.vip` | 业务系统 |
-| 130 | Family PAI Cube | `YYC3-Family-PAI-Cube` | `family.yyc3.vip` | AI 平台 |
-| 131 | YYC³ Hermes Agent | `YYC3-Hermes-Agent` | `h-agent.yyc3.vip` | AI 应用 |
-| 132 | YYC³ YYC3-APPS | `YYC3-APPS` | `hub.yyc3.vip` | 基础设施 |
-| 133 | i18n Core | `YYC3-i18n-Core` | `i18n.yyc3.vip` | 品牌门户 |
-| 134 | LeisureManage | `YYC3-LeisureManage` | `lm.yyc3.vip` | 业务系统 |
-| 135 | Management | `YYC3-Management` | `management.yyc3.vip` | 业务系统 |
-| 136 | AI-Family-Agent-HUB | `YYC3-AI-Family-Agent-HUB` | `matrix.yyc3.vip` | AI 平台 |
-| 137 | Cloud Matrix | `YYC3-Cloud-Matrix` | `matrix.yyc3.vip` | AI 平台 |
-| 138 | Baby-MoChen | `YYC3-Baby-MoChen` | `mc.yyc3.vip` | 教育生活 |
-| 139 | Medical | `YYC3-Medical` | `medical.yyc3.vip` | AI 应用 |
-| 140 | MusAI | `YYC3-MusAI` | `musai.yyc3.vip` | AI 应用 |
-| 141 | Intelligent Center | `YYC3-Intelligent-Center` | `nexus.yyc3.vip` | AI 平台 |
-| 142 | **YanYuCloudCube**集成中心系统是一款专注于智能云服务集成与管理 | `YYC3-Intelligent-Hub-System` | `nexus.yyc3.vip` | 基础设施 |
-| 143 | NVIDIA DGX Spark / GB10 桌面级 AI 超算的**全链路操 | `NVIDIA-DGX-Workbench` | `nvidia-workbench.yyc3.vip` | 基础设施 |
-| 144 | nvidia workbench | `nvidia-workbench` | `nvidia-workbench.yyc3.vip` | 基础设施 |
-| 145 | Pai-Platform | `YYC3-Pai-Platform` | `pai-ai.yyc3.vip` | AI 平台 |
-| 146 | PAI | `YYC3-PAI` | `pai.yyc3.vip` | AI 平台 |
-| 147 | YYC³ AI-PAI | `YYC3-PAI-AI` | `pai.yyc3.vip` | AI 应用 |
-| 148 | Saas Landing | `YYC3-Saas-Landing` | `saas.yyc3.vip` | 品牌门户 |
-| 149 | Smart Office | `YYC3-Smart-Office` | `smart-office.yyc3.vip` | 业务系统 |
-| 150 | **YYC3-AI-API-Token-Console**是本地闭环多端推理矩阵 | `YYC3-AI-API-Token-Console` | `token.yyc3.vip` | 基础设施 |
-| 151 | Financial Quantitative Trading System | `YYC3-Financial-Quantitative-Trading-System` | `trading.yyc3.vip` | 数据金融 |
-| 152 | AI Growth Companion | `YYC3-AI-Growth-Companion` | `xy.yyc3.vip` | AI 应用 |
+| 117 | Administration | `YYC3-Administration` | `admin.yyc3.vip` | 业务系统 |
+| 118 | YYC3 Agent Builder Visual AI Workflow Builder | `YYC3 Agent Builder Visual AI Workflow Builder` | `agent.yyc3.vip` | AI 平台 |
+| 119 | YYC³ Agent Builder 是一个基于 Next.js 16 + Re | `YYC3-Agent-Builder` | `agent.yyc3.vip` | AI 应用 |
+| 120 | AI Agent Archive | `YYC3-AI-Agent-Archive` | `ai-agent.yyc3.vip` | 基础设施 |
+| 121 | AI Call | `YYC3-AI-Call` | `ai-call.yyc3.vip` | AI 应用 |
+| 122 | Baby | `YYC3-Baby` | `baby.yyc3.vip` | AI 应用 |
+| 123 | Brain Compute System | `YYC3-Brain-Compute-System` | `brain.yyc3.vip` | AI 平台 |
+| 124 | Catering Platform | `YYC3-Catering-Platform` | `cater.yyc3.vip` | 业务系统 |
+| 125 | Customer Care Center | `YYC3-Customer-Care-Center` | `ccc.yyc3.vip` | 业务系统 |
+| 126 | NemoClaw | `YYC3-NemoClaw` | `claw.yyc3.vip` | 基础设施 |
+| 127 | AI Dev | `YYC3-AI-Dev` | `dev.yyc3.vip` | AI 平台 |
+| 128 | YYC³ Cube Hub | `YYC-CUBE-HUB` | `docs.yyc3.vip` | 基础设施 |
+| 129 | Dynasty Framework | `YYC3-Dynasty-Framework` | `dynasty.yyc3.vip` | 业务系统 |
+| 130 | Enterprise Management System | `YYC3-Enterprise-Management-System` | `ems.yyc3.vip` | 业务系统 |
+| 131 | Family PAI Cube | `YYC3-Family-PAI-Cube` | `family.yyc3.vip` | AI 平台 |
+| 132 | YYC³ Hermes Agent | `YYC3-Hermes-Agent` | `h-agent.yyc3.vip` | AI 应用 |
+| 133 | YYC³ YYC3-APPS | `YYC3-APPS` | `hub.yyc3.vip` | 基础设施 |
+| 134 | i18n Core | `YYC3-i18n-Core` | `i18n.yyc3.vip` | 品牌门户 |
+| 135 | LeisureManage | `YYC3-LeisureManage` | `lm.yyc3.vip` | 业务系统 |
+| 136 | Management | `YYC3-Management` | `management.yyc3.vip` | 业务系统 |
+| 137 | AI-Family-Agent-HUB | `YYC3-AI-Family-Agent-HUB` | `matrix.yyc3.vip` | AI 平台 |
+| 138 | Cloud Matrix | `YYC3-Cloud-Matrix` | `matrix.yyc3.vip` | AI 平台 |
+| 139 | Baby-MoChen | `YYC3-Baby-MoChen` | `mc.yyc3.vip` | 教育生活 |
+| 140 | Medical | `YYC3-Medical` | `medical.yyc3.vip` | AI 应用 |
+| 141 | MusAI | `YYC3-MusAI` | `musai.yyc3.vip` | AI 应用 |
+| 142 | Intelligent Center | `YYC3-Intelligent-Center` | `nexus.yyc3.vip` | AI 平台 |
+| 143 | **YanYuCloudCube**集成中心系统是一款专注于智能云服务集成与管理 | `YYC3-Intelligent-Hub-System` | `nexus.yyc3.vip` | 基础设施 |
+| 144 | NVIDIA DGX Spark / GB10 桌面级 AI 超算的**全链路操 | `NVIDIA-DGX-Workbench` | `nvidia-workbench.yyc3.vip` | 基础设施 |
+| 145 | nvidia workbench | `nvidia-workbench` | `nvidia-workbench.yyc3.vip` | 基础设施 |
+| 146 | Pai-Platform | `YYC3-Pai-Platform` | `pai-ai.yyc3.vip` | AI 平台 |
+| 147 | PAI | `YYC3-PAI` | `pai.yyc3.vip` | AI 平台 |
+| 148 | YYC³ AI-PAI | `YYC3-PAI-AI` | `pai.yyc3.vip` | AI 应用 |
+| 149 | Saas Landing | `YYC3-Saas-Landing` | `saas.yyc3.vip` | 品牌门户 |
+| 150 | Smart Office | `YYC3-Smart-Office` | `smart-office.yyc3.vip` | 业务系统 |
+| 151 | **YYC3-AI-API-Token-Console**是本地闭环多端推理矩阵 | `YYC3-AI-API-Token-Console` | `token.yyc3.vip` | 基础设施 |
+| 152 | Financial Quantitative Trading System | `YYC3-Financial-Quantitative-Trading-System` | `trading.yyc3.vip` | 数据金融 |
+| 153 | AI Growth Companion | `YYC3-AI-Growth-Companion` | `xy.yyc3.vip` | AI 应用 |
 
 ### 3.4 `yyc3.cn`（1 条）
 
 | 序号 | 项目名称 | 项目标识（titleEn） | 域名 | 分类 |
 | ---: | --- | --- | --- | --- |
-| 153 | Music-Player-APP | `YYC3-Music-Player-APP` | `my-music.yyc3.cn` | 开发模板 |
+| 154 | Music-Player-APP | `YYC3-Music-Player-APP` | `my-music.yyc3.cn` | 开发模板 |
 
 ## 4. 共享域名映射（同一域名对应多个项目）
 
@@ -238,13 +240,13 @@ complexity: basic
 
 ## 5. 备注
 
+- 2026-12-28 起清单与 HUB `REPO_SITES` 保持全量同步：原 2 条孤儿条目（`YYC3-Customer-Care-Cente` / `YYC3-Intelligent-Education-Platform`，在 HUB 指南条目中无对应 `titleEn` 记录）已随 HUB 侧清理同步移除（HUB 落地计划 4.1）。
+- `YYC3-Deckbeat`（`deckbeat.yyc3.fun` · `apps/media/YYC3-Deckbeat`）为 2026-12-28 新建仓：域名映射按仓内 `public/CNAME` 实证先行登记，HUB 项目档案卡待下轮审计补全。
 - 本清单仅导出 HUB `REPO_SITES` 中已登记的域名映射；未登记域名、待上线项目与暂缓项目请结合 HUB 的未部署/待处理清单与各仓 `public/CNAME` 核对。
-- 2026-12-25 对齐校验：`REPO_SITES` 153 条 = 本清单 153 行；唯一域名 145；主域分布 top 69 / fun 46 / vip 37 / cn 1；共享域名 8 组。
-- 关联文档：[README](./README.md) · [架构说明](./docs/architecture.md) · [数据字典](./docs/data-model.md) · [仓库总览](./docs/reference/repo-inventory.md)
 
 ---
 
-> ***YanYuCloudCube™（YYC³）***
-> *言启象限 | 语枢未来 · Words Initiate Quadrants, Language Serves as Core for Future*
-> *万象归元于云枢 | 深栈智启新纪元 · All things converge in cloud pivot; Deep stacks ignite a new era of intelligence*
-> *© 2026 YanYuCloudCube™（YYC³） · YYC³ Team <admin@0379.email>*
+> ***YanYuCloudCube***
+> *言启象限 | 语枢未来*
+> *Words Initiate Quadrants, Language Serves as Core for Future*
+> *万象归元于云枢 | 深栈智启新纪元*
