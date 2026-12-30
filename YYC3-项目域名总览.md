@@ -3,7 +3,7 @@ file: YYC3-项目域名总览.md
 title: YYC³ 项目域名总览（2026-12-30 复核）
 description: 基于 YYC3-APP-HUB.html 的 REPO_SITES 映射导出的全部项目域名总览（154 条 / 146 唯一域）
 author: YYC³ Team <admin@0379.email>
-version: v1.0.3
+version: v1.0.4
 created: 2026-12-24
 updated: 2026-12-30
 status: active
@@ -28,6 +28,7 @@ complexity: basic
 - **统计口径**：按 `REPO_SITES` 条目逐条导出（同一域名映射多个项目时保留多条）。
 - **生成日期**：2026-12-24。
 - **更新记录**：
+  - 2026-12-30（v1.0.4）——HUB 移除 3 个已删仓（YanYuCloud / YanYuCloudCube / YYC3-Claude-Code）历史 GUIDE 档案：**178→175 档案 / 149→146 评分**（排名分母 /146 同步重算）；域名映射复核仍 **154 条 / 146 唯一域**。
   - 2026-12-30（v1.0.3）——协同仓对齐续：`YYC3-AI-Family-API-Matrix` 空仓占位清理、`personal/` 与 `ops/` 归档 `_archive/retired/`、Gitea 3 仓改名对齐、GitHub only legacy 3 仓归档、MH3/OpenHarmony 镜像补录；`REPO_SITES` 复核仍 **154 条 / 146 唯一域**（无增删）。
   - 2026-12-30（v1.0.2）——来源路径随根清理改指 `docs/YYC3-APP-HUB.html`；复核 `REPO_SITES` 仍 **154 条映射 / 146 唯一域**（无增删）；同步说明：`YanYuCloud` / `YanYuCloudCube` / `YYC3-Claude-Code` 已删（Gitea 同名仓已清），GitHub 归档仓本地副本已移 `_archive/cold/`（域名登记保留为历史档案）。
   - 2026-12-28（v1.0.1）——与 HUB `REPO_SITES` 全量同步：新增 `YYC3-Deckbeat` → `deckbeat.yyc3.fun`（apps/media 新建仓 · `public/CNAME` 实证）；移除 2 条孤儿条目（`YYC3-Customer-Care-Cente` / `YYC3-Intelligent-Education-Platform`，2026-12-28 已从 HUB `REPO_SITES` 清理，见 HUB 落地计划 4.1）。

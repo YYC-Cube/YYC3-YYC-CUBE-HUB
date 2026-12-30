@@ -3,7 +3,7 @@ file: CHANGELOG.md
 title: YYC³ Cube Hub 变更日志
 description: YYC³ Cube Hub 版本与文档架构变更日志 — 代码、数据、文档、HTML 门户与域名总览的变更记录
 author: YYC³ Team <admin@0379.email>
-version: v1.2.0
+version: v1.3.0
 created: 2026-12-25
 updated: 2026-12-30
 status: active
@@ -23,6 +23,15 @@ complexity: basic
 > **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
 
 ---
+
+## [1.3.0] · 2026-12-30 · 门户对齐实况（175 档案 / 146 评分）
+
+- `YYC3-APP-HUB.html` 移除 3 个已删仓（`YanYuCloud` / `YanYuCloudCube` / `YYC3-Claude-Code`）历史 GUIDE 档案及其 `PROJECT_TAGS` / `PROJECT_INDUSTRY` / `REPO_PATH` 条目：
+  - `GUIDES` 178 → **175**；有评分档案 149 → **146**；`PROJECT_TAGS` 175；`PROJECT_INDUSTRY` 178 键；`REPO_PATH` 173 键；
+  - 全部「家族排名 第 N / 149 名」→ 按移除后的顺序重算为「第 N / 146 名」（146 处）；
+  - 面板/i18n 统计文案 178→175、149→146（含 `STD_PLAN.baseline`、`ecKpiHasCI`、tags/plan 描述等）。
+- `YYC3-项目域名总览.md` v1.0.4（更新记录：HUB 移除 3 个已删仓档案；域名映射复核仍 154/146）；README/architecture/docs-README 同步 175/146；版本徽章 v1.3.0。
+- 同日补：`YYC3-AI-Family-API-Matrix` 清空后 `REPO_PATH` 条目已删（PR #4）。
 
 ## [1.2.0] · 2026-12-30 · 清点工作流改只读（协同仓对齐续）
 
