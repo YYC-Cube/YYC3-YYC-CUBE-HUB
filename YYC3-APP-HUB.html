@@ -9783,12 +9783,12 @@
           navOps: '🧰 运维命令速查',
           stdTopTitle: 'YYC³ 标准化中心',
           stdTopSub: '模版库 · CI/CD · 治理',
-          tplTitle: 'GitHub 模版库方案',
-          tplDesc: '5 个分类模版仓库（4 个项目模版 + 1 个 org 级 .github 共享仓库）。新建项目时 Use this template 一键派生，终结「Figma Make / v0 / 新代」三代模版漂移与复制粘贴传播。',
+          tplTitle: '模板库方案（Gitea 源 / GitHub 镜像）',
+          tplDesc: '6 个模板/共享仓库（5 个项目模板：NextJS / Electron / Package / Blueprints / MoYu 五端生产包 + 1 个 org 级 .github 共享仓库）。Template-SPA 与 Template-Python-AI 为规划项、尚未建仓；新建项目时 Use this template 一键派生，终结三代模版漂移。',
           cicdTitle: 'CI/CD 标准化中心',
-          cicdDesc: '统一五段流水线 + org 级可复用 workflow + 双部署通道（Pages / GHCR）。结论：以现有 GitHub 组织存量为基础，高度可行、渐进式替换、零迁移成本。数据经 2026-12-24 全量对齐核验。',
+          cicdDesc: '统一五段流水线 + 可复用 workflow + 双部署通道（Pages / GHCR）。结论：Gitea 源仓 181 / GitHub 镜像 178 / repo-map 163 映射已运行，本地 188 仓中 177 仓已有 workflow，175 档案中 166 已有 CI；数据经 2026-12-30 本地/Gitea/GitHub 三方核对。',
           tagsTitle: '全项目标签矩阵',
-          tagsDesc: '175 个项目 × 6 维标签（模版匹配 / CI / Docker / 部署通道 / 风险 / 落地优先级），由 2026-08-20 初扫 + 2026-12-25 实况复基线（git/CI/对齐）生成。点击项目名跳转档案，点击 📋 复制该项目的落地命令。',
+          tagsDesc: '175 个项目 × 6 维标签（模版匹配 / CI / Docker / 部署通道 / 风险 / 落地优先级）；CI 列按 2026-12-30 本地工作区扫描刷新（166 有 CI / 9 待补或历史无路径），风险·模版·优先级列沿用 2026-08-20 初扫 + 2026-12-25 复基线。点击项目名跳转档案，点击 📋 复制该项目落地命令。',
           thProject: '项目',
           thCat: '分类',
           thTpl: '模版匹配',
@@ -9814,10 +9814,10 @@
           adoptLabel: '接入方式（一行调用）',
           roadmapLabel: '分阶段落地路线图',
           scriptsLabel: '快速落地脚本（点击复制）',
-          scriptsDesc: '四类场景脚本覆盖 P0 试点 → P1 批量 → 专项修复 → 批量治理。执行前请先创建 YYC-Cube/.github 共享仓库。',
+          scriptsDesc: '四类场景脚本覆盖 P0 试点 → P1 批量 → 专项修复 → 批量治理。注意：org 共享仓库实际为 YanYuCloudCube/.github（本地镜像 mirrors/github-org/dot-github），YYC-Cube/.github 尚未创建；示例中的 uses 路径需按实际共享仓库替换。',
           navDeploy: '🏗️ 部署双引擎',
           deployTitle: '部署链路双引擎 · 最佳闭环',
-          deployDesc: '综合双 DGX GB10 与 NAS 两套基础设施方案，与 CI/CD 中心的 GHCR 通道衔接：方案 A 生产主链路（双 DGX K3s HA + MinIO 热存储 + NAS 每日冷备），方案 B 轻量链路（NAS 三卷本地部署 Next.js）。一次构建、双通道部署、统一冷备 —— GitHub Actions 构建唯一镜像，K3s 承载高并发生产，NAS 承载内网轻量与容灾，NAS 同时是方案 A 的冷备份终点。',
+          deployDesc: '综合双 DGX GB10 与 NAS 两套基础设施方案，与 CI/CD 中心的 GHCR 通道衔接：方案 A 生产主链路（双 DGX K3s HA + MinIO 热存储 + NAS 每日冷备），方案 B 轻量链路（NAS 三卷本地部署 Next.js）。一次构建、双通道部署、统一冷备 —— Gitea Actions / GitHub Actions 构建唯一镜像，K3s 承载高并发生产，NAS 承载内网轻量与容灾，NAS 同时是方案 A 的冷备份终点。',
           deployRouteLabel: '🧭 通道路由决策（联动全项目标签）',
           planALabel: '方案 A · 生产主链路（双 DGX + K3s + MinIO）',
           planBLabel: '方案 B · 轻量链路（NAS 三卷本地部署）',
@@ -9828,22 +9828,22 @@
           linkToCicd: '查看 CI/CD 接入方式 →',
           navStdHome: '🗂️ 标准化中心',
           stdHomeTitle: 'YYC³ 标准化中心 · 总览',
-          stdHomeDesc: '四大引擎一屏尽览：模版库定选型、CI/CD 定流水线、部署双引擎定运行时、全项目标签定优先级。点击卡片进入对应引擎，或用下方快捷筛选直达行动清单。',
+          stdHomeDesc: '六大引擎一屏尽览：模板库定选型、CI/CD 定流水线、部署双引擎定运行时、落地计划定路线、自动运维定巡检、全项目标签定优先级。点击卡片进入对应引擎，或用下方快捷筛选直达行动清单。',
           stdAssetsTitle: '六域资产实况 · PKG / APP / SKL / HUB / MCP / PLG',
-          stdAssetsDesc: 'YYC3-Package-Ops 域仓六域资产台账总览：872 条资产条目逐仓逐包登记（git ls-files 文件树口径 + npm registry 实测发布状态），随治理战役滚动更新；本页数据已对齐 2026-12-28 重组后的工作区实况。',
+          stdAssetsDesc: 'YYC3-Package-Ops 域仓六域资产台账总览：872 条资产条目逐仓逐包登记（git ls-files 文件树口径 + npm registry 实测发布状态），随治理战役滚动更新；本页数据已对齐 2026-12-30 工作区实况（本地 188 仓 + 138 深嵌套）。',
           assetsOpenLedgerHtml: '完整台账 HTML',
           assetsOpenLedgerTip: '打开完整台账 HTML（YYC3-Package-Ops/docs · 卡片版 2026-12-05 生成）',
           assetsOpenLedger: '查看台账 →',
           assetsOpenMd: 'md 主源 v1.3.3',
           assetsOpenSnapshot: '2026-11-26 历史快照',
           assetsDomainsLabel: '六域总览 · 872 条资产条目',
-          assetsAlignLabel: '对齐实况审核（2026-12-28）',
+          assetsAlignLabel: '对齐实况审核（2026-12-30）',
           assetsTimelineLabel: '台账时间线',
           enterLabel: '进入 →',
           quickLabel: '⚡ 快捷筛选',
-          quickP0: 'P0 试点（5）',
-          quickNoCI: '待接入 CI（18）',
-          quickArchive: '归档候选（11）',
+          quickP0: 'P0 试点（{n}）',
+          quickNoCI: '待接入 CI（{n}）',
+          quickArchive: '归档候选（{n}）',
           tplFitCount: '{n} 个适配项目',
           tplViewInTags: '矩阵中筛选 →',
           tagViewTable: '📊 表格',
@@ -9862,7 +9862,7 @@
           indFilterAll: '全部行业',
           navOpsStd: '🔁 自动运维',
           opsTitle: 'Git 自动化运维机制 · 巡检-处置-回流闭环',
-          opsDesc: '以 org 级 .github 仓库为载体、GitHub Actions 定时任务为引擎：定期巡检 116 仓健康度（脏工作区 / CI 红灯 / 滞留分支 / 保护缺失 / 依赖漂移），按 P0-P2 / ARCHIVE 分级自动处置，报告回流刷新本中心数据 —— 与行业、技术栈标签联动，形成「发现 → 处置 → 验证」的运维闭环。',
+          opsDesc: '以 Gitea 源仓 + NAS 镜像 cron + 本地 launchd 巡检为引擎：定期巡检本地 188 仓 / Gitea 181 仓（178 活跃 + 3 归档）/ GitHub 178 仓（166 活跃 + 12 归档）健康度（脏工作区 / CI 状态 / 滞留分支 / 保护缺失 / 依赖漂移 / 未镜像仓），按 P0-P2 / ARCHIVE 分级处置，报告回流刷新本中心数据 —— 与行业、技术栈标签联动，形成「发现 → 处置 → 验证」的运维闭环。',
           mechLabel: '🔁 机制闭环',
           inspectLabel: '🔍 每日巡检项（org-health）',
           policyLabel: '🎯 分级处置策略',
@@ -9871,23 +9871,23 @@
           opsLinkNote: '巡检数据回流后自动更新全项目标签矩阵与 L0 总览 KPI。',
           navPlan: '🧭 落地计划',
           planTitle: 'YYC-Cube 智能自动化运维 · 落地实施方案',
-          planDesc: '基于 HUB 175 份档案与 2026-12-25 全量对齐核验（174 远程仓：169 公开 + 5 私有；116 personal git 仓 · CI 覆盖 109/116 · 0 缺失 / 0 幽灵 / 0 死链）复基线：六阶段路线从「对齐巩固」到「智能常态化」，每阶段含流程节点、预期结果与验收标准，北极星「远程健康分」56.6 → 85。',
-          baseLabel: '📐 基线核验（2026-12-25 实况）',
+          planDesc: '基于 2026-12-30 本地/Gitea/GitHub 三方核对（本地 188 仓 + 138 深嵌套；Gitea 181 仓 = 178 活跃 + 3 归档；GitHub 178 仓 = 166 活跃 + 12 归档；repo-map 163 条映射，最近镜像巡检 0 失败；分支保护 178/178；175 HUB 档案 / 146 评分；CI 覆盖 166/175 档案；脏工作区 37 个、≥5 的 11 个）：六阶段路线从「对齐巩固」到「智能常态化」，当前阶段 0–2 已完成，阶段 3 CI 提标与阶段 5 常态化进行中。',
+          baseLabel: '📐 基线核验（2026-12-30 实况）',
           ganttLabel: '📅 实施甘特（复基线）',
           stagesLabel: '六阶段 · 流程节点与预期结果',
           metricsLabel: '📏 度量体系',
           riskLabel: '⚠️ 风险与对策',
           acceptLabel: '✅ 验收',
-          northLabel: '北极星 · 远程健康分',
-          northFormula: '健康分 = 同步仓×30% + CI绿×30% + 零脏×20% + 保护覆盖×20%（÷116）',
-          northNow: '当前',
+          northLabel: '🧭 协同基线 · 当前实况（2026-12-30）',
+          northFormula: '基线口径：Gitea 181（178 活跃 + 3 归档）· GitHub 178（166 活跃 + 12 归档）· repo-map 163 映射（巡检 0 失败）· 分支保护 178/178 · CI 覆盖 166/175 档案 · 脏工作区 37（≥5：11）· 台账健康失败项 0',
+          northNow: '2026-12-30 基线',
           northTarget: '下阶段目标',
-          ind1: '待推送 ahead 数（13 → 0）',
-          ind2: 'CI 覆盖（109/116 → 116/116）',
-          ind3: '脏仓 ≥5 数（26 → ≤2）',
-          ind4: '平均流水线时长（<8 分钟）',
-          ind5: '归档完成率（10 候选 → 100% 过会）',
-          ind6: 'HUB 数据新鲜度（≤7 天）',
+          ind1: '镜像映射：repo-map 163 条（Gitea 163 仓 → GitHub），最近一轮巡检 checked=163 / synced=160 / pushed=3 / failed=0',
+          ind2: '分支保护：Gitea 178 个未归档有 main 仓 178/178 合规（PR-only · 禁直推/强推/删除）',
+          ind3: 'CI 覆盖：175 档案可定位 174 个中 166 已有 CI（8 条待补或历史档案）',
+          ind4: '脏工作区：166 活跃仓中 37 个有未提交改动（≥5：11 个；top：Baby-MoChen 14 / NAS-ECS 12 / DeepStack-Matrix 11 / Comic-Drama 11）',
+          ind5: 'Gitea-only 未镜像：18 仓 = 15 活跃私有（含 4.4GB 外部盘 Knowledge-Base、Team-Docs、Brand-Assets 等）+ 3 归档（AI-Family-API-Console 历史 + leisure-probe / push-diag-tmp 空诊断仓）',
+          ind6: 'HUB 档案：175 / 146 评分 · 域名 154 条 / 146 唯一域 · 六域资产 872 条（md v1.3.3）· 台账健康失败项 0',
         },
         en: {
           _code: 'en',
@@ -9950,12 +9950,12 @@
           navOps: '🧰 Ops Cheatsheet',
           stdTopTitle: 'YYC³ Standardization Center',
           stdTopSub: 'Templates · CI/CD · Governance',
-          tplTitle: 'GitHub Template Library',
-          tplDesc: '5 categorized template repos (4 project templates + 1 org-level .github shared repo). Derive new projects with "Use this template" — ending the three-generation template drift (Figma Make / v0 / new-gen) and copy-paste propagation.',
+          tplTitle: 'Template Library (Gitea source / GitHub mirror)',
+          tplDesc: '6 template/shared repos (5 project templates: NextJS / Electron / Package / Blueprints / MoYu multi-platform + 1 org-level .github shared repo). Template-SPA and Template-Python-AI are planned but not yet created; derive new projects with "Use this template".',
           cicdTitle: 'CI/CD Standardization Center',
-          cicdDesc: 'Unified 5-stage pipeline + org-level reusable workflows + dual deploy channels (Pages / GHCR). Verdict: highly feasible on the existing GitHub org — progressive replacement, zero migration cost. Figures re-verified in the 2026-12-24 full alignment audit.',
+          cicdDesc: 'Unified 5-stage pipeline + reusable workflows + dual deploy channels (Pages / GHCR). Verdict: Gitea source 181 / GitHub mirror 178 / repo-map 163 mappings in operation; 177 of 188 local repos carry workflows, 166 of 175 HUB archives have CI; figures reconciled across local/Gitea/GitHub on 2026-12-30.',
           tagsTitle: 'All-Project Tag Matrix',
-          tagsDesc: '175 projects × 6 tag dimensions (template match / CI / Docker / deploy channel / risk / landing priority), generated from the 2026-08-20 scan + 2026-12-25 live re-baseline (git/CI/alignment). Click a project name to open its archive; click 📋 to copy its landing command.',
+          tagsDesc: '175 projects × 6 tag dimensions (template / CI / Docker / deploy channel / risk / priority); CI column refreshed by 2026-12-30 local workspace scan (166 with CI / 9 to add or historical), risk/template/priority columns retain 2026-08-20 scan + 2026-12-25 re-baseline. Click a project to open its archive; click 📋 to copy its landing command.',
           thProject: 'Project',
           thCat: 'Category',
           thTpl: 'Template',
@@ -9981,10 +9981,10 @@
           adoptLabel: 'Adoption (one-line call)',
           roadmapLabel: 'Phased Roadmap',
           scriptsLabel: 'Quick-Landing Scripts (click to copy)',
-          scriptsDesc: 'Four scenario scripts covering P0 pilot → P1 batch → targeted fixes → bulk governance. Create the YYC-Cube/.github shared repo first.',
+          scriptsDesc: 'Four scenario scripts covering P0 pilot → P1 batch → targeted fixes → bulk governance. Note: the existing org shared repo is YanYuCloudCube/.github (local mirror mirrors/github-org/dot-github); YYC-Cube/.github is not created yet — replace uses paths accordingly.',
           navDeploy: '🏗️ Deploy Twin-Engine',
           deployTitle: 'Deploy Twin-Engine · Best Closed Loop',
-          deployDesc: 'Two infrastructure plans fused with the CI/CD center GHCR channel: Plan A production main line (dual DGX GB10 K3s HA + MinIO hot storage + nightly NAS cold backup), Plan B lightweight line (NAS 3-volume local Next.js). Build once, deploy through two channels, back up to one cold pool — GitHub Actions produces the single image, K3s serves high-concurrency production, NAS serves intranet lightweight workloads and disaster recovery, and NAS is also Plan A\'s cold-backup destination.',
+          deployDesc: 'Two infrastructure plans fused with the CI/CD center GHCR channel: Plan A production main line (dual DGX GB10 K3s HA + MinIO hot storage + nightly NAS cold backup), Plan B lightweight line (NAS 3-volume local Next.js). Build once, deploy through two channels, back up to one cold pool — Gitea Actions / GitHub Actions produce the single image, K3s serves high-concurrency production, NAS serves intranet lightweight workloads and disaster recovery, and NAS is also Plan A cold-backup destination.',
           deployRouteLabel: '🧭 Channel Routing (linked to project tags)',
           planALabel: 'Plan A · Production Main Line (Dual DGX + K3s + MinIO)',
           planBLabel: 'Plan B · Lightweight Line (NAS 3-Volume Local Deploy)',
@@ -9995,22 +9995,22 @@
           linkToCicd: 'See CI/CD adoption →',
           navStdHome: '🗂️ Std Center',
           stdHomeTitle: 'YYC³ Standardization Center · Overview',
-          stdHomeDesc: 'Four engines at a glance: templates define the stack, CI/CD defines the pipeline, the deploy twin-engine defines the runtime, and all-project tags define priorities. Click a card to enter an engine, or use the quick filters below to jump straight to action lists.',
+          stdHomeDesc: 'Six engines at a glance: templates define the stack, CI/CD defines the pipeline, the deploy twin-engine defines the runtime, rollout plan defines the route, GitOps defines inspections, and all-project tags define priorities. Click a card to enter an engine, or use the quick filters below to jump straight to action lists.',
           stdAssetsTitle: 'Six-Domain Asset Ledger · PKG / APP / SKL / HUB / MCP / PLG',
-          stdAssetsDesc: 'Six-domain asset ledger of the YYC3-Package-Ops repo: 872 entries registered per repo and per package (git ls-files file-tree scope + npm-registry-verified publish state), rolling with governance campaigns; this page aligns the data with the post-2026-12-28-restructure workspace.',
+          stdAssetsDesc: 'Six-domain asset ledger of the YYC3-Package-Ops repo: 872 entries registered per repo and per package (git ls-files file-tree scope + npm-registry-verified publish state), rolling with governance campaigns; aligned with the 2026-12-30 workspace reality (188 local repos + 138 nested).',
           assetsOpenLedgerHtml: 'Full ledger HTML',
           assetsOpenLedgerTip: 'Open the full ledger HTML (YYC3-Package-Ops/docs · card edition generated 2026-12-05)',
           assetsOpenLedger: 'Open ledger →',
           assetsOpenMd: 'md source v1.3.3',
           assetsOpenSnapshot: '2026-11-26 snapshot',
           assetsDomainsLabel: 'Six domains · 872 entries',
-          assetsAlignLabel: 'Reality Alignment Audit (2026-12-28)',
+          assetsAlignLabel: 'Reality Alignment Audit (2026-12-30)',
           assetsTimelineLabel: 'Ledger Timeline',
           enterLabel: 'Enter →',
           quickLabel: '⚡ Quick Filters',
-          quickP0: 'P0 pilots (5)',
-          quickNoCI: 'Need CI (18)',
-          quickArchive: 'Archive candidates (11)',
+          quickP0: 'P0 pilots ({n})',
+          quickNoCI: 'Need CI ({n})',
+          quickArchive: 'Archive candidates ({n})',
           tplFitCount: '{n} projects fit',
           tplViewInTags: 'Filter in matrix →',
           tagViewTable: '📊 Table',
@@ -10029,7 +10029,7 @@
           indFilterAll: 'All industries',
           navOpsStd: '🔁 GitOps',
           opsTitle: 'Git Automated Ops · Inspect-Act-Refresh Loop',
-          opsDesc: 'An org-level .github repo plus scheduled GitHub Actions: scheduled health inspection across 116 repos (dirty worktrees / red CI / stale branches / missing protection / dep drift), tiered auto-remediation by P0-P2 / ARCHIVE, and report back-flow that refreshes this center — linked with industry & stack tags into an inspect → act → verify loop.',
+          opsDesc: 'Powered by Gitea source repos + NAS mirror cron + local launchd inspections: periodic health checks across 188 local repos / 181 Gitea repos (178 active + 3 archived) / 178 GitHub repos (166 active + 12 archived) — dirty worktrees / CI state / stale branches / missing protection / dependency drift / unmirrored repos; tiered remediation by P0-P2 / ARCHIVE, with reports back-flowing into this hub.',
           mechLabel: '🔁 Mechanism Loop',
           inspectLabel: '🔍 Nightly Inspection Items (org-health)',
           policyLabel: '🎯 Tiered Remediation Policy',
@@ -10038,23 +10038,23 @@
           opsLinkNote: 'Inspection data flows back to refresh the tag matrix and L0 KPIs automatically.',
           navPlan: '🧭 Rollout Plan',
           planTitle: 'YYC-Cube Intelligent Ops · Rollout Plan',
-          planDesc: 'Based on 175 HUB archives + the 2026-12-25 full alignment audit (174 remote repos: 169 public + 5 private; 116 personal git repos · CI 109/116 · zero missing / ghost / dead links) re-baselined: a six-stage route from alignment consolidation to steady-state automation, each stage with process nodes, expected outcomes and acceptance criteria; North-Star Remote Health Score 56.6 → 85.',
-          baseLabel: '📐 Baseline (2026-12-25 live audit)',
+          planDesc: 'Reconciled on 2026-12-30 across local/Gitea/GitHub (local 188 repos + 138 nested; Gitea 181 = 178 active + 3 archived; GitHub 178 = 166 active + 12 archived; repo-map 163 mappings, latest mirror run 0 failures; branch protection 178/178; 175 HUB archives / 146 scored; CI 166/175; 37 dirty worktrees, 11 with >=5 changes): six-stage route from alignment to steady state; stages 0-2 done, stage 3 CI uplift and stage 5 steady state in progress.',
+          baseLabel: '📐 Baseline (2026-12-30 live)',
           ganttLabel: '📅 Rollout Gantt (re-baselined)',
           stagesLabel: 'Six Stages · Nodes & Expected Outcomes',
           metricsLabel: '📏 Metrics',
           riskLabel: '⚠️ Risks & Countermeasures',
           acceptLabel: '✅ Acceptance',
-          northLabel: 'North Star · Remote Health Score',
-          northFormula: 'Score = synced×30% + green-CI×30% + clean×20% + protection×20% (÷116)',
-          northNow: 'Current',
+          northLabel: '🧭 Collaboration Baseline · Current (2026-12-30)',
+          northFormula: 'Baseline: Gitea 181 (178 active + 3 archived) · GitHub 178 (166 active + 12 archived) · repo-map 163 mappings (0 failed) · protection 178/178 · CI 166/175 archives · dirty 37 (>=5: 11) · ledger health failures 0',
+          northNow: '2026-12-30 baseline',
           northTarget: 'next-stage target',
-          ind1: 'Unpushed ahead count (13 → 0)',
-          ind2: 'CI coverage (109/116 → 116/116)',
-          ind3: 'Dirty repos ≥5 (26 → ≤2)',
-          ind4: 'Avg pipeline duration (<8 min)',
-          ind5: 'Archive completion (10 candidates → 100%)',
-          ind6: 'HUB data freshness (≤7 days)',
+          ind1: 'Mirror map: 163 repo-map rows (Gitea 163 repos → GitHub), latest run checked=163 / synced=160 / pushed=3 / failed=0',
+          ind2: 'Branch protection: 178/178 Gitea non-archived repos with main are compliant (PR-only, no direct push/force/delete)',
+          ind3: 'CI coverage: 166 of 174 locatable HUB archives have CI (8 pending or historical)',
+          ind4: 'Dirty worktrees: 37 of 166 active repos have uncommitted changes (11 with >=5; top: Baby-MoChen 14 / NAS-ECS 12 / DeepStack-Matrix 11 / Comic-Drama 11)',
+          ind5: 'Gitea-only (unmirrored): 18 = 15 active private (incl. 4.4GB external Knowledge-Base, Team-Docs, Brand-Assets) + 3 archived (AI-Family-API-Console history + leisure-probe / push-diag-tmp empty diagnostics)',
+          ind6: 'HUB archives: 175 / 146 scored · domains 154 mappings / 146 unique · six-domain assets 872 entries (md v1.3.3) · ledger health failures 0',
         },
       };
 
@@ -11329,7 +11329,7 @@
         ['p05', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p06', 'mono', 1, 0, 'pages', [], 'P1'],
         ['p07', 'spa', 1, 1, 'desktop', [], 'P1'],
-        ['p08', 'next-app', 1, 0, 'none', [], 'P2'],
+        ['p08', 'next-app', 0, 0, 'none', [], 'P2'],
         ['p09', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p10', 'spa', 1, 1, 'desktop', [], 'P1'],
         ['p11', 'next-app', 1, 0, 'pages', [], 'P1'],
@@ -11342,11 +11342,11 @@
         ['p18', 'python', 1, 1, 'server', [], 'P0'],
         ['p19', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p20', 'pkg', 1, 1, 'none', ['nogit'], 'P2'],
-        ['p21', 'nextfs', 1, 0, 'ghcr', [], 'P1'],
+        ['p21', 'nextfs', 0, 0, 'ghcr', [], 'P1'],
         ['p22', 'next-app', 0, 0, 'pages', [], 'P2'],
         ['p23', 'spa', 1, 1, 'vercel', ['dup', 'empty'], 'ARCHIVE'],
         ['p24', 'mono', 1, 1, 'ghcr', [], 'P1'],
-        ['p25', 'python', 0, 1, 'none', [], 'P2'],
+        ['p25', 'python', 1, 1, 'none', [], 'P2'],
         ['p26', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p27', 'spa', 0, 0, 'none', ['dup', 'nogit'], 'ARCHIVE'],
         ['p28', 'docs', 1, 0, 'pages', ['dirty'], 'P2'],
@@ -11360,11 +11360,11 @@
         ['p37', 'next-app', 1, 0, 'pages', [], 'P1'],
         ['p38', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p39', 'spa', 1, 0, 'pages', [], 'P1'],
-        ['p40', 'spa', 0, 0, 'vercel', [], 'P1'],
+        ['p40', 'spa', 1, 0, 'vercel', [], 'P1'],
         ['p41', 'nextfs', 1, 1, 'server', ['name'], 'P1'],
         ['p42', 'mono', 1, 1, 'ghcr', [], 'P1'],
         ['p43', 'spa', 1, 0, 'pages', [], 'P1'],
-        ['p44', 'next-app', 0, 0, 'pages', ['mismatch', 'name'], 'P2'],
+        ['p44', 'next-app', 1, 0, 'pages', ['mismatch', 'name'], 'P2'],
         ['p45', 'next-app', 1, 1, 'none', ['dirty'], 'ARCHIVE'],
         ['p46', 'fullstack', 1, 1, 'ghcr', [], 'P1'],
         ['p47', 'spa', 1, 1, 'pages', ['dirty'], 'P1'],
@@ -11376,11 +11376,11 @@
         ['p54', 'next-app', 1, 1, 'ghcr', ['mismatch'], 'P1'],
         ['p55', 'spa', 1, 1, 'pages', ['dirty'], 'P1'],
         ['p56', 'next-app', 1, 0, 'pages', [], 'P1'],
-        ['p57', 'next-app', 0, 0, 'vercel+server', ['name'], 'P2'],
+        ['p57', 'next-app', 1, 0, 'vercel+server', ['name'], 'P2'],
         ['p58', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p59', 'next-app', 1, 0, 'pages', [], 'P2'],
-        ['p60', 'review', 0, 0, 'none', ['empty', 'dirty'], 'ARCHIVE'],
-        ['p61', 'review', 0, 0, 'none', ['empty', 'dirty'], 'ARCHIVE'],
+        ['p60', 'review', 1, 0, 'none', ['empty', 'dirty'], 'ARCHIVE'],
+        ['p61', 'review', 1, 0, 'none', ['empty', 'dirty'], 'ARCHIVE'],
         ['p62', 'next-app', 1, 0, 'pages', [], 'P1'],
         ['p63', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p64', 'nextfs', 1, 1, 'vercel', ['latest', 'dirty'], 'P1'],
@@ -11390,33 +11390,33 @@
         ['p68', 'next-app', 1, 1, 'pages', [], 'P1'],
         ['p69', 'pkg', 1, 1, 'ghcr', [], 'P1'],
         ['p70', 'next-app', 1, 0, 'pages', [], 'P2'],
-        ['p71', 'next-app', 0, 0, 'pages', ['dirty'], 'P2'],
+        ['p71', 'next-app', 1, 0, 'pages', ['dirty'], 'P2'],
         ['p72', 'next-app', 1, 0, 'pages', ['latest'], 'P1'],
         ['p73', 'pkg', 1, 0, 'npm', [], 'P0'],
-        ['p74', 'fullstack', 0, 0, 'none', [], 'P2'],
+        ['p74', 'fullstack', 1, 0, 'none', [], 'P2'],
         ['p75', 'next-app', 1, 1, 'pages', [], 'P1'],
-        ['p76', 'mono', 0, 0, 'none', ['nogit'], 'P1'],
-        ['p77', 'next-app', 0, 0, 'pages', ['dual', 'name', 'dirty'], 'P2'],
+        ['p76', 'mono', 1, 0, 'none', ['nogit'], 'P1'],
+        ['p77', 'next-app', 1, 0, 'pages', ['dual', 'name', 'dirty'], 'P2'],
         ['p78', 'nextfs', 1, 1, 'ghcr+k8s', [], 'P1'],
         ['p79', 'nextfs', 1, 0, 'ghcr', [], 'P1'],
         ['p81', 'next-app', 1, 1, 'k8s', [], 'P2'],
-        ['p82', 'next-app', 0, 0, 'pages', ['name'], 'P2'],
-        ['p83', 'next-app', 0, 0, 'pages', [], 'P2'],
+        ['p82', 'next-app', 1, 0, 'pages', ['name'], 'P2'],
+        ['p83', 'next-app', 1, 0, 'pages', [], 'P2'],
         ['p84', 'pkg', 1, 1, 'ghcr', [], 'P1'],
         ['p85', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p86', 'docs', 1, 0, 'docs', [], 'P2'],
         ['p87', 'pkg', 1, 0, 'k8s', ['dirty'], 'P2'],
         ['p88', 'review', 1, 0, 'none', ['fork', 'name'], 'ARCHIVE'],
         ['p90', 'python', 1, 0, 'none', ['fork'], 'ARCHIVE'],
-        ['p92', 'docs', 0, 0, 'none', ['dirty', 'fork'], 'ARCHIVE'],
+        ['p92', 'docs', 1, 0, 'none', ['dirty', 'fork'], 'ARCHIVE'],
         ['p94', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p95', 'mono', 1, 1, 'ghcr', '', 'P2'],
         ['p96', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p97', 'mono', 0, 0, 'none', '', 'P2'],
         ['p98', 'mono', 1, 0, 'pages', '', 'P2'],
-        ['p99', 'spa', 0, 1, 'ghcr', '', 'P2'],
+        ['p99', 'spa', 1, 1, 'ghcr', '', 'P2'],
         ['p100', 'mono', 1, 0, 'pages', '', 'P2'],
-        ['p101', 'mono', 0, 0, 'none', '', 'P2'],
+        ['p101', 'mono', 1, 0, 'none', '', 'P2'],
         ['p102', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p103', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p104', 'spa', 1, 0, 'pages', '', 'P2'],
@@ -11425,7 +11425,7 @@
         ['p107', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p108', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p109', 'mono', 1, 0, 'pages', '', 'P2'],
-        ['p110', 'mono', 0, 0, 'none', '', 'P2'],
+        ['p110', 'mono', 1, 0, 'none', '', 'P2'],
         ['p111', 'pkg', 1, 0, 'pages', '', 'P2'],
         ['p112', 'pkg', 1, 0, 'pages', '', 'P2'],
         ['p113', 'mono', 1, 0, 'pages', '', 'P2'],
@@ -11435,8 +11435,8 @@
         ['p117', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p118', 'mono', 1, 0, 'pages', '', 'P2'],
         ['p119', 'mono', 0, 0, 'none', '', 'P2'],
-        ['p120', 'spa', 0, 0, 'none', '', 'P2'],
-        ['p121', 'pkg', 0, 0, 'none', '', 'P2'],
+        ['p120', 'spa', 1, 0, 'none', '', 'P2'],
+        ['p121', 'pkg', 1, 0, 'none', '', 'P2'],
         ['p122', 'spa', 0, 0, 'none', '', 'P2'],
         ['p123', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p124', 'spa', 1, 0, 'pages', [], 'P1'],
@@ -11483,7 +11483,7 @@
         ['p165', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p166', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p167', 'python', 1, 0, 'pages', [], 'P2'],
-        ['p168', 'spa', 0, 0, 'pages', [], 'P2'],
+        ['p168', 'spa', 1, 0, 'pages', [], 'P2'],
         ['p169', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p170', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p171', 'spa', 1, 0, 'pages', [], 'P2'],
@@ -11495,7 +11495,7 @@
         ['p177', 'spa', 1, 0, 'pages', [], 'P1'],
         ['p178', 'next-app', 1, 0, 'pages', [], 'P2'],
         ['p179', 'python', 1, 0, 'pages', [], 'P2'],
-        ['p180', 'spa', 0, 0, 'pages', [], 'P2'],
+        ['p180', 'spa', 1, 0, 'pages', [], 'P2'],
         ['p181', 'next-app', 1, 0, 'pages', [], 'P1'],
 
       ];
@@ -11506,175 +11506,286 @@
 
       /* 模版库方案数据 */
       const STD_TEMPLATES = [
-        {
-          icon: '🚀',
-          name: 'YYC3-Template-NextJS', tplKey: 'nextfs',
-          zh: '全栈应用模版（对标 YYC3-Management）。API Routes + PG/Redis，Docker 多阶段构建，开箱即用 compose。',
-          en: 'Fullstack app template (modeled on YYC3-Management). API Routes + PG/Redis, multi-stage Docker, compose included.',
-          stack: 'next ^16.2 · react ^19.2 · tailwind ^4.3 · shadcn · zustand · zod · vitest ^4.1 · pnpm · Node 22',
-          files: ['app/', 'components/ui/', 'Dockerfile', 'compose(PG+Redis)', '.env.example', 'husky+commitlint', 'ci.yml'],
-        },
-        {
-          icon: '⚡',
-          name: 'YYC3-Template-SPA', tplKey: 'spa',
-          zh: '纯前端 SPA 模版（对标 17 个 Figma Make 世代项目）。base:"./" 适配 Pages 与任意子路径。',
-          en: 'Pure SPA template (for the 17 Figma-Make-generation projects). base:"./" fits Pages and any sub-path.',
-          stack: 'vite ^7 · react ^19.2 · tailwind ^4.3 · zustand · react-router · vitest · pnpm',
-          files: ['src/', 'components/ui/', 'nginx Dockerfile(可选)', 'deploy-pages.yml', '.editorconfig', '.prettierrc'],
-        },
-        {
-          icon: '📦',
-          name: 'YYC3-Template-Package', tplKey: 'pkg',
-          zh: 'npm 共享包模版（对标 @yyc3/i18n-core）。终结复制粘贴传播，让共享代码真正以包复用。',
-          en: 'Shared npm package template (modeled on @yyc3/i18n-core). End copy-paste propagation — reuse as real packages.',
-          stack: 'tsup(ESM/CJS+dts) · vitest · changesets · publishConfig: public',
-          files: ['src/', 'tsup.config.ts', 'changesets/', 'release.yml', 'CHANGELOG.md', 'SECURITY.md'],
-        },
-        {
-          icon: '🐍',
-          name: 'YYC3-Template-Python-AI', tplKey: 'python',
-          zh: 'AI 后端服务模版（对标 0379-World / NAS-ECS api）。RAG 场景自带 pgvector compose。',
-          en: 'AI backend template (modeled on 0379-World / NAS-ECS api). pgvector compose bundled for RAG.',
-          stack: 'FastAPI · uvicorn · SQLAlchemy · ruff · pytest · Docker multi-stage',
-          files: ['app/', 'tests/', 'Dockerfile', 'compose(pgvector)', '.env.example', 'ci-python'],
-        },
-        {
-          icon: '🏛️',
-          name: 'YYC-Cube/.github（org 共享仓库）', tplKey: null,
-          zh: 'org 级共享基建：5 个可复用 workflow + 组织健康文件 + 依赖更新默认策略。所有仓库一行调用。',
-          en: 'Org-level shared infra: 5 reusable workflows + org health files + default dep-update policy. One-line call for every repo.',
-          stack: 'ci-node / ci-python / deploy-pages / docker-ghcr / release-npm（workflow_call）',
-          files: ['workflow-templates', 'ISSUE_TEMPLATE', 'PULL_REQUEST_TEMPLATE', 'SECURITY.md', 'renovate.json'],
-        },
-        {
-          icon: '🎵',
-          name: 'YYC3-Template-MultiPlatform（MoYu（沫语）五端生产包模板库）', tplKey: null,
-          zh: '五端生产包模板库（源自 MoYu（沫语）音乐播放器；Gitea 主源 template=true）：一套 React + Vite 源码产出 Web / PWA / Android APK（Capacitor 8，品牌命名 MoYu-v{version}-{buildType}.apk，四层自适应图标 + 深色启动图）/ iOS App（Capacitor 8 SPM）/ Desktop（Tauri 2，macOS/Windows/Linux），内置 templates/library.json 目录与 templates/culture.json 文化要素包、全端命名指导规范、YYC³ 文化带入规划、template:info/init/verify 脚本、scripts/generate-brand-icons.py 图标派生脚本、四端版本锚点、5 条 CI/CD 工作流与全链路提示词闭环。',
-          en: 'Five-platform production Template Library (from the MoYu music player repo; Gitea primary template=true): one React + Vite source ships Web / PWA / Android APK (Capacitor 8, brand-named MoYu-v{version}-{buildType}.apk, four-layer adaptive icon + dark splash) / iOS App (Capacitor 8 SPM) / Desktop (Tauri 2, macOS/Windows/Linux), with templates/library.json catalog, templates/culture.json culture kit, naming/culture guides, template:info/init/verify scripts, scripts/generate-brand-icons.py, four-platform version anchors, five CI/CD workflows and a full-chain prompt closed loop.',
-          stack: 'React 19 · Vite 8 · Tailwind 4 · TypeScript 5.7 · vite-plugin-pwa · Capacitor 8 (Android/iOS SPM) · Tauri 2 (Rust) · Vitest 5 · Playwright · GitHub Pages',
-          files: ['TEMPLATE.md', 'template.manifest.json', 'templates/library.json', 'templates/culture.json', 'scripts/template-info.mjs', 'scripts/init-template.mjs', 'scripts/verify-template.mjs', 'android/', 'ios/', 'src-tauri/', '5 workflows', 'docs/ 命名规范 · 文化规划 · 提示词闭环 00–08'],
-        },
-      ];
+  {
+    "icon": "🚀",
+    "name": "YYC3-Template-NextJS",
+    "tplKey": "nextfs",
+    "zh": "全栈应用模版（Gitea 源仓 + GitHub 镜像 YYC3-Template-NextJS）。Next.js App Router + PG/Redis compose，Docker 多阶段构建。",
+    "en": "Fullstack app template (Gitea source + GitHub mirror YYC3-Template-NextJS). Next.js App Router + PG/Redis compose, multi-stage Docker.",
+    "stack": "next · react 19 · tailwind 4 · @yyc3/ui · zod · vitest · pnpm · commitlint",
+    "files": [
+      "app/",
+      "components/",
+      "lib/",
+      "Dockerfile",
+      "docker-compose.yml",
+      "vitest.config.ts",
+      "eslint.config.mjs",
+      "README.md"
+    ]
+  },
+  {
+    "icon": "⚡",
+    "name": "YYC3-Template-Electron",
+    "tplKey": null,
+    "zh": "Electron 桌面应用模板（Gitea 私有源仓；源自 22 区旗舰 Cloud-Intelli-Matrix 拆分），Vite + React + MUI + electron-builder。",
+    "en": "Electron desktop app template (private Gitea source; split from Cloud-Intelli-Matrix), Vite + React + MUI + electron-builder.",
+    "stack": "electron · vite · react 19 · @mui/material · @yyc3/theme · zustand · TypeScript",
+    "files": [
+      "electron/",
+      "src/",
+      "public/",
+      "electron-builder.yml",
+      "vite.config.ts",
+      "USAGE.md",
+      "README.md"
+    ]
+  },
+  {
+    "icon": "📦",
+    "name": "YYC3-Template-Package",
+    "tplKey": "pkg",
+    "zh": "npm 共享包模板（Gitea 私有源仓，已配置 Gitea Actions 兼容 CI），tsconfig 基座 + eslint 预设；对应 Package-Ops 包治理模板线。",
+    "en": "Shared npm package template (private Gitea source, Gitea Actions-compatible CI), tsconfig base + eslint preset; aligns with Package-Ops governance.",
+    "stack": "TypeScript · pnpm · eslint · tsconfig.base",
+    "files": [
+      "src/",
+      "public/",
+      "tsconfig.base.json",
+      "eslint-preset.cjs",
+      "README.md"
+    ]
+  },
+  {
+    "icon": "🏛️",
+    "name": "YYC3-Blueprints",
+    "tplKey": null,
+    "zh": "行业蓝图模板仓（Gitea 源 + GitHub 镜像）：T00 组件画廊 + T01–T20 共 20 套 Next.js 行业骨架与共享层，可脚本校验。",
+    "en": "Industry blueprint template repo (Gitea source + GitHub mirror): T00 component gallery + T01-T20 Next.js industry skeletons and shared layer with verify scripts.",
+    "stack": "Next.js · React · TypeScript · _shared · scripts-verify",
+    "files": [
+      "T00-component-gallery/",
+      "T01–T20 行业骨架",
+      "_shared/",
+      "_blueprint/",
+      "scripts-verify/",
+      "README.md"
+    ]
+  },
+  {
+    "icon": "🎵",
+    "name": "YYC3-Music-Player-APP（MoYu 五端生产包模板库）",
+    "tplKey": null,
+    "zh": "五端生产包模板库（Gitea template=true 主源，GitHub 镜像 YYC3-Music-Player-APP）：一套 React + Vite 源码产出 Web / PWA / Android APK（Capacitor 8）/ iOS（Capacitor 8 SPM）/ Desktop（Tauri 2），内置 library/culture 目录、模板脚本与 5 条 CI/CD 工作流。",
+    "en": "Five-platform production template library (Gitea template=true source, GitHub mirror YYC3-Music-Player-APP): one React + Vite source ships Web / PWA / Android APK (Capacitor 8) / iOS (Capacitor 8 SPM) / Desktop (Tauri 2), with library/culture catalogs, template scripts and five CI/CD workflows.",
+    "stack": "React 19 · Vite · Tailwind 4 · TypeScript · Capacitor 8 · Tauri 2 · Vitest · Playwright",
+    "files": [
+      "templates/library.json",
+      "templates/culture.json",
+      "android/",
+      "ios/",
+      "src-tauri/",
+      "scripts/",
+      "5 workflows（ci / deploy-pages / android-apk / ios-build / desktop-build）"
+    ]
+  },
+  {
+    "icon": "🏛️",
+    "name": "YanYuCloudCube/.github（org 共享仓库，GitHub）",
+    "tplKey": null,
+    "zh": "组织门面与社区健康文件仓库（GitHub YanYuCloudCube/.github；本地镜像 mirrors/github-org/dot-github）：CODEOWNERS / ISSUE_TEMPLATE / PULL_REQUEST_TEMPLATE / profile；可复用 workflow_call 共享流水线目前为规划项，尚未建立（YYC-Cube/.github 也不存在）。",
+    "en": "Org front door and community health files repo (GitHub YanYuCloudCube/.github; local mirror mirrors/github-org/dot-github): CODEOWNERS / ISSUE_TEMPLATE / PULL_REQUEST_TEMPLATE / profile. Reusable workflow_call pipelines are still planned and not yet created (YYC-Cube/.github does not exist either).",
+    "stack": "GitHub community health files · profile README · CODEOWNERS",
+    "files": [
+      "CODEOWNERS",
+      "ISSUE_TEMPLATE/",
+      "PULL_REQUEST_TEMPLATE.md",
+      "profile/"
+    ]
+  }
+];
 
       /* CI/CD 数据 */
       const STD_CICD = {
-        verdict: {
-          zh: '高度可行 —— 全组织仓库 100% 在 GitHub（org: YYC-Cube），无 GitLab/Jenkins 沉没成本；109/116 项目已有 Actions 基础、共 373 个 workflow 可渐进替换；部署通道与 *.yyc3.top 域名体系完全匹配。建议「共享 .github + 分类模版」双轨推进，P0 试点 5 仓验证后批量铺开。',
-          en: 'Highly feasible — all org repos are 100% on GitHub (org: YYC-Cube), zero GitLab/Jenkins sunk cost; 109/116 projects already run Actions with 373 workflows replaceable progressively; deploy channels match the *.yyc3.top domain system. Adopt "shared .github + categorized templates" dual-track; pilot on 5 repos (P0), then batch rollout.',
-        },
-        evidences: [
-          { zh: '组织统一：115 个 remote 指向 github.com/YYC-Cube（115 SSH）；另 1 仓 YYC3-MusAI 指向内网 Gitea，无第二公网平台。', en: 'Unified org: 115 remotes point to github.com/YYC-Cube (115 SSH); 1 repo YYC3-MusAI points to the intranet Gitea — no second public platform.' },
-          { zh: 'Actions 已验证：109 个项目共 373 个 workflow 文件（顶层口径）、头部仓库（Hermes-Agent 37 条、Pai-Platform 11、Pai 11、UI-DS 10、Smart-City 10）跑通全链路。', en: 'Actions proven: 109 projects carry 373 top-level workflow files; top repos (Hermes-Agent 37, Pai-Platform 11, Pai 11, UI-DS 10, Smart-City 10) run end-to-end.' },
-          { zh: '容器基础现成：33 个仓根 Dockerfile + 33 个仓根 compose（多环境拆分成熟），GHCR 通道迁移成本低。', en: 'Container base ready: 33 root Dockerfiles + 33 root compose files (mature multi-env splits), low cost to move to GHCR.' },
-          { zh: '包管理已定：pnpm 为家族主流（49 个顶层 workspace 文件），7 仓仍有 Bun lock 待迁移。', en: 'PackageManager settled: pnpm is the family mainstream (49 top-level workspace files); 7 repos still carry Bun locks pending migration.' },
-          { zh: '域名体系就绪：*.yyc3.top / *.yyc3.fun / *.yyc3.vip / *.yyc3.cn 四主域共 147 个唯一域名已映射（见《YYC3-项目域名总览-20261224》）。', en: 'Domain system ready: 4 zones (top / fun / vip / cn) with 147 unique domains mapped (see Domain Overview 2026-12-24).' },
-        ],
-        pipeline: [
-          { zh: 'pnpm install', sub: { zh: 'corepack + 缓存', en: 'corepack + cache' } },
-          { zh: 'lint', sub: { zh: 'eslint 9 扁平', en: 'eslint 9 flat' } },
-          { zh: 'type-check', sub: { zh: 'tsc --noEmit', en: 'tsc --noEmit' } },
-          { zh: 'test', sub: { zh: 'vitest + coverage', en: 'vitest + coverage' } },
-          { zh: 'build', sub: { zh: 'next/vite build', en: 'next/vite build' } },
-          { zh: 'deploy', sub: { zh: 'Pages / GHCR', en: 'Pages / GHCR' } },
-        ],
-        channels: [
-          { k: 'pages', zh: 'GitHub Pages —— 静态 SPA/官网（域名 *.yyc3.top 现状，强制 HTTPS）', en: 'GitHub Pages — static SPAs/sites (current *.yyc3.top domains, enforce HTTPS)' },
-          { k: 'ghcr', zh: 'GHCR Docker —— 全栈应用 buildx 多阶段推送 ghcr.io/yyc3/*，服务器拉取部署', en: 'GHCR Docker — fullstack apps via buildx to ghcr.io/yyc3/*, pulled by servers' },
-          { k: 'vercel', zh: 'Vercel/Netlify —— 6 个存量托管项目保留（vercel.json ×5 + netlify.toml ×1）', en: 'Vercel/Netlify — keep 6 existing hosted projects (vercel.json ×5 + netlify.toml ×1)' },
-          { k: 'server', zh: '自有服务器 —— deploy-to-yyc3-33.sh / 宝塔脚本项目，CI 产出制品后 SSH 部署', en: 'Own servers — deploy-to-yyc3-33.sh / BT-panel projects; CI artifacts deployed via SSH' },
-          { k: 'npm', zh: 'npm 发布 —— 共享包（@yyc3/* scope）走 changesets 自动版本', en: 'npm publish — shared packages (@yyc3/* scope) via changesets auto-versioning' },
-        ],
-        adoptCode: [
-          'jobs:',
-          '  ci:',
-          '    uses: YYC-Cube/.github/.github/workflows/ci-node.yml@v1',
-          '    with:',
-          '      node-version: "22"',
-          '      package-manager: pnpm',
-        ].join('\n'),
-        governance: [
-          { zh: '<b>Medical</b>：next ^16.2 配 react ^18.3 —— Next 16 要求 React 19，属硬性错配', en: '<b>Medical</b>: next ^16.2 with react ^18.3 — Next 16 requires React 19, a hard mismatch' },
-          { zh: '<b>DataNexus</b>：几乎全部依赖写 latest —— 构建不可复现', en: '<b>DataNexus</b>: nearly all deps on latest — unreproducible builds' },
-          { zh: '<b>26 个仓库 ≥5 条未提交变更</b>：含 Pivotmatrix-Ops-Panel(1644)、AI-Dev(277)、Baby-MoChen(101)、Enterprise-Management-System(62)', en: '<b>26 repos with ≥5 uncommitted changes</b>: incl. Pivotmatrix-Ops-Panel(1644), AI-Dev(277), Baby-MoChen(101), Enterprise-Management-System(62)' },
-          { zh: '<b>目录名漂移</b>：2026-12-25 已全部收口（5→0）——AI-Dev→AI-DEV、AI-FAmily-Agent→AI-Family-Agents、Dong-Music→Dong-MusAI、HaiLan-Pro→HaiLanPro、nvidia-workbench→NVIDIA-DGX-Workbench 目录改名对齐 origin', en: '<b>Name drift</b>: cleared 2026-12-25 (5→0) — AI-Dev→AI-DEV, AI-FAmily-Agent→AI-Family-Agents, Dong-Music→Dong-MusAI, HaiLan-Pro→HaiLanPro, nvidia-workbench→NVIDIA-DGX-Workbench dirs renamed to match origin' },
-          { zh: '<b>分支混用</b>：101 main + 1 master（AI-Center）+ 14 个 feature/工作分支', en: '<b>Branch mix</b>: 101 main + 1 master (AI-Center) + 14 feature/work branches' },
-          { zh: '<b>双胞胎项目</b>：Administration ×2、CloudPivot ×3 待归并（Customer-Care 2026-12-24 已合并，Cente 归档）', en: '<b>Twin projects</b>: Administration ×2, CloudPivot ×3 pending merge (Customer-Care merged 2026-12-24, Cente archived)' },
-          { zh: '<b>工具链多代并存</b>：TS 5/6/7、eslint 8/9/10、vite 5/6/7/8、vitest 1-4', en: '<b>Multi-gen toolchain</b>: TS 5/6/7, eslint 8/9/10, vite 5/6/7/8, vitest 1-4' },
-          { zh: '<b>prettier 规则冲突</b>：semi / printWidth / arrowParens 各项目互相矛盾', en: '<b>prettier conflicts</b>: semi / printWidth / arrowParens contradict across repos' },
-          { zh: '<b>规范缺位</b>：2 个非 git 目录待补版本控制（Administration-copilot-worktree、Agent-Builder-Visual-AI-Workflow-Builder）', en: '<b>Missing standards</b>: 2 non-git dirs pending version control (Administration-copilot-worktree, Agent-Builder-Visual-AI-Workflow-Builder)' },
-        ],
-        roadmap: [
-          { tag: 'P0 · 2 周', color: '#ef4444', zh: '建 .github org 仓库 + 4 个模版仓库；试点接入 Management / Dynasty-Framework / i18n-Core / Auraflow / 0379-World', en: 'Create .github org repo + 4 template repos; pilot on Management / Dynasty-Framework / i18n-Core / Auraflow / 0379-World' },
-          { tag: 'P1 · 1-2 月', color: '#f97316', zh: '103 个 P1 项目套模版 + reusable CI；Bun→pnpm 迁移；统一 prettier/eslint/commitlint', en: '103 P1 projects adopt templates + reusable CI; Bun→pnpm migration; unified prettier/eslint/commitlint' },
-          { tag: 'P2 · 并行', color: '#64748b', zh: '60 个低活跃项目保 CI 绿灯 + 锁版本，暂不深度改造', en: '60 low-activity projects: keep CI green + pin versions, no deep refactor yet' },
-          { tag: 'ARCHIVE · 持续', color: '#475569', zh: '10 个归档候选（空壳/重复/研究 fork）确认后 gh repo archive，收缩维护面', en: '10 archive candidates (empty/dup/research forks) — confirm then gh repo archive' },
-        ],
-      };
+  "verdict": {
+    "zh": "高度可行且已进入常态运行 —— Gitea `yyc3` 181 仓（178 活跃 + 3 归档）为唯一写入端，GitHub 178 仓（166 活跃 + 12 归档）为只读镜像，NAS `repo-map.tsv` 163 条映射最近一轮巡检 checked=163 / synced=160 / pushed=3 / failed=0；本地 188 仓中 177 仓有 workflow（530 个文件），175 份 HUB 档案可定位路径 174 个中 166 个已有 CI；Gitea 未归档有 main 的 178 仓分支保护 178/178 合规。建议新项目直接套现成模板（Gitea Actions 兼容写法），存量按 Gitea 分支 + PR 推进。",
+    "en": "Highly feasible and now in steady operation — Gitea yyc3 181 repos (178 active + 3 archived) is the sole write source; GitHub 178 repos (166 active + 12 archived) is a read-only mirror; NAS repo-map.tsv holds 163 mappings, latest mirror run checked=163 / synced=160 / pushed=3 / failed=0. Locally 177 of 188 repos carry workflows (530 files); 166 of 174 locatable HUB archives have CI; all 178 non-archived Gitea repos with main pass branch protection verification (178/178). New projects should adopt existing templates (Gitea Actions compatible); the rest move via Gitea branches + PRs."
+  },
+  "evidences": [
+    {
+      "zh": "协作模型：Gitea `yyc3` 181 仓（全 private；3 归档：YYC3-AI-Family-API-Console / leisure-probe / push-diag-tmp，后两者为空诊断仓）；GitHub 178 仓（YYC-Cube 172 + YanYuCloudCube 6；166 活跃 + 12 归档；0 私有 / 0 fork）；NAS cron `mirror-main` 每 10 分钟 ff-only 推送；repo-map 163 条映射；Gitea 未映射 18 = 15 活跃私有 + 3 归档（有意不镜像）。",
+      "en": "Collaboration model: Gitea yyc3 has 181 repos (all private; 3 archived: YYC3-AI-Family-API-Console, leisure-probe, push-diag-tmp, the latter two empty diagnostics); GitHub has 178 repos (YYC-Cube 172 + YanYuCloudCube 6; 166 active + 12 archived; 0 private / 0 forks); NAS cron mirror-main pushes ff-only every 10 minutes; repo-map has 163 mappings; 18 Gitea repos are unmapped = 15 active private + 3 archived (intentionally unmirrored)."
+    },
+    {
+      "zh": "CI 覆盖：本地 188 仓中 177 仓有 workflow（530 个文件；活跃 166 仓中 158 仓有 CI、8 仓无 CI、491 个文件）；175 份 HUB 档案可定位 174 个，其中 166 已有 CI、8 条待补或为历史档案（p119 YYC3-APPS 无本地路径）；Gitea Actions act_runner（ubuntu-latest，并发 2）已在 NAS 运行。",
+      "en": "CI coverage: 177 of 188 local repos carry workflows (530 files; among 166 active repos, 158 have CI, 8 have none, 491 files); 174 of 175 HUB archives are locatable and 166 have CI, 8 pending or historical (p119 YYC3-APPS has no local path); Gitea Actions act_runner (ubuntu-latest, concurrency 2) runs on the NAS."
+    },
+    {
+      "zh": "Gitea Actions 兼容经验：NAS 无外网，`actions/setup-python` 会失败（改用容器 python3）；actions 固定 commit SHA；`upload-artifact@v3` 不可用、`@v4` 在 Gitea 需按 `github.server_url` 分流；pnpm 11 用 `pnpm-workspace.yaml` 的 `allowBuilds` 放行原生构建；Playwright/E2E 不在 NAS runner 运行；job 容器上限 3GB 内存 / 无 swap / 1024 进程。",
+      "en": "Gitea Actions lessons: the NAS has no external internet, so actions/setup-python fails (use container python3); pin actions by commit SHA; upload-artifact@v3 is unavailable and @v4 needs github.server_url branching on Gitea; pnpm 11 uses pnpm-workspace.yaml allowBuilds for native builds; never run Playwright/E2E on the NAS runner; job containers are capped at 3GB RAM / no swap / 1024 processes."
+    },
+    {
+      "zh": "分支保护与镜像：Gitea 未归档有 main 的 178 仓保护 178/178 合规（PR-only，禁直推 / 强推 / 删除；`scripts/gitea-branch-protect.py --verify`）；GitHub 端只读镜像，禁止 GitHub 侧 merge / 直推；2026-12-30 镜像巡检 0 失败；Smart-Service-Engine、Package-Ops 分叉已用 merge commit 收口并纳入映射。",
+      "en": "Protection and mirroring: all 178 non-archived Gitea repos with main pass branch protection verification (178/178; PR-only, no direct push / force / delete; scripts/gitea-branch-protect.py --verify); GitHub is read-only and must not receive merges or direct pushes; mirror run on 2026-12-30 had 0 failures; Smart-Service-Engine and Package-Ops divergences were closed with merge commits and mapped."
+    },
+    {
+      "zh": "域名体系：`REPO_SITES` 154 条映射 / 146 个唯一域名 / 4 主域（`yyc3.top` 69 · `yyc3.fun` 47 · `yyc3.vip` 37 · `yyc3.cn` 1），见 `docs/YYC3-项目域名总览.md` v1.0.5。",
+      "en": "Domain system: REPO_SITES has 154 mappings / 146 unique domains / 4 zones (yyc3.top 69, yyc3.fun 47, yyc3.vip 37, yyc3.cn 1); see docs/YYC3-项目域名总览.md v1.0.5."
+    }
+  ],
+  "pipeline": [
+    {
+      "zh": "pnpm install",
+      "sub": {
+        "zh": "frozen-lockfile + 缓存",
+        "en": "frozen-lockfile + cache"
+      }
+    },
+    {
+      "zh": "lint",
+      "sub": {
+        "zh": "eslint 9 扁平",
+        "en": "eslint 9 flat"
+      }
+    },
+    {
+      "zh": "type-check",
+      "sub": {
+        "zh": "tsc --noEmit",
+        "en": "tsc --noEmit"
+      }
+    },
+    {
+      "zh": "test",
+      "sub": {
+        "zh": "vitest / jest + coverage",
+        "en": "vitest / jest + coverage"
+      }
+    },
+    {
+      "zh": "build",
+      "sub": {
+        "zh": "next / vite build",
+        "en": "next / vite build"
+      }
+    },
+    {
+      "zh": "deploy",
+      "sub": {
+        "zh": "Pages / GHCR",
+        "en": "Pages / GHCR"
+      }
+    }
+  ],
+  "channels": [
+    {
+      "k": "pages",
+      "zh": "GitHub Pages —— 静态 SPA / 官网（`.yyc3.fun` / `*.yyc3.top` 等，强制 HTTPS）",
+      "en": "GitHub Pages — static SPAs / sites (.yyc3.fun / *.yyc3.top etc., enforce HTTPS)"
+    },
+    {
+      "k": "ghcr",
+      "zh": "GHCR Docker —— 全栈应用 buildx 多阶段推送 ghcr.io/yyc3/*，服务器拉取部署",
+      "en": "GHCR Docker — fullstack apps via buildx to ghcr.io/yyc3/*, pulled by servers"
+    },
+    {
+      "k": "vercel",
+      "zh": "Vercel/Netlify —— 存量托管项目保留（vercel.json / netlify.toml）",
+      "en": "Vercel/Netlify — keep existing hosted projects (vercel.json / netlify.toml)"
+    },
+    {
+      "k": "server",
+      "zh": "自有服务器 —— deploy-to-yyc3-33.sh / 宝塔脚本项目，CI 产出制品后 SSH 部署",
+      "en": "Own servers — deploy-to-yyc3-33.sh / BT-panel projects; CI artifacts deployed via SSH"
+    },
+    {
+      "k": "npm",
+      "zh": "npm 发布 —— 共享包（@yyc3/* scope）走 changesets / 版本锚定",
+      "en": "npm publish — shared packages (@yyc3/* scope) via changesets / version anchor"
+    }
+  ],
+  "adoptCode": "# 每个仓在 .github/workflows/ci.yml 落一份（Gitea Actions 兼容：checkout 固定 SHA、不用 setup-python）\njobs:\n  ci:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262\n      - uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa\n      - run: pnpm install --frozen-lockfile\n      - run: pnpm lint && pnpm test && pnpm build",
+  "governance": [
+    {
+      "zh": "<b>已收口（2026-12-30）</b>：personal/ 与 ops/ 归档 `_archive/retired/`；API-Matrix / APPS-HUB 空仓清理；GitHub legacy-only 3 仓归档；Gitea 3 仓大小写对齐；归档 6 仓移 `_archive/cold/`；目录名漂移 5→0。",
+      "en": "<b>Closed (2026-12-30)</b>: personal/ and ops/ archived to _archive/retired/; API-Matrix and APPS-HUB placeholders removed; 3 GitHub-only legacy repos archived; 3 Gitea repos case-aligned; 6 archived repos moved to _archive/cold/; directory name drift 5 to 0."
+    },
+    {
+      "zh": "<b>分叉收口</b>：Smart-Service-Engine PR#1（Gitea main 0890032，GitHub 35b1d89 为祖先）；Package-Ops PR#1（Gitea main 2fa5b99 合入 GitHub a772893/W24–W25 并纳入 repo-map）；Knowledge-Base PR#13 把 GitHub 独有 4 个 Dependabot 提交并入 Gitea main（4.4GB 外部盘仓维持有意不镜像）。",
+      "en": "<b>Divergences closed</b>: Smart-Service-Engine PR#1 (Gitea main 0890032, GitHub 35b1d89 is an ancestor); Package-Ops PR#1 (Gitea main 2fa5b99 merged GitHub a772893/W24-W25 and joined repo-map); Knowledge-Base PR#13 merged GitHub-only 4 Dependabot commits into Gitea main (4.4GB external repo remains intentionally unmirrored)."
+    },
+    {
+      "zh": "<b>CI 现状</b>：Official-Website backend lint 恢复（backend devDeps 补 @eslint/js ^9.39.5 + lockfile）；HUB / OpsPanel / Template-Package CI 去除 setup-python 以兼容 Gitea runner；HUB CI 修复已合入 main，待 runner 空闲执行。",
+      "en": "<b>CI status</b>: Official-Website backend lint restored (backend devDeps adds @eslint/js ^9.39.5 + lockfile); HUB / OpsPanel / Template-Package CI drop setup-python for the Gitea runner; HUB CI fix merged to main, awaiting a free runner slot."
+    },
+    {
+      "zh": "<b>Gitea-only 18</b>：15 个活跃私有（YYC3-Team-Docs / Brand-Assets / Official-Website / Template-Electron / Template-Package / Edu-AI-Question / Enterprise-Blueprint / OpsPanel / MiniMax-3 / API-0379-world / AI-Family-Agent-Standards / duoduan-database-docs / yyc3-nas-ops / yyc3-pipeline-demo / Knowledge-Base）+ 3 归档；按有意不镜像保留。",
+      "en": "<b>Gitea-only 18</b>: 15 active private (YYC3-Team-Docs / Brand-Assets / Official-Website / Template-Electron / Template-Package / Edu-AI-Question / Enterprise-Blueprint / OpsPanel / MiniMax-3 / API-0379-world / AI-Family-Agent-Standards / duoduan-database-docs / yyc3-nas-ops / yyc3-pipeline-demo / Knowledge-Base) + 3 archived; intentionally kept unmirrored."
+    },
+    {
+      "zh": "<b>数据口径遗留</b>：`PROJECT_TAGS` CI 列已按 2026-12-30 本地扫描刷新；风险列（mismatch / latest / dirty / name 等）仍为 2026-12-25 审计基线；p119 YYC3-APPS 无本地路径、若干旧 titleEn 由 `REPO_PATH` 别名兜底；六域资产 md 主源仍为 v1.3.3（872 条，2026-12-09 落款）。",
+      "en": "<b>Data caveats</b>: PROJECT_TAGS CI column refreshed by the 2026-12-30 local scan; risk tags (mismatch / latest / dirty / name etc.) remain the 2026-12-25 audit baseline; p119 YYC3-APPS has no local path and several legacy titleEn values are aliased in REPO_PATH; six-domain asset md source remains v1.3.3 (872 entries, dated 2026-12-09)."
+    }
+  ],
+  "roadmap": [
+    {
+      "tag": "P0 · 已完成",
+      "color": "#22c55e",
+      "zh": "模板仓就位：YYC3-Template-NextJS / Electron / Package / Blueprints / Music-Player-APP（template=true）+ YanYuCloudCube/.github 组织门面。",
+      "en": "Templates in place: YYC3-Template-NextJS / Electron / Package / Blueprints / Music-Player-APP (template=true) + YanYuCloudCube/.github org front door."
+    },
+    {
+      "tag": "P1 · 进行中",
+      "color": "#f97316",
+      "zh": "175 档案已有 CI 166 个（本地扫描）；8 条待补或历史档案（AI-Center / Comic-ai-manju-studio / Comic-minimax-h3 / Skills-standard / Blueprints / Agent-Builder-Visual / CloudPivot-unversioned 等）。",
+      "en": "166 of 175 archives have CI (local scan); 8 pending or historical (AI-Center / Comic-ai-manju-studio / Comic-minimax-h3 / Skills-standard / Blueprints / Agent-Builder-Visual / CloudPivot-unversioned etc.)."
+    },
+    {
+      "tag": "P2 · 并行",
+      "color": "#64748b",
+      "zh": "Gitea Actions 兼容治理：去 setup-python、artifact 按 server_url 分流、pnpm allowBuilds、重任务留 GitHub 侧，避免 NAS 4c/32G 过载。",
+      "en": "Gitea Actions compatibility: drop setup-python, branch artifacts by server_url, pnpm allowBuilds, keep heavy jobs on GitHub to protect the 4c/32G NAS."
+    },
+    {
+      "tag": "ARCHIVE · 已完成",
+      "color": "#475569",
+      "zh": "归档 3 个 Gitea archived（含 2 个空诊断仓）+ GitHub 12 archived；Gitea-only 18 分类保留（15 活跃私有 + 3 归档）。",
+      "en": "Archived: 3 Gitea archived (incl. 2 empty diagnostics) + 12 GitHub archived; Gitea-only 18 retained (15 active private + 3 archived)."
+    }
+  ]
+};
 
       /* 快速落地脚本 */
       const STD_SCRIPTS = [
-        {
-          title: { zh: '① P0 试点：接入 org 统一 CI（以 Management 为例）', en: '① P0 pilot: adopt org unified CI (Management example)' },
-          code: [
-            'cd /Users/yanyu/YYC-Cube/apps/business/YYC3-Management',
-            'mkdir -p .github/workflows',
-            "cat > .github/workflows/ci.yml <<'YML'",
-            'name: CI',
-            'on:',
-            '  push: { branches: [main] }',
-            '  pull_request: { branches: [main] }',
-            'jobs:',
-            '  ci:',
-            '    uses: YYC-Cube/.github/.github/workflows/ci-node.yml@v1',
-            '    with:',
-            '      node-version: "22"',
-            '      package-manager: pnpm',
-            'YML',
-            'git add .github && git commit -m "ci: adopt org reusable workflow" && git push',
-            'gh run watch',
-          ].join('\n'),
-        },
-        {
-          title: { zh: '② P1 批量：统一 pnpm + 写入标准 CI（遍历全部 Node 项目）', en: '② P1 batch: unify pnpm + write standard CI (loop all Node projects)' },
-          code: [
-            'for d in $(find /Users/yanyu/YYC-Cube/apps /Users/yanyu/YYC-Cube/components /Users/yanyu/YYC-Cube/mirrors /Users/yanyu/YYC-Cube/standards /Users/yanyu/YYC-Cube/registry /Users/yanyu/YYC-Cube/personal -maxdepth 3 -name .git -prune -exec dirname {} +); do',
-            '  [ -f "$d/package.json" ] || continue',
-            '  case "$(basename "$d")" in *worktrees*|*Knowledge-Base*|*Agent-Builder*) continue;; esac',
-            '  ( cd "$d" \\',
-            '    && npm pkg set packageManager="pnpm@10.15.0" \\',
-            '    && npm pkg set scripts.lint="eslint ." scripts.type-check="tsc --noEmit" \\',
-            '    && mkdir -p .github/workflows \\',
-            '    && printf \'%s\\n\' \'name: CI\' \'on:\' \'  push: {branches: [main]}\' \'  pull_request: {branches: [main]}\' \'jobs:\' \'  ci:\' \'    uses: YYC-Cube/.github/.github/workflows/ci-node.yml@v1\' > .github/workflows/ci.yml \\',
-            '    && git add -A .github package.json \\',
-            '    && git commit -m "chore: adopt org standard CI + pnpm" )',
-            'done',
-          ].join('\n'),
-        },
-        {
-          title: { zh: '③ 专项修复：latest 依赖锁版本（DataNexus 等）', en: '③ Targeted fix: pin latest deps (DataNexus etc.)' },
-          code: [
-            'cd /Users/yanyu/YYC-Cube/apps/finance/YYC3-DataNexus',
-            'npm install --package-lock-only',
-            'node -e "const fs=require(\'fs\');const p=JSON.parse(fs.readFileSync(\'package.json\'));const l=JSON.parse(fs.readFileSync(\'package-lock.json\')).packages;for(const s of [p.dependencies,p.devDependencies])for(const k in s)if(s[k]===\'latest\')s[k]=\'^\'+l[\'node_modules/\'+k].version;fs.writeFileSync(\'package.json\',JSON.stringify(p,null,2)+\'\\n\')"',
-            'git diff package.json',
-            'git add package.json package-lock.json && git commit -m "fix: pin latest deps to resolved versions"',
-          ].join('\n'),
-        },
-        {
-          title: { zh: '④ 批量治理：脏仓库清点 / master→main / 归档候选', en: '④ Bulk governance: dirty audit / master→main / archive candidates' },
-          code: [
-            '# 1) 脏仓库清点',
-            'for d in $(find /Users/yanyu/YYC-Cube/apps /Users/yanyu/YYC-Cube/components /Users/yanyu/YYC-Cube/mirrors /Users/yanyu/YYC-Cube/standards /Users/yanyu/YYC-Cube/registry /Users/yanyu/YYC-Cube/personal -maxdepth 3 -name .git -prune -exec dirname {} +); do [ -d "$d/.git" ] || continue',
-            '  n=$(git -C "$d" status --porcelain 2>/dev/null | wc -l | tr -d \' \')',
-            '  [ "$n" -gt 0 ] && echo "DIRTY($n) $(basename "$d") [$(git -C "$d" branch --show-current)]"',
-            'done',
-            '# 2) 统一默认分支（逐个确认后执行）',
-            '# git -C YYC3-<repo> branch -m master main && git -C YYC3-<repo> push -u origin main',
-            '# 3) 归档空壳/重复仓库（见标签矩阵 ARCHIVE 行）',
-            '# gh repo archive --yes $(git -C <dir> remote get-url origin | sed \'s#.*github.com[:/]##;s#\\.git$##\')',
-          ].join('\n'),
-        },
-      ];
+  {
+    "title": {
+      "zh": "① P0 试点：接入标准 CI（以 Management 为例，Gitea 分支 + PR）",
+      "en": "① P0 pilot: adopt standard CI (Management example, Gitea branch + PR)"
+    },
+    "code": "cd /Users/yanyu/YYC-Cube/apps/business/YYC3-Management\ngit switch -c ci/adopt-standard\nmkdir -p .github/workflows\n# 从已验证的 Gitea 兼容工作流起步（参考 apps/brand/YYC3-Official-Website/.github/workflows/ci.yml）\ncat > .github/workflows/ci.yml <<'YML'\nname: CI\non:\n  push: { branches: [main] }\n  pull_request: { branches: [main] }\n  workflow_dispatch: {}\njobs:\n  ci:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262\n      - uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa\n      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020\n        with: { node-version: '22', cache: pnpm }\n      - run: pnpm install --frozen-lockfile\n      - run: pnpm test\nYML\ngit add .github/workflows/ci.yml && git commit -m \"ci: adopt standard CI\"\ngit push -u origin ci/adopt-standard\ngt pr create --base main --head ci/adopt-standard --title \"ci: adopt standard CI\" --yes"
+  },
+  {
+    "title": {
+      "zh": "② P1 批量：只读列出没有 CI 的活跃仓（2026-12-30 实测 8 个）",
+      "en": "② P1 batch: list active repos without CI (8 as of 2026-12-30)"
+    },
+    "code": "cd /Users/yanyu/YYC-Cube\nfor d in apps/*/* components/*/* Open-Repository-APP/*; do\n  [ -d \"$d/.git\" ] || continue\n  compgen -G \"$d/.github/workflows/*.yml\" >/dev/null || \\\n  compgen -G \"$d/.github/workflows/*.yaml\" >/dev/null || echo \"NO_CI $d\"\ndone"
+  },
+  {
+    "title": {
+      "zh": "③ 专项修复：latest 依赖锁版本（DataNexus 等）",
+      "en": "③ Targeted fix: pin latest deps (DataNexus etc.)"
+    },
+    "code": "cd /Users/yanyu/YYC-Cube/apps/finance/YYC3-DataNexus\nnpm install --package-lock-only\nnode -e \"const fs=require('fs');const p=JSON.parse(fs.readFileSync('package.json'));const l=JSON.parse(fs.readFileSync('package-lock.json')).packages;for(const s of [p.dependencies,p.devDependencies])for(const k in s)if(s[k]==='latest')s[k]='^'+l['node_modules/'+k].version;fs.writeFileSync('package.json',JSON.stringify(p,null,2)+'\\n')\"\ngit diff package.json\ngit add package.json package-lock.json && git commit -m \"fix: pin latest deps to resolved versions\""
+  },
+  {
+    "title": {
+      "zh": "④ 批量治理：脏仓库清点 / 分支检查 / 归档走裁决",
+      "en": "④ Bulk governance: dirty audit / branch check / archive via decision"
+    },
+    "code": "cd /Users/yanyu/YYC-Cube\n# 1) 脏仓库清点（2026-12-30 实测 37 个，≥5 的 11 个）\nfor d in apps/*/* components/*/* Open-Repository-APP/*; do\n  [ -d \"$d/.git\" ] || continue\n  n=$(git -C \"$d\" status --porcelain 2>/dev/null | wc -l | tr -d ' ')\n  [ \"$n\" -gt 0 ] && echo \"DIRTY($n) $d [$(git -C \"$d\" branch --show-current)]\"\ndone\n# 2) 默认分支核对（Gitea 未归档有 main 的 178 仓全部 main）\npython3 scripts/gitea-branch-protect.py --verify\n# 3) 归档：按所有者裁决执行；GitHub 已删/归档仓不再 Gitea 新建\n#    本地归档位：_archive/cold/ · _archive/retired/ · _archive/duplicates/"
+  }
+];
 
       /* 复制命令注册表（避免引号转义问题） */
       window.__stdCmds = [];
@@ -11859,6 +11970,8 @@
         const v = document.getElementById('stdView');
         const lang = currentLang === 'en' ? 'en' : 'zh';
         const k = stdKpiCounts();
+        const p0Count = PROJECT_TAGS.filter((r) => r[6] === 'P0').length;
+        const archCount = PROJECT_TAGS.filter((r) => r[6] === 'ARCHIVE').length;
         const engines = [
           {
             key: 'tpl',
@@ -11879,7 +11992,7 @@
             name: { zh: 'CI/CD 中心', en: 'CI/CD Center' },
             kpis: [
               { n: k.ci + '', l: t('ecKpiHasCI') },
-              { n: '373', l: t('ecKpiWorkflows') },
+              { n: '506', l: t('ecKpiWorkflows') },
             ],
             zh: '统一五段流水线（install→lint→type-check→test→build），一行调用 org 可复用 workflow，结论：高度可行。',
             en: 'Unified 5-stage pipeline (install→lint→type-check→test→build), one-line org reusable workflow calls. Verdict: highly feasible.',
@@ -11903,10 +12016,10 @@
             name: { zh: '落地计划', en: 'Rollout Plan' },
             kpis: [
               { n: '6', l: currentLang === 'en' ? 'stages · re-baselined' : '个阶段 · 复基线' },
-              { n: '116', l: currentLang === 'en' ? 'target repos' : '个目标仓' },
+              { n: '188', l: currentLang === 'en' ? 'local repos' : '个本地仓' },
             ],
-            zh: '六阶段复基线路线：对齐巩固 → 待决清账 → 脏区归零 → CI 提标 → 档案/命名治理 → 智能常态化；北极星健康分 56.6→85。',
-            en: 'Six-stage re-baselined route: alignment → pending decisions → zero dirty → CI uplift → naming/archive → steady state; north-star score 56.6→85.',
+            zh: '六阶段路线：阶段 0–2 已完成，阶段 3 CI 提标与阶段 5 常态化进行中；本地 188 / Gitea 181 / GitHub 178 / repo-map 163。',
+            en: 'Six-stage route: stages 0-2 done; stage 3 CI uplift and stage 5 steady state in progress; local 188 / Gitea 181 / GitHub 178 / repo-map 163.',
           },
           {
             key: 'ops',
@@ -11917,8 +12030,8 @@
               { n: '8', l: currentLang === 'en' ? 'inspection items' : '个巡检项' },
               { n: '5', l: currentLang === 'en' ? 'ops scripts' : '个运维脚本' },
             ],
-            zh: 'org 级定时巡检 116 仓健康度，P0-P2/ARCHIVE 分级自动处置，报告回流刷新本中心数据。',
-            en: 'Org-level scheduled inspection across 116 repos, tiered auto-remediation, report back-flow refreshes this center.',
+            zh: 'Gitea 源仓 + NAS 镜像 + 本地巡检覆盖 188 本地仓 / 181 Gitea 仓 / 178 GitHub 仓，P0-P2/ARCHIVE 分级处置并回流本中心。',
+            en: 'Gitea source + NAS mirror + local checks cover 188 local / 181 Gitea / 178 GitHub repos, tiered P0-P2/ARCHIVE remediation back-flows into this center.',
           },
           {
             key: 'tags',
@@ -11957,9 +12070,9 @@
           <div class="pipe">${loopHtml}</div>
           <div class="std-h2">${t('quickLabel')}</div>
           <div class="tag-tools">
-            <button class="tagf" style="--tf:#ef4444" onclick="stdGoPrio('P0')">${t('quickP0')}</button>
-            <button class="tagf" style="--tf:#f97316" onclick="stdGoFilterNoCI()">${t('quickNoCI')}</button>
-            <button class="tagf" style="--tf:#64748b" onclick="stdGoPrio('ARCHIVE')">${t('quickArchive')}</button>
+            <button class="tagf" style="--tf:#ef4444" onclick="stdGoPrio('P0')">${tf('quickP0', { n: p0Count })}</button>
+            <button class="tagf" style="--tf:#f97316" onclick="stdGoFilterNoCI()">${tf('quickNoCI', { n: k.noCi })}</button>
+            <button class="tagf" style="--tf:#64748b" onclick="stdGoPrio('ARCHIVE')">${tf('quickArchive', { n: archCount })}</button>
           </div>
         `;
       }
@@ -12358,7 +12471,7 @@
           { zh: '<b>RAID ≠ 备份</b>：冷备定期异地导出，防阵列逻辑损坏', en: '<b>RAID is not backup</b>: export cold backups off-site periodically against logical array corruption' },
           { zh: '<b>NAS 维护窗口</b>：RAID6 校验/扫描/升级避开业务高峰；业务期关闭机械盘休眠', en: '<b>NAS maintenance window</b>: RAID6 scrub/scan/upgrade off-peak; disable HDD sleep during business hours' },
           { zh: '<b>资源上限</b>：NAS 容器内存上限 8G；K3s Next 副本 2~4，防内存泄漏抢占', en: '<b>Resource caps</b>: NAS container cap 8G; K3s Next replicas 2-4 to contain leaks' },
-          { zh: '<b>恢复三来源</b>：代码在 GitHub、镜像在 GHCR、数据在 NAS 冷备 —— 任意单点丢失可完整重建', en: '<b>Three restore sources</b>: code on GitHub, images on GHCR, data on NAS cold backup — any single loss is fully recoverable' },
+          { zh: '<b>恢复三来源</b>：代码在 Gitea（GitHub 只读镜像）、镜像在 GHCR、数据在 NAS 冷备 —— 任意单点丢失可完整重建', en: '<b>Three restore sources</b>: code on Gitea (GitHub read-only mirror), images on GHCR, data on NAS cold backup — any single loss is fully recoverable' },
           { zh: '<b>月度演练</b>：每季度从冷备做一次真实恢复演练，验证备份可用性', en: '<b>Restore drill</b>: quarterly real restore from cold backup to verify usability' },
         ],
       };
@@ -12569,56 +12682,181 @@
         },
       ];
 
-      /* ═══ Git 自动化运维机制数据（2026-08-20 设计 · 2026-12-25 复基线） ═══ */
+      /* ═══ Git 自动化运维机制数据（2026-08-20 设计 · 2026-12-30 实况刷新） ═══ */
       const STD_OPS = {
-        mech: [
-          { t: { zh: '定时巡检', en: 'Nightly Scan' }, sub: { zh: 'org cron 每日 02:00', en: 'org cron daily 02:00' } },
-          { t: { zh: '健康报告', en: 'Health Report' }, sub: { zh: 'health-report.json + Issue', en: 'health-report.json + Issue' } },
-          { t: { zh: '分级处置', en: 'Triage' }, sub: { zh: '自动修复 / 人工确认', en: 'auto-fix / human confirm' } },
-          { t: { zh: '处置执行', en: 'Act' }, sub: { zh: 'gh api / 脚本 / PR', en: 'gh api / scripts / PRs' } },
-          { t: { zh: '数据回流', en: 'Back-flow' }, sub: { zh: 'hub-refresh 重写数据块', en: 'hub-refresh rewrites data' } },
-          { t: { zh: '看板验证', en: 'Verify' }, sub: { zh: '本中心 KPI/矩阵刷新', en: 'this center KPI/matrix' } },
-        ],
-        inspect: [
-          { zh: '<b>脏工作区</b>：未提交变更 ≥5 的仓库（当前 26 个，含 Pivotmatrix-Ops-Panel 1644 / AI-Dev 277 / Baby-MoChen 101 / Enterprise-Management-System 62）', en: '<b>Dirty worktrees</b>: repos with ≥5 uncommitted changes (currently 26, incl. Pivotmatrix-Ops-Panel 1644 / AI-Dev 277 / Baby-MoChen 101 / Enterprise-Management-System 62)' },
-          { zh: '<b>CI 红灯</b>：main 分支最近一次 workflow 失败且持续 >7 天', en: '<b>Red CI</b>: latest main workflow failed and stale >7 days' },
-          { zh: '<b>滞留仓库</b>：>90 天无 push（P2 观察），>180 天自动开归档提案（ARCHIVE）', en: '<b>Stale repos</b>: no push >90d (P2 watch); >180d auto-opens archive proposal (ARCHIVE)' },
-          { zh: '<b>分支残留</b>：默认分支为 master 的仓库（当前 1 个：AI-Center）', en: '<b>Branch drift</b>: repos still on master (currently 1: AI-Center)' },
-          { zh: '<b>保护缺失</b>：P0/P1 仓库无分支保护（required checks / 禁 force push）', en: '<b>Missing protection</b>: P0/P1 repos without branch protection (required checks / no force-push)' },
-          { zh: '<b>依赖积压</b>：dependabot/renovate PR 开启 >14 天未合并', en: '<b>Dep backlog</b>: dependabot/renovate PRs open >14 days unmerged' },
-          { zh: '<b>名称漂移</b>：目录名 ≠ 远程仓库名（当前 0 处，2026-12-25 已对齐）', en: '<b>Name drift</b>: dir ≠ remote name (currently 0 — aligned 2026-12-25)' },
-          { zh: '<b>latest 依赖</b>：package.json 含 latest 版本约束（当前 16 仓，含 DataNexus / Saas-Landing / Auraflow）', en: '<b>Latest deps</b>: package.json pinned to latest (currently 16 repos, incl. DataNexus / Saas-Landing / Auraflow)' },
-        ],
-        policies: [
-          { tag: { zh: 'P0 · 每日', en: 'P0 · Daily' }, color: '#ef4444', zh: '5 个试点仓每日巡检 + 即时告警（workflow 失败 / 红灯即报）；分支保护 + required checks 强制', en: '5 pilot repos inspected daily with instant alerts (workflow failures); branch protection + required checks enforced' },
-          { tag: { zh: 'P1 · 每周', en: 'P1 · Weekly' }, color: '#f97316', zh: '103 仓每周巡检；自动修复类动作（prettier 统一 / 依赖小版本 / master→main PR）以 bot PR 提交，人工一键合并', en: '103 repos weekly; auto-fix actions (prettier unify / minor deps / master→main PRs) raised as bot PRs for one-click merge' },
-          { tag: { zh: 'P2 · 每月', en: 'P2 · Monthly' }, color: '#64748b', zh: '60 仓每月巡检；只保 CI 绿灯与版本锁定，不做深度改造；>90 天无活动降级为 ARCHIVE 候选', en: '60 repos monthly; keep CI green + pinned versions only; >90d inactivity downgrades to ARCHIVE candidate' },
-          { tag: { zh: 'ARCHIVE · 生命周期', en: 'ARCHIVE · Lifecycle' }, color: '#475569', zh: '>180 天无 push 自动开归档提案 Issue（附最后提交/CI/数据摘要），人工确认后 gh repo archive 只读封存', en: '>180d no push auto-opens an archive proposal issue (with last commit/CI/data summary); human confirms then gh repo archive read-only' },
-        ],
-      };
+  "mech": [
+    {
+      "t": {
+        "zh": "定时巡检",
+        "en": "Scheduled Scan"
+      },
+      "sub": {
+        "zh": "本地 launchd + NAS mirror cron",
+        "en": "local launchd + NAS mirror cron"
+      }
+    },
+    {
+      "t": {
+        "zh": "健康报告",
+        "en": "Health Report"
+      },
+      "sub": {
+        "zh": "mirror.log + 台账体检",
+        "en": "mirror.log + ledger health"
+      }
+    },
+    {
+      "t": {
+        "zh": "分级处置",
+        "en": "Triage"
+      },
+      "sub": {
+        "zh": "自动修复 / 人工确认",
+        "en": "auto-fix / human confirm"
+      }
+    },
+    {
+      "t": {
+        "zh": "处置执行",
+        "en": "Act"
+      },
+      "sub": {
+        "zh": "Gitea 分支 + PR / 脚本",
+        "en": "Gitea branch + PR / scripts"
+      }
+    },
+    {
+      "t": {
+        "zh": "数据回流",
+        "en": "Back-flow"
+      },
+      "sub": {
+        "zh": "HUB 数据块与文档刷新",
+        "en": "HUB data + docs refresh"
+      }
+    },
+    {
+      "t": {
+        "zh": "看板验证",
+        "en": "Verify"
+      },
+      "sub": {
+        "zh": "本中心 KPI/矩阵刷新",
+        "en": "this center KPI/matrix"
+      }
+    }
+  ],
+  "inspect": [
+    {
+      "zh": "<b>脏工作区</b>：活跃仓 37 个有未提交改动；≥5 的 11 个（Baby-MoChen 14 / NAS-ECS 12 / DeepStack-Matrix 11 / Comic-Drama 11 / docs 9 / Management 7 / Edu-Basic 7 / Agent-HUB 6 / Smart-City-Platform 6 / Medical 5 / Package-Ops 5；2026-12-30 实测）",
+      "en": "<b>Dirty worktrees</b>: 37 active repos have uncommitted changes; 11 with >=5 (Baby-MoChen 14 / NAS-ECS 12 / DeepStack-Matrix 11 / Comic-Drama 11 / docs 9 / Management 7 / Edu-Basic 7 / Agent-HUB 6 / Smart-City-Platform 6 / Medical 5 / Package-Ops 5; measured 2026-12-30)"
+    },
+    {
+      "zh": "<b>CI 状态</b>：本地 188 仓中 177 仓有 workflow（530 文件）；166 活跃仓中 158 有 CI、8 无 CI；Gitea Actions 最近一次 run 失败且持续 >7 天即红灯；HUB 档案 166/175 已有 CI",
+      "en": "<b>CI state</b>: 177 of 188 local repos carry workflows (530 files); 158 of 166 active repos have CI, 8 have none; red = latest Gitea Actions run failed and stale >7 days; 166/175 HUB archives have CI"
+    },
+    {
+      "zh": "<b>滞留仓库</b>：>90 天无 push（P2 观察），>180 天自动开归档提案（ARCHIVE）；归档需所有者裁决",
+      "en": "<b>Stale repos</b>: no push >90d (P2 watch); >180d auto-opens archive proposal (ARCHIVE); archiving requires owner decision"
+    },
+    {
+      "zh": "<b>分支残留</b>：默认分支非 main 的仓（2026-12-30 Gitea 未归档有 main 的 178 仓全部 main，master 残留 0）",
+      "en": "<b>Branch drift</b>: repos not on main (all 178 non-archived Gitea repos with main use main; 0 master leftovers as of 2026-12-30)"
+    },
+    {
+      "zh": "<b>保护缺失</b>：Gitea 未归档有 main 的 178 仓分支保护 178/178 合规（PR-only，禁直推/强推/删除；`gitea-branch-protect.py --verify` 实测）",
+      "en": "<b>Missing protection</b>: 178/178 non-archived Gitea repos with main are protected (PR-only, no direct push/force/delete; verified by gitea-branch-protect.py --verify)"
+    },
+    {
+      "zh": "<b>依赖积压</b>：Renovate 试点 9 仓每日 04:30 运行；GitHub 侧 Dependabot 历史 PR 待清理（Gitea 为唯一写入端）",
+      "en": "<b>Dep backlog</b>: Renovate pilot runs daily 04:30 on 9 repos; historical GitHub Dependabot PRs pending cleanup (Gitea is the sole write source)"
+    },
+    {
+      "zh": "<b>名称漂移</b>：目录名 ≠ 远程仓库名 0 处（2026-12-25 已清零）；HUB 旧指南 titleEn 与现目录名差异由 REPO_PATH 别名兜底",
+      "en": "<b>Name drift</b>: 0 mismatches between directory and remote names (cleared 2026-12-25); legacy HUB titleEn differences are aliased in REPO_PATH"
+    },
+    {
+      "zh": "<b>未镜像仓</b>：Gitea 181 仓中 repo-map 映射 163；未映射 18 = 15 活跃私有（含 4.4GB 外部盘 Knowledge-Base、Team-Docs、Brand-Assets 等）+ 3 归档（AI-Family-API-Console 历史 + leisure-probe / push-diag-tmp 空诊断仓），按有意不镜像保留",
+      "en": "<b>Unmirrored repos</b>: repo-map maps 163 of 181 Gitea repos; 18 unmapped = 15 active private (incl. 4.4GB external Knowledge-Base, Team-Docs, Brand-Assets) + 3 archived (AI-Family-API-Console history + leisure-probe / push-diag-tmp empty diagnostics), intentionally kept unmirrored"
+    }
+  ],
+  "policies": [
+    {
+      "tag": {
+        "zh": "P0 · 每日",
+        "en": "P0 · Daily"
+      },
+      "color": "#ef4444",
+      "zh": "5 个试点仓每日巡检 + 即时告警（workflow 失败 / 分支保护缺失即报）；分支保护 + required checks 强制（Gitea 178/178 已合规）",
+      "en": "5 pilot repos inspected daily with instant alerts (workflow failures / missing protection); branch protection + required checks enforced (Gitea 178/178 compliant)"
+    },
+    {
+      "tag": {
+        "zh": "P1 · 每周",
+        "en": "P1 · Weekly"
+      },
+      "color": "#f97316",
+      "zh": "103 个 P1 仓每周巡检 + CI 补齐（当前 8 条待补或历史档案）；自动修复以 bot 分支 + PR 提交，人工一键合并",
+      "en": "103 P1 repos weekly + CI fill-in (8 pending or historical); auto-fixes raised as bot branches + PRs for one-click merge"
+    },
+    {
+      "tag": {
+        "zh": "P2 · 每月",
+        "en": "P2 · Monthly"
+      },
+      "color": "#64748b",
+      "zh": "58 个 P2 仓每月巡检；只保 CI 绿灯与版本锁定，不做深度改造；>90 天无活动降级为 ARCHIVE 候选",
+      "en": "58 P2 repos monthly; keep CI green + pinned versions only; >90d inactivity downgrades to ARCHIVE candidate"
+    },
+    {
+      "tag": {
+        "zh": "ARCHIVE · 生命周期",
+        "en": "ARCHIVE · Lifecycle"
+      },
+      "color": "#475569",
+      "zh": ">180 天无 push 自动开归档提案 Issue，人工确认后执行；GitHub 已删/归档仓不再 Gitea 新建；当前 ARCHIVE 标签 9 个、Gitea archived 3 个",
+      "en": ">180d no push auto-opens an archive proposal issue, executed after human confirmation; GitHub-deleted/archived repos are never recreated on Gitea; current ARCHIVE tags 9, Gitea archived 3"
+    }
+  ]
+};
 
       const OPS_SCRIPTS = [
-        {
-          title: { zh: "O-1 · org-health 每日巡检 workflow（org .github 仓库，北京 02:00）", en: "O-1 · org-health nightly workflow (org .github repo, 02:00 Beijing)" },
-          code: "# .github/workflows/org-health.yml\nname: org-health\non:\n  schedule: [{ cron: \"0 18 * * *\" }]   # UTC 18:00 = 北京 02:00\n  workflow_dispatch:\npermissions: { contents: read, issues: write }\njobs:\n  scan:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/github-script@v7\n        with:\n          script: |\n            const repos = await github.paginate(\"GET /orgs/YYC-Cube/repos\", { per_page: 100 });\n            const report = [];\n            for (const r of repos) {\n              if (r.archived) continue;\n              const runs = await github.request(\"GET /repos/YYC-Cube/\" + r.name + \"/actions/runs\", { per_page: 1 }).catch(() => null);\n              const lastRun = runs && runs.data && runs.data.workflow_runs[0];\n              const days = (Date.now() - new Date(r.pushed_at)) / 864e5;\n              report.push({ repo: r.name, pushedDays: +days.toFixed(1),\n                ci: lastRun ? lastRun.conclusion : \"none\",\n                stale: days > 90, archivePropose: days > 180,\n                branch: r.default_branch });\n            }\n            require(\"fs\").writeFileSync(\"health-report.json\", JSON.stringify(report, null, 1));\n            const bad = report.filter((x) => x.ci === \"failure\" || x.stale);\n            core.summary.addHeading(\"YYC3 org-health daily\").addTable([[\"repo\", \"days\", \"CI\", \"stale\"],\n              ...bad.map((x) => [x.repo, String(x.pushedDays), x.ci, String(x.stale)])]).write();\n      - uses: actions/upload-artifact@v4\n        with: { name: health-report, path: health-report.json }",
-        },
-        {
-          title: { zh: "O-2 · 本地深扫：git 级健康度（脏工作区/分支/名称漂移）", en: "O-2 · Local deep scan: git-level health (dirty/branch/name drift)" },
-          code: "#!/bin/bash\n# yyc3-health-scan.sh —— 扫描本地 116 仓 git 级健康度，输出 Markdown 报告\ncd /Users/yanyu/YYC-Cube\nprintf \"| repo | dirty | branch | last | remote |\\n|---|---|---|---|---|\\n\" > health-report.md\nfor d in */; do\n  [ -d \"$d/.git\" ] || continue\n  n=$(git -C \"$d\" status --porcelain 2>/dev/null | wc -l | tr -d ' ')\n  b=$(git -C \"$d\" branch --show-current)\n  t=$(git -C \"$d\" log -1 --format=%cs)\n  r=$(basename \"$(git -C \"$d\" remote get-url origin 2>/dev/null)\" .git)\n  flag=ok; [ \"$n\" -ge 5 ] && flag=DIRTY\n  printf \"| %s | %s(%s) | %s | %s | %s |\\n\" \"${d%/}\" \"$n\" \"$flag\" \"$b\" \"$t\" \"$r\" >> health-report.md\ndone\necho \"→ health-report.md 生成完毕；DIRTY≥5 与 master 分支项进入周报",
-        },
-        {
-          title: { zh: "O-3 · 分支保护一键铺设（P0/P1 强制 required checks）", en: "O-3 · Branch protection bootstrap (enforce required checks for P0/P1)" },
-          code: "# P0/P1 仓库批量开启分支保护（需 org admin PAT）\nP0P1=\"YYC3-Management YYC3-Dynasty-Framework YYC3-i18n-Core YYC3-Auraflow YYC3-0379-World\"\nfor r in $P0P1; do\n  gh api -X PUT repos/YYC-Cube/$r/branches/main/protection \\\n    -F 'required_status_checks[strict]=true' \\\n    -F 'required_status_checks[checks][][context]=ci' \\\n    -F 'enforce_admins=false' \\\n    -F 'required_pull_request_reviews[required_approving_review_count]=0' \\\n    -F 'restrictions=null' >/dev/null && echo \"protected: $r\"\ndone",
-        },
-        {
-          title: { zh: "O-4 · 归档提案自动化（>180 天无 push → Issue，人工确认后归档）", en: "O-4 · Auto archive proposals (>180d no push → issue, archive after confirm)" },
-          code: "# 每周一次（本地或 CI）：>180 天无 push → 开归档提案 Issue（只提案，不直接归档）\ngh api \"orgs/YYC-Cube/repos?per_page=100\" --jq '.[] | select(.archived==false) | [.name,.pushed_at] | @tsv' |\nwhile IFS=$'\\t' read -r repo pushed; do\n  days=$(( ( $(date +%s) - $(date -j -f \"%Y-%m-%dT%H:%M:%SZ\" \"$pushed\" +%s) ) / 86400 ))\n  if [ \"$days\" -ge 180 ]; then\n    gh issue create -R YYC-Cube/.github \\\n      -t \"[archive-proposal] $repo 已 ${days} 天无提交\" \\\n      -b \"最后推送：$pushed。请对照 APP-HUB 标签矩阵 ARCHIVE 行确认；确认后执行 gh repo archive --yes YYC-Cube/$repo\" \\\n      -l archive-proposal 2>/dev/null && echo \"proposed: $repo ($days d)\"\n  fi\ndone",
-        },
-        {
-          title: { zh: "O-5 · 数据回流：重扫工作区刷新 HUB 数据块（闭环最后一环）", en: "O-5 · Data back-flow: rescan workspace to refresh HUB data blocks" },
-          code: "#!/bin/bash\n# yyc3-hub-refresh.sh —— 数据回流：把最新 git/CI 实况写回 YYC3-APP-HUB.html 数据块\ncd /Users/yanyu/YYC-Cube\npython3 - <<'PY'\nimport re, os\nP = 'YYC3-APP-HUB.html'\nsrc = open(P).read()\npat = re.compile(r\"(\\['(p\\d+)', '([a-z-]+)', (\\d), (\\d), '([a-z+0-9-]+)', \\[([^\\]]*)\\], '(\\w+)'\\])\")\n# id -> titleEn mapping\nmapping = {}\nfor m in re.finditer(r\"id: '(p\\d+)',\\n\\s+order: \\d+,\\n\\s+cat: '[a-z-]+',\\n\\s+title: '[^']*',\\n\\s+titleEn: '([^']*)'\", src):\n    mapping[m.group(1)] = m.group(2)\ndef fresh(m):\n    whole, pid, tpl, ci, dk, dep, risk, prio = m.group(0), m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6), m.group(7)\n    te = mapping.get(pid, '')\n    path = os.path.join('/Users/yanyu/YYC-Cube', te)\n    wf = os.path.join(path, '.github/workflows')\n    if os.path.isdir(wf):\n        has = any(('uses:' in open(os.path.join(wf, f), errors='ignore').read() or 'run:' in open(os.path.join(wf, f), errors='ignore').read()) for f in os.listdir(wf) if f.endswith(('.yml', '.yaml')))\n        ci = '1' if has else '0'\n    import subprocess\n    if os.path.isdir(os.path.join(path, '.git')):\n        n = int(subprocess.run(\"git -C '\" + path + \"' status --porcelain | wc -l\", shell=True, capture_output=True, text=True).stdout.strip() or 0)\n        if n >= 5 and 'dirty' not in risk:\n            risk = (risk + \", 'dirty'\") if risk.strip() else \"'dirty'\"\n    return \"['\" + pid + \"', '\" + tpl + \"', \" + ci + \", \" + dk + \", '\" + dep + \"', [\" + risk + \"], '\" + prio + \"']\"\nout, cnt = pat.sub(fresh, src), 0\nopen(P, 'w').write(out)\nprint('PROJECT_TAGS refreshed by live scan')\nPY\ngit diff --stat YYC3-APP-HUB.html && echo '→ 确认无误后 git commit 即完成数据回流'",
-        },
-      ];
+  {
+    "title": {
+      "zh": "O-1 · Gitea 每日巡检 workflow（yyc3/yyc3 源仓，北京 02:00）",
+      "en": "O-1 · Gitea nightly health workflow (yyc3 source, 02:00 Beijing)"
+    },
+    "code": "# .gitea 或 .github/workflows/org-health.yml（Gitea Actions 兼容）\nname: org-health\non:\n  schedule: [{ cron: \"0 18 * * *\" }]   # UTC 18:00 = 北京 02:00\n  workflow_dispatch: {}\npermissions: { contents: read, issues: write }\njobs:\n  scan:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262\n      - name: Scan Gitea repos (read-only)\n        env:\n          GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}\n        run: |\n          python3 - <<'PY'\n          import json, os, urllib.request\n          base = 'http://192.168.3.45:8026/api/v1'\n          hdr = {'Authorization': 'token ' + os.environ['GITEA_TOKEN']}\n          repos = []\n          for page in range(1, 10):\n              req = urllib.request.Request(f'{base}/users/yyc3/repos?limit=50&page={page}', headers=hdr)\n              batch = json.load(urllib.request.urlopen(req))\n              if not batch: break\n              repos += batch\n          report = [{'repo': r['name'], 'archived': r['archived'], 'default_branch': r['default_branch'],\n                     'updated': r['updated_at'], 'size': r['size']} for r in repos]\n          open('health-report.json', 'w').write(json.dumps(report, indent=1))\n          print('repos', len(report), 'archived', sum(1 for r in report if r['archived']))\n          PY"
+  },
+  {
+    "title": {
+      "zh": "O-2 · 本地深扫：git 级健康度（脏工作区/分支/名称漂移）",
+      "en": "O-2 · Local deep scan: git-level health (dirty/branch/name drift)"
+    },
+    "code": "#!/bin/bash\n# yyc3-health-scan.sh —— 扫描本地 188 仓 git 级健康度，输出 Markdown 报告\ncd /Users/yanyu/YYC-Cube\nprintf \"| repo | dirty | branch | last | remote |\\n|---|---|---|---|---|\\n\" > health-report.md\nfor d in apps/*/* components/*/* Open-Repository-APP/*; do\n  [ -d \"$d/.git\" ] || continue\n  n=$(git -C \"$d\" status --porcelain 2>/dev/null | wc -l | tr -d ' ')\n  b=$(git -C \"$d\" branch --show-current)\n  t=$(git -C \"$d\" log -1 --format=%cs)\n  r=$(basename \"$(git -C \"$d\" remote get-url origin 2>/dev/null)\" .git)\n  flag=ok; [ \"$n\" -ge 5 ] && flag=DIRTY\n  printf \"| %s | %s(%s) | %s | %s | %s |\\n\" \"$d\" \"$n\" \"$flag\" \"$b\" \"$t\" \"$r\" >> health-report.md\ndone\necho \"→ health-report.md 生成完毕；DIRTY≥5 与分支异常项进入周报\""
+  },
+  {
+    "title": {
+      "zh": "O-3 · 分支保护核验（Gitea 未归档有 main 仓 178/178 合规）",
+      "en": "O-3 · Branch protection verification (178/178 Gitea repos compliant)"
+    },
+    "code": "cd /Users/yanyu/YYC-Cube\n# 只读核验（需管理员令牌在 ~/.yyc3/api-credentials.env，不建议写入脚本）\npython3 scripts/gitea-branch-protect.py --verify\n# 如需补充缺失规则（预演 → 执行）：\npython3 scripts/gitea-branch-protect.py\npython3 scripts/gitea-branch-protect.py --execute\n# 规则：PR-only，禁直推 / 强推 / 删除；管理员同样生效"
+  },
+  {
+    "title": {
+      "zh": "O-4 · 归档提案自动化（>180 天无 push → Issue，人工确认后执行）",
+      "en": "O-4 · Auto archive proposals (>180d no push → issue, execute after confirmation)"
+    },
+    "code": "# 每周一次（本地）：>180 天无 push → 开归档提案 Issue（只提案，不直接归档）\n# Gitea 为唯一写入端；GitHub 已删/归档仓不再 Gitea 新建，本地副本移 _archive/cold/\nfor d in apps/*/* components/*/* Open-Repository-APP/*; do\n  [ -d \"$d/.git\" ] || continue\n  last=$(git -C \"$d\" log -1 --format=%ct 2>/dev/null || echo 0)\n  days=$(( ( $(date +%s) - last ) / 86400 ))\n  [ \"$days\" -ge 180 ] && echo \"ARCHIVE_PROPOSAL $d (${days}d)\"\ndone"
+  },
+  {
+    "title": {
+      "zh": "O-5 · 数据回流：重扫工作区刷新 HUB 数据块（闭环最后一环）",
+      "en": "O-5 · Data back-flow: rescan workspace to refresh HUB data blocks"
+    },
+    "code": "#!/bin/bash\n# yyc3-hub-refresh.sh —— 数据回流：把最新 git/CI 实况写回 docs/YYC3-APP-HUB.html 数据块\ncd /Users/yanyu/YYC-Cube\npython3 - <<'PY'\nimport re, os, subprocess\nP = 'docs/YYC3-APP-HUB.html'\nsrc = open(P, encoding='utf-8').read()\npat = re.compile(r\"(\\['(p\\d+)', '([a-z-]+)', (\\d), (\\d), '([a-z+0-9-]+)', \\[([^\\]]*)\\], '(\\w+)'\\])\")\nmapping = {}\nfor m in re.finditer(r\"id: '(p\\d+)',\\s+order: \\d+,\\s+cat: '[a-z-]+',\\s+title: '[^']*',\\s+titleEn: '([^']*)'\", src):\n    mapping[m.group(1)] = m.group(2)\ndef has_ci(path):\n    wf = os.path.join(path, '.github', 'workflows')\n    return os.path.isdir(wf) and any(f.endswith(('.yml', '.yaml')) for f in os.listdir(wf))\ndef fresh(m):\n    pid, tpl, ci, dk, dep, risk, prio = m.group(2), m.group(3), m.group(4), m.group(5), m.group(6), m.group(7), m.group(8)\n    path = os.path.join('/Users/yanyu/YYC-Cube', mapping.get(pid, ''))\n    if os.path.isdir(path):\n        ci = '1' if has_ci(path) else '0'\n    return \"['\" + pid + \"', '\" + tpl + \"', \" + ci + \", \" + dk + \", '\" + dep + \"', [\" + risk + \"], '\" + prio + \"']\"\nout = pat.sub(fresh, src)\nopen(P, 'w', encoding='utf-8').write(out)\nprint('PROJECT_TAGS refreshed by live scan')\nPY\ngit diff --stat docs/YYC3-APP-HUB.html && echo '→ 确认无误后走 Gitea 分支 + PR'"
+  }
+];
 
       function renderScriptList(scripts) {
         return scripts
@@ -12694,51 +12932,51 @@
       }
 
       /* ══════════════════════════════════════════════════
-       Rollout Plan — 六阶段落地实施方案（2026-08-20 制定 · 2026-12-25 复基线）
-       基线（2026-12-25）：175 HUB 档案 · 174 远程仓 · 116 personal git 仓 · CI 109/116 · 脏 56 · 健康分 56.6→85
+       Rollout Plan — 六阶段落地实施方案（2026-08-20 制定 · 2026-12-30 实况复基线）
+       基线（2026-12-30）：175 HUB 档案 / 146 评分 · 本地 188 仓 + 138 深嵌套 · Gitea 181（178 活跃 + 3 归档）· GitHub 178（166 活跃 + 12 归档）· repo-map 163 映射 · 保护 178/178 · CI 166/175 · 脏 37（≥5 11）
        ══════════════════════════════════════════════════ */
       const STD_PLAN = {
   "baseline": [
     {
       "n": "175",
       "l": {
-        "zh": "HUB 档案 · 8 分类（146 条评分）",
-        "en": "HUB archives · 8 cats (146 scored)"
+        "zh": "HUB 档案 · 146 条评分",
+        "en": "HUB archives · 146 scored"
       }
     },
     {
-      "n": "174",
+      "n": "188",
       "l": {
-        "zh": "远程仓（169 公开 + 5 私有）",
-        "en": "remote repos (169 public + 5 private)"
+        "zh": "本地仓 + 138 深嵌套（12-30 底册）",
+        "en": "local repos + 138 nested (12-30 inventory)"
       }
     },
     {
-      "n": "116",
+      "n": "181",
       "l": {
-        "zh": "personal git 仓（+2 非 git）",
-        "en": "personal git repos (+2 non-git)"
+        "zh": "Gitea 源仓（178 活跃 + 3 归档）",
+        "en": "Gitea source repos (178 active + 3 archived)"
       }
     },
     {
-      "n": "109/116",
+      "n": "178",
       "l": {
-        "zh": "CI 覆盖（94%）",
-        "en": "CI coverage (94%)"
+        "zh": "GitHub 镜像仓（166 活跃 + 12 归档）",
+        "en": "GitHub mirror repos (166 active + 12 archived)"
       }
     },
     {
-      "n": "56",
+      "n": "163",
       "l": {
-        "zh": "脏工作区（≥5 有 26 仓）",
-        "en": "dirty worktrees (26 with ≥5)"
+        "zh": "repo-map 镜像映射（巡检 0 失败）",
+        "en": "repo-map mirror mappings (0 failed)"
       }
     },
     {
-      "n": "0",
+      "n": "37",
       "l": {
-        "zh": "缺失 / 幽灵 / 死链",
-        "en": "missing / ghost / dead links"
+        "zh": "脏工作区（≥5：11；166 活跃仓中）",
+        "en": "dirty worktrees (>=5: 11; among 166 active)"
       }
     }
   ],
@@ -12750,13 +12988,13 @@
     },
     {
       "w": 1,
-      "zh": "待决清账",
-      "en": "Decisions"
+      "zh": "清理归档",
+      "en": "Cleanup"
     },
     {
       "w": 1.5,
-      "zh": "脏区归零",
-      "en": "Zero dirty"
+      "zh": "分叉收口",
+      "en": "Divergence"
     },
     {
       "w": 3,
@@ -12765,8 +13003,8 @@
     },
     {
       "w": 2,
-      "zh": "档案/命名治理",
-      "en": "Naming/Archive"
+      "zh": "数据文档治理",
+      "en": "Docs & Data"
     },
     {
       "w": 4.5,
@@ -12781,320 +13019,287 @@
       "flex": 0.5,
       "color": "#22c55e",
       "name": {
-        "zh": "对齐巩固 —— 2026-12-24 对齐战役",
-        "en": "Alignment — 2026-12-24 campaign"
+        "zh": "对齐巩固 —— 重组与三方核对",
+        "en": "Alignment — restructure and three-way reconciliation"
       },
       "nodes": [
         [
           "0.1",
           {
-            "zh": "全量对齐审计：174 远程仓（169 公开 + 5 私有）逐仓核对；116 personal git 仓实况扫描",
-            "en": "Full alignment audit: 174 remote repos (169 public + 5 private) checked repo by repo; 116 personal git repos scanned"
+            "zh": "目录重组归位：188 仓 + 138 深嵌套（REPOS-INVENTORY 2026-12-30 15:12）",
+            "en": "Directory restructure: 188 repos + 138 nested (REPOS-INVENTORY 2026-12-30 15:12)"
           },
           {
-            "zh": "0 缺失 · 0 幽灵 · 0 死链",
-            "en": "0 missing · 0 ghost · 0 dead links"
+            "zh": "底册与磁盘一致",
+            "en": "Inventory matches disk"
           }
         ],
         [
           "0.2",
           {
-            "zh": "origin 修正 9 处 + Family-AI-Chat 更名 API-Matrix + Customer-Care 合并 + 空格名改连杠",
-            "en": "9 origin fixes + Family-AI-Chat renamed API-Matrix + Customer-Care merge + space names to kebab-case"
+            "zh": "三方核对：Gitea 181 / GitHub 178 / repo-map 163；Gitea 未映射 18 = 15 活跃私有 + 3 归档",
+            "en": "Three-way check: Gitea 181 / GitHub 178 / repo-map 163; 18 unmapped Gitea = 15 active private + 3 archived"
           },
           {
-            "zh": "命名雷区清零",
-            "en": "Naming traps cleared"
+            "zh": "口径闭环",
+            "en": "Counts reconciled"
           }
         ],
         [
           "0.3",
           {
-            "zh": "C 批次：14 落后脏仓 stash+pull；9 分叉仓 rebase（8 收敛 / 2 PR）",
-            "en": "Batch C: 14 behind+dirty repos stashed & pulled; 9 diverged rebased (8 converged / 2 PRs)"
+            "zh": "docs/ 权威位与台账联动：APP-HUB + 域名总览 + 权威源登记表；台账健康失败项 0",
+            "en": "docs/ authority and ledger linkage: APP-HUB + domain overview + authority registry; ledger health failures 0"
           },
           {
-            "zh": "同步 94/116",
-            "en": "Synced 94/116"
-          }
-        ],
-        [
-          "0.4",
-          {
-            "zh": "HUB 175 档案 / 146 评分；底册重生成 188 仓 + 133 深层嵌套",
-            "en": "HUB at 175 archives / 146 scored; inventory regenerated: 188 repos + 133 nested"
-          },
-          {
-            "zh": "HUB 与实况对齐",
-            "en": "HUB matches reality"
-          }
-        ],
-        [
-          "0.5",
-          {
-            "zh": "launchd 周任务 com.yyc3.align-audit（周六 09:30）",
-            "en": "launchd weekly job com.yyc3.align-audit (Sat 09:30)"
-          },
-          {
-            "zh": "周度巡检就位",
-            "en": "Weekly inspection in place"
+            "zh": "单一真值源",
+            "en": "Single source of truth"
           }
         ]
       ],
       "accept": {
-        "zh": "对齐审计：0 缺失 · 0 幽灵 · 0 死链；周任务首份基线落档",
-        "en": "Audit reports zero missing / ghost / dead links; first weekly baseline archived"
+        "zh": "本地 / Gitea / GitHub 口径一致；健康失败项 0",
+        "en": "Local / Gitea / GitHub counts consistent; ledger health failures 0"
       }
     },
     {
       "tag": "阶段 1",
-      "dur": "1w",
+      "dur": "已完成",
       "flex": 1,
       "color": "#06b6d4",
       "name": {
-        "zh": "待决清账 —— 命名 / 分支 / 残脏",
-        "en": "Pending Decisions — naming / branches / leftovers"
+        "zh": "清理与归档 —— 空仓 / 冗余 / 归档",
+        "en": "Cleanup & Archive — placeholders / duplicates / archives"
       },
       "nodes": [
         [
           "1.1",
           {
-            "zh": "目录名大小写对齐：YYC3-AI-Dev → YYC3-AI-DEV（同一仓，GitHub 不区分大小写）",
-            "en": "Case alignment: dir YYC3-AI-Dev → YYC3-AI-DEV (same repo — GitHub is case-insensitive)"
+            "zh": "API-Matrix + APPS-HUB 空仓清理（Gitea 182→181；删除记录落档）",
+            "en": "API-Matrix + APPS-HUB placeholders removed (Gitea 182 to 181; records archived)"
           },
           {
-            "zh": "目录 = 远程名",
-            "en": "Dir = remote name"
+            "zh": "空占位清零",
+            "en": "Placeholders cleared"
           }
         ],
         [
           "1.2",
           {
-            "zh": "2 仓空补丁 reset 归零（AI-Family-Agents +17 / AI-Intelligence-Platform +2）",
-            "en": "Reset 2 empty-patch repos (AI-Family-Agents +17 / AI-Intelligence-Platform +2)"
+            "zh": "personal/ 与 ops/ 归档 `_archive/retired/`；personal MCP 指标路径迁 `~/.yyc3/yyc3-family-metrics/`",
+            "en": "personal/ and ops/ archived to _archive/retired/; personal MCP metrics path moved to ~/.yyc3/yyc3-family-metrics/"
           },
           {
-            "zh": "ahead 归零",
-            "en": "ahead to 0"
+            "zh": "根目录洁净",
+            "en": "Clean root"
           }
         ],
         [
           "1.3",
           {
-            "zh": "Learning-Platform 分支 test/model-adapter-wave14-branches 去向三选一",
-            "en": "Decide Learning-Platform branch test/model-adapter-wave14-branches (push / merge / drop)"
+            "zh": "10 冗余 Gitea 仓备份后移除；GitHub 归档 6 仓移 `_archive/cold/`；GitHub legacy-only 3 仓归档",
+            "en": "10 redundant Gitea repos backed up and removed; 6 GitHub-archived repos moved to _archive/cold/; 3 GitHub-only legacy repos archived"
           },
           {
-            "zh": "分支决策落地",
-            "en": "Branch decision made"
+            "zh": "归档不删除",
+            "en": "Archived, not deleted"
           }
         ],
         [
           "1.4",
           {
-            "zh": "6 残脏仓三选一：nvidia-workbench 16 / QZ 9 / Nexus 3 / Borderless 1 / Agent-HUB 1 / CloudPivot-apps 1",
-            "en": "Triage 6 leftover dirty repos: nvidia-workbench 16 / QZ 9 / Nexus 3 / Borderless 1 / Agent-HUB 1 / CloudPivot-apps 1"
+            "zh": "HUB 移除 3 个已删仓历史 GUIDE → 175 档案 / 146 评分（家族排名 /146 重算）",
+            "en": "HUB removes 3 deleted-repo legacy GUIDEs to 175 archives / 146 scored (family ranks recomputed /146)"
           },
           {
-            "zh": "残脏清零",
-            "en": "Leftovers cleared"
-          }
-        ],
-        [
-          "1.5",
-          {
-            "zh": "QZ-Merchant .DS_Store 清理 PR #259 合并",
-            "en": "Merge QZ-Merchant .DS_Store cleanup PR #259"
-          },
-          {
-            "zh": "垃圾文件清零",
-            "en": "Junk files cleared"
+            "zh": "档案对齐",
+            "en": "Archives reconciled"
           }
         ]
       ],
       "accept": {
-        "zh": "待决清单归零；ahead 13 → 0",
-        "en": "Decision list empty; ahead 13 → 0"
+        "zh": "空占位 / 冗余清零；归档可回滚（`_archive/backups/gitea-removed-20261230/`）",
+        "en": "Placeholders / duplicates cleared; archives reversible (_archive/backups/gitea-removed-20261230/)"
       }
     },
     {
       "tag": "阶段 2",
-      "dur": "1-2w",
+      "dur": "已完成",
       "flex": 1.5,
       "color": "#f97316",
       "name": {
-        "zh": "脏区归零 —— 56 仓分批（10 仓/批）",
-        "en": "Zero Dirty — 56 repos in batches of 10"
+        "zh": "分叉收口 —— Smart-Service / Package-Ops / Knowledge-Base",
+        "en": "Divergence Closure — Smart-Service / Package-Ops / Knowledge-Base"
       },
       "nodes": [
         [
           "2.1",
           {
-            "zh": "未跟踪产物（.video_agent / .v2c / coverage / dist）统一 .gitignore",
-            "en": "Ignore untracked artifacts (.video_agent / .v2c / coverage / dist) via .gitignore"
+            "zh": "Smart-Service-Engine PR#1 merge commit：Gitea main 0890032，GitHub 35b1d89 成祖先；repo-map 纳入",
+            "en": "Smart-Service-Engine PR#1 merge commit: Gitea main 0890032, GitHub 35b1d89 is ancestor; mapped in repo-map"
           },
           {
-            "zh": "假脏减少",
-            "en": "False-dirty reduced"
+            "zh": "分叉清零",
+            "en": "Divergence closed"
           }
         ],
         [
           "2.2",
           {
-            "zh": "真改动 commit + PR（nvidia-workbench 16 文件 / Pivotmatrix 1644 项等）",
-            "en": "Real changes committed via PR (nvidia-workbench 16 files / Pivotmatrix 1644 items etc.)"
+            "zh": "Package-Ops remotes 标准化 origin=Gitea / github=GitHub；PR#1 合入 GitHub W24/W25（a772893）；镜像已推 2fa5b99",
+            "en": "Package-Ops remotes normalized origin=Gitea / github=GitHub; PR#1 merged GitHub W24/W25 (a772893); mirror pushed 2fa5b99"
           },
           {
-            "zh": "分支化提交",
-            "en": "Branch-based commits"
+            "zh": "纳入镜像",
+            "en": "Mirrored"
           }
         ],
         [
           "2.3",
           {
-            "zh": "领先 13 / 落后 13 收敛（HaiLan-Pro +36/-115 优先）",
-            "en": "Converge 13 ahead / 13 behind (HaiLan-Pro +36/-115 first)"
+            "zh": "Knowledge-Base：origin=Gitea / github=GitHub；4 个 GitHub Dependabot 提交并入 Gitea main；4.4GB 外部盘维持不镜像",
+            "en": "Knowledge-Base: origin=Gitea / github=GitHub; 4 GitHub Dependabot commits merged into Gitea main; 4.4GB external repo intentionally unmirrored"
           },
           {
-            "zh": "ahead=0 · behind=0",
-            "en": "ahead=0 · behind=0"
+            "zh": "历史可追溯",
+            "en": "History preserved"
           }
         ],
         [
           "2.4",
           {
-            "zh": "master 残留统一 main（AI-Center 1 仓）",
-            "en": "Unify the last master repo (AI-Center) to main"
+            "zh": "8 仓 pullback 后修复 Gitea 裸仓权限（chown 1000:1000）；main 保护核验 178/178",
+            "en": "After 8 pullbacks, fixed Gitea bare repo ownership (chown 1000:1000); branch protection verified 178/178"
           },
           {
-            "zh": "分支统一",
-            "en": "Branches unified"
+            "zh": "服务端可见",
+            "en": "Server-visible refs"
           }
         ]
       ],
       "accept": {
-        "zh": "脏 56 → ≤2；ahead 13 → 0；behind 13 → 0；master 1 → 0",
-        "en": "Dirty 56 → ≤2; ahead 13 → 0; behind 13 → 0; master 1 → 0"
+        "zh": "映射仓分叉清零；镜像巡检 0 失败",
+        "en": "Mapped repos have zero divergence; mirror run 0 failures"
       }
     },
     {
       "tag": "阶段 3",
-      "dur": "2-4w",
+      "dur": "进行中",
       "flex": 3,
       "color": "#f59e0b",
       "name": {
-        "zh": "CI 提标 —— 109/116 → 116/116",
-        "en": "CI Uplift — 109/116 → 116/116"
+        "zh": "CI 提标 —— 166/175 已有 CI",
+        "en": "CI Uplift — 166/175 archives with CI"
       },
       "nodes": [
         [
           "3.1",
           {
-            "zh": "7 个无 CI 仓补齐：AI-Center / AI-Family-API-Matrix / Blueprints / Pivotmatrix-Ops-Panel / Skills-standard / YanYuCloud / YanYuCloudCube",
-            "en": "Add CI to 7 repos: AI-Center / AI-Family-API-Matrix / Blueprints / Pivotmatrix-Ops-Panel / Skills-standard / YanYuCloud / YanYuCloudCube"
+            "zh": "Gitea Actions 兼容：HUB / OpsPanel / Template-Package 去 setup-python、固定 checkout SHA、pnpm allowBuilds",
+            "en": "Gitea Actions compatibility: HUB / OpsPanel / Template-Package drop setup-python, pin checkout SHA, pnpm allowBuilds"
           },
           {
-            "zh": "CI 覆盖 116/116",
-            "en": "CI coverage 116/116"
+            "zh": "runner 可执行",
+            "en": "Runner-compatible"
           }
         ],
         [
           "3.2",
           {
-            "zh": "CI 红灯修复：28 仓失败（最近一次 run 非 success 共 37 仓）",
-            "en": "Fix red CI: 28 repos failing (37 repos not-green on latest run)"
+            "zh": "Official-Website backend lint 恢复：补 @eslint/js ^9.39.5 + lockfile，Lint backend 步骤回归",
+            "en": "Official-Website backend lint restored: add @eslint/js ^9.39.5 + lockfile, Lint backend step returns"
           },
           {
-            "zh": "绿率 68% → ≥90%",
-            "en": "Green 68% → ≥90%"
+            "zh": "lint 门禁回归",
+            "en": "Lint gate restored"
           }
         ],
         [
           "3.3",
           {
-            "zh": "分支保护铺设：当前 9/116 有保护（P0/P1 优先）",
-            "en": "Branch protection rollout: 9/116 protected now (P0/P1 first)"
+            "zh": "175 档案 CI 覆盖：166 已有 CI / 8 条待补或历史（AI-Center / Comic-ai-manju-studio / Comic-minimax-h3 / Skills-standard / Blueprints / Agent-Builder-Visual / CloudPivot-unversioned；p119 无本地路径）",
+            "en": "175 archive CI coverage: 166 with CI / 8 pending or historical (AI-Center / Comic-ai-manju-studio / Comic-minimax-h3 / Skills-standard / Blueprints / Agent-Builder-Visual / CloudPivot-unversioned; p119 has no local path)"
           },
           {
-            "zh": "保护覆盖提升",
-            "en": "Protection coverage up"
+            "zh": "CI 覆盖收敛",
+            "en": "Coverage converging"
           }
         ],
         [
           "3.4",
           {
-            "zh": "workflow 治理：顶层 373 个 workflow 去重 / 合并",
-            "en": "Workflow cleanup: dedupe / merge 373 top-level workflows"
+            "zh": "本地 188 仓：177 有 workflow（530 文件）；活跃 166 仓中 158 有 CI / 8 无 CI（491 文件）",
+            "en": "Local 188 repos: 177 carry workflows (530 files); 166 active repos: 158 with CI / 8 without (491 files)"
           },
           {
-            "zh": "维护面收敛",
-            "en": "Maintenance surface shrinks"
+            "zh": "底账可核",
+            "en": "Auditable"
           }
         ]
       ],
       "accept": {
-        "zh": "CI 覆盖 116/116；绿率 ≥90%；保护覆盖 ≥30%",
-        "en": "CI coverage 116/116; green rate ≥90%; protection ≥30%"
+        "zh": "CI 覆盖继续收敛；Gitea runner 队列空闲后 HUB CI 复跑绿",
+        "en": "CI coverage keeps converging; HUB CI reruns green once the Gitea runner frees up"
       }
     },
     {
       "tag": "阶段 4",
-      "dur": "并行",
+      "dur": "已完成",
       "flex": 2,
       "color": "#64748b",
       "name": {
-        "zh": "档案与命名治理 —— 收缩整理",
-        "en": "Archive & Naming Governance — tidy up"
+        "zh": "数据与文档治理 —— 三件套对齐实况",
+        "en": "Data & Docs — three artifacts aligned to reality"
       },
       "nodes": [
         [
           "4.1",
           {
-            "zh": "REPO_SITES 孤儿条目清理（Cente / Intelligent-Education-Platform 2 条）",
-            "en": "Remove 2 orphan REPO_SITES entries (Cente / Intelligent-Education-Platform)"
+            "zh": "docs/YYC3-APP-HUB.html 导航全部页面（总览/分类/标准化/模板/CI-CD/部署/计划/Ops/标签/资产）对齐 12-30 实况",
+            "en": "docs/YYC3-APP-HUB.html all nav pages (Home/Categories/Std/Templates/CI-CD/Deploy/Plan/Ops/Tags/Assets) aligned to 12-30 reality"
           },
           {
-            "zh": "域名总览 155 → 153 条",
-            "en": "Domain overview 155 → 153"
+            "zh": "门户即实况",
+            "en": "Portal reflects reality"
           }
         ],
         [
           "4.2",
           {
-            "zh": "ARCHIVE 10 候选逐个过会 → gh repo archive",
-            "en": "Review 10 ARCHIVE candidates → gh repo archive"
+            "zh": "docs/YYC3-项目域名总览.md v1.0.5：154 映射 / 146 唯一域（top 69 / fun 47 / vip 37 / cn 1）",
+            "en": "docs/YYC3-项目域名总览.md v1.0.5: 154 mappings / 146 unique domains (top 69 / fun 47 / vip 37 / cn 1)"
           },
           {
-            "zh": "维护面收缩",
-            "en": "Maintenance surface shrinks"
+            "zh": "域名台账同步",
+            "en": "Domain ledger synced"
           }
         ],
         [
           "4.3",
           {
-            "zh": "域名总览刷新：147 唯一域名 · 4 主域（top 71 / fun 46 / vip 37 / cn 1）",
-            "en": "Refresh domain overview: 147 unique domains · 4 zones (top 71 / fun 46 / vip 37 / cn 1)"
+            "zh": "README v1.5.0 图标可视化架构 + AGENTS 计数（188 仓 / 138 嵌套 / Gitea 181 / GitHub 178 / repo-map 163）",
+            "en": "README v1.5.0 icon-visual architecture + AGENTS counts (188 repos / 138 nested / Gitea 181 / GitHub 178 / repo-map 163)"
           },
           {
-            "zh": "文档与实况同步",
-            "en": "Docs match reality"
+            "zh": "入口文档同步",
+            "en": "Entry docs synced"
           }
         ],
         [
           "4.4",
           {
-            "zh": "命名漂移 5 处收口（2026-12-25 完成：目录改名对齐 origin）",
-            "en": "Close 5 name drifts (done 2026-12-25: dirs renamed to match origin)"
+            "zh": "分类目录 docs/ 记录同步（apps/infra/docs/ 对齐记录）；台账健康 H-01–H-13 失败项 0",
+            "en": "Classification-dir docs/ record synced (apps/infra/docs/ alignment log); ledger health H-01-H-13 failures 0"
           },
           {
-            "zh": "目录 = 远程名",
-            "en": "Dir = remote name"
+            "zh": "记录可追溯",
+            "en": "Traceable"
           }
         ]
       ],
       "accept": {
-        "zh": "命名漂移 0 · 域名总览与 HUB 一致",
-        "en": "Name drift 0; domain overview matches HUB"
+        "zh": "三件套同源同数；域名清单与 REPO_SITES 全量一致",
+        "en": "Three artifacts share one source and counts; domain list matches REPO_SITES"
       }
     },
     {
@@ -13103,47 +13308,47 @@
       "flex": 4.5,
       "color": "#22c55e",
       "name": {
-        "zh": "智能常态化 —— 周任务 + 数据回流",
-        "en": "Steady State — weekly job + data back-flow"
+        "zh": "智能常态化 —— 定时巡检 + 数据回流",
+        "en": "Steady State — scheduled inspection + data back-flow"
       },
       "nodes": [
         [
           "5.1",
           {
-            "zh": "com.yyc3.align-audit 周任务：每周六 09:30 全量对齐审计 + 按日留档 align-report-YYYYMMDD.json",
-            "en": "com.yyc3.align-audit weekly job: every Sat 09:30 full alignment audit + dated baseline archive"
+            "zh": "NAS mirror-main 每 10 分钟 ff-only；心跳 launchd com.yyc3.mirror-heartbeat；最近巡检 checked=163 / failed=0",
+            "en": "NAS mirror-main ff-only every 10 minutes; heartbeat launchd com.yyc3.mirror-heartbeat; latest run checked=163 / failed=0"
           },
           {
-            "zh": "健康趋势可视",
-            "en": "Health trend visible"
+            "zh": "镜像自动跟随",
+            "en": "Mirror follows automatically"
           }
         ],
         [
           "5.2",
           {
-            "zh": "每周 HUB 数据回流（hub-refresh）并提交",
-            "en": "Weekly HUB data back-flow (hub-refresh) committed"
+            "zh": "gitea-branch-protect.py --verify 列入周检；178/178 合规",
+            "en": "gitea-branch-protect.py --verify in weekly checks; 178/178 compliant"
           },
           {
-            "zh": "HUB 滞后 ≤7 天",
-            "en": "HUB lag ≤7 days"
+            "zh": "保护不漂移",
+            "en": "Protection stays intact"
           }
         ],
         [
           "5.3",
           {
-            "zh": "归档提案自动化（>180 天无 push 自动开 Issue）",
-            "en": "Auto archive proposals (>180d no push opens an issue)"
+            "zh": "每周脏仓清零与归档提案（37 脏 / ≥5 11）；Renovate 试点 9 仓每日 04:30",
+            "en": "Weekly dirty cleanup and archive proposals (37 dirty / 11 with >=5); Renovate pilot 9 repos daily 04:30"
           },
           {
-            "zh": "生命周期无人值守",
-            "en": "Unattended lifecycle"
+            "zh": "维护面无膨胀",
+            "en": "Maintenance surface controlled"
           }
         ]
       ],
       "accept": {
-        "zh": "人工巡检投入 → 0；HUB 数据滞后 ≤7 天",
-        "en": "Zero manual inspection; HUB lag ≤7 days"
+        "zh": "人工巡检投入收敛；HUB 数据滞后 ≤7 天",
+        "en": "Manual inspection effort converges; HUB lag <=7 days"
       }
     }
   ],
@@ -13157,16 +13362,16 @@
       "en": "<b>Cascading red PRs</b> → 10 per batch + 48h window + one-click revert"
     },
     {
-      "zh": "<b>squash 合并后本地空补丁</b> → git cherry 判定 + reset 需确认",
-      "en": "<b>Empty patches after squash merge</b> → confirm with git cherry + reset requires approval"
+      "zh": "<b>squash 合并后本地空补丁</b> → git cherry 判定 + reset 需确认；分叉收口一律 merge commit",
+      "en": "<b>Empty patches after squash merge</b> → git cherry check + reset needs approval; divergence closure always uses merge commits"
     },
     {
-      "zh": "<b>归档误伤</b> → 提案制不直归档，双确认",
-      "en": "<b>Wrongful archive</b> → proposal-only, double confirmation"
+      "zh": "<b>归档误伤</b> → 提案制不直归档，双确认；GitHub 已删/归档仓不再 Gitea 新建",
+      "en": "<b>Wrongful archive</b> → proposal-only, double confirmation; GitHub-deleted/archived repos never recreated on Gitea"
     },
     {
-      "zh": "<b>巡检 PAT 权限过大</b> → 细粒度 token（contents:read + issues:write），季度轮换",
-      "en": "<b>Over-scoped PAT</b> → fine-grained token (contents:read + issues:write), quarterly rotation"
+      "zh": "<b>巡检 PAT 权限过大</b> → 细粒度 token（只读 + issue:write 最小化），季度轮换；管理员令牌只经环境/凭据文件读取",
+      "en": "<b>Over-scoped PAT</b> → fine-grained token (read-only + minimal issue:write), quarterly rotation; admin tokens read only from env/credentials file"
     }
   ],
   "indicators": [
@@ -13296,7 +13501,7 @@
           ${stages}
           <div class="std-h2">${t('metricsLabel')}</div>
           <div class="verdict-card">
-            <div class="verdict-title">${t('northLabel')}：${t('northNow')} 56.6 → ${t('northTarget')} 85</div>
+            <div class="verdict-title">${t('northLabel')}：${t('northNow')}</div>
             <div class="verdict-body">${escHtml(t('northFormula'))}</div>
           </div>
           <ul class="gov-list">${indList}</ul>
@@ -13313,13 +13518,13 @@
       /* ══════════════════════════════════════════════════
        Six-Domain Assets — 六域资产实况（PKG / APP / SKL / HUB / MCP / PLG）
        台账主源：YYC3-Package-Ops/docs/YYC3-六域资产-实况明细.md v1.3.3（2026-12-09 落款）
-       2026-12-28 审核对齐：底册 190 仓 + 139 深层嵌套（REPOS-INVENTORY 14:45）；
+       2026-12-30 审核对齐：底册 188 仓 + 138 深层嵌套（REPOS-INVENTORY 15:12）；
        npm 锚定 VERSION_ANCHOR.yaml 唯一名 39（@yyc3/* 34 · @yyc3-deepstack/* 4 · yyc3-cli 1）
        ══════════════════════════════════════════════════ */
       const STD_ASSETS_URLS = {
-        ledgerHtml: 'YYC3-Package-Ops/docs/YYC3-六域资产-实况明细.html',
-        ledgerMd: 'YYC3-Package-Ops/docs/YYC3-六域资产-实况明细.md',
-        snapshotHtml: 'registry/audits/PROJECT-AUDIT-20261126/YYC3-六域资产实况明细-20261126.html',
+        ledgerHtml: '../YYC3-Package-Ops/docs/YYC3-六域资产-实况明细.html',
+        ledgerMd: '../YYC3-Package-Ops/docs/YYC3-六域资产-实况明细.md',
+        snapshotHtml: '../registry/audits/PROJECT-AUDIT-20261126/YYC3-六域资产实况明细-20261126.html',
       };
       const STD_ASSETS = {
         domains: [
@@ -13394,14 +13599,14 @@
           {
             k: { zh: '仓数口径', en: 'Repo scope' },
             color: '#22d3ee',
-            zh: '台账扫描时点 2026-11-26：131 仓（旧 personal/ 分区路径）→ 2026-12-28 重组后底册 190 仓 + 139 深层嵌套随父仓管理（REPOS-INVENTORY 2026-12-28 14:45）；六域条目随仓迁移，条目内容不变、仅路径前缀变。',
-            en: 'Ledger scanned 2026-11-26: 131 repos (legacy personal/ paths) → post-restructure inventory 2026-12-28: 190 repos + 139 deeply-nested ones (REPOS-INVENTORY 14:45); six-domain entries migrated with their repos — content unchanged, path prefixes renewed.',
+            zh: '台账扫描时点 2026-11-26：131 仓（旧 personal/ 分区路径）→ 2026-12-30 底册 188 仓 + 138 深层嵌套随父仓管理（REPOS-INVENTORY 2026-12-30 15:12）；六域条目随仓迁移，条目内容不变、仅路径前缀变。',
+            en: 'Ledger scanned 2026-11-26: 131 repos (legacy personal/ paths) → 2026-12-30 inventory: 188 repos + 138 deeply-nested ones (REPOS-INVENTORY 15:12); six-domain entries migrated with their repos — content unchanged, path prefixes renewed.',
           },
           {
             k: { zh: 'HUB 对齐', en: 'HUB alignment' },
             color: '#a78bfa',
-            zh: '本中心 175 项目档案与 REPO_PATH 已随重组对齐新目录体系（apps/ 按场景分区）；2026-12-28 新建仓（Deckbeat / Edu-AI-Question / Official-Website / Cube-AI-Family-API-Console 等）已登记路径，档案卡待下轮审计补全。',
-            en: 'The 175 HUB archives and REPO_PATH are aligned with the new directory system (apps/ by scenario); repos created 2026-12-28 (Deckbeat / Edu-AI-Question / Official-Website / Cube-AI-Family-API-Console) have paths registered, archive cards pending the next audit round.',
+            zh: '本中心 175 项目档案（146 条评分）与 REPO_PATH 已随重组对齐新目录体系（apps/ 按场景分区）；2026-12-28 新建仓（Deckbeat / Edu-AI-Question / Official-Website / Cube-AI-Family-API-Console 等）已登记路径与远程；2026-12-30 三方口径（本地 188 / Gitea 181 / GitHub 178 / repo-map 163）已同步。',
+            en: 'The 175 HUB archives (146 scored) and REPO_PATH are aligned with the new directory system (apps/ by scenario); repos created 2026-12-28 (Deckbeat / Edu-AI-Question / Official-Website / Cube-AI-Family-API-Console) have paths and remotes registered; 2026-12-30 counts (local 188 / Gitea 181 / GitHub 178 / repo-map 163) are synced.',
           },
           {
             k: { zh: '真值源', en: 'Source of truth' },
@@ -13427,7 +13632,7 @@
           { t: '11-26~28', sub: { zh: '治理战役 · npm 30 包次 · PR 100+ · 唯一名 53+', en: 'Governance campaign · 30 npm publishes · 100+ PRs · 53+ names' } },
           { t: '12-05', sub: { zh: '续推收官 · medical / web-ui 首发 · 台账 html 生成', en: 'Follow-up round · medical / web-ui debuts · ledger HTML generated' } },
           { t: '12-09~12', sub: { zh: '闭环战报落档 · md v1.3.3 · D1-D10 定案', en: 'Closure report · md v1.3.3 · D1-D10 verdicts' } },
-          { t: '12-28', sub: { zh: '重组对齐 · 190+139 底册 · 本页入 HUB', en: 'Restructure alignment · 190+139 inventory · this page lands in HUB' } },
+          { t: '12-30', sub: { zh: '协同对齐 · 188 仓 + 138 嵌套 · Gitea 181 / GitHub 178 / repo-map 163', en: 'Collab alignment · 188 repos + 138 nested · Gitea 181 / GitHub 178 / repo-map 163' } },
         ],
       };
       function renderStdAssets() {

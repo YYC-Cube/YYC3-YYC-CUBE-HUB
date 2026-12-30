@@ -3,7 +3,7 @@ file: CHANGELOG.md
 title: YYC³ Cube Hub 变更日志
 description: YYC³ Cube Hub 版本与文档架构变更日志 — 代码、数据、文档、HTML 门户与域名总览的变更记录
 author: YYC³ Team <admin@0379.email>
-version: v1.3.0
+version: v1.3.1
 created: 2026-12-25
 updated: 2026-12-30
 status: active
@@ -23,6 +23,14 @@ complexity: basic
 > **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
 
 ---
+
+## [1.3.1] · 2026-12-30 · 导航全页对齐三方实况（188 / 181 / 178 / 163）
+
+- `YYC3-APP-HUB.html` 同步 `docs/` 权威副本：导航全部页面（总览 / 分类 / 标准化 / 模板 / CI-CD / 部署 / 计划 / Ops / 标签 / 六域资产）按 2026-12-30 三方实况刷新：
+  - 本地 188 仓 + 138 深嵌套；Gitea 181 仓（178 活跃 + 3 归档）；GitHub 178 仓（166 活跃 + 12 归档）；`repo-map.tsv` 163 条映射（巡检 0 失败）；分支保护 178/178；CI 覆盖 166/175 档案；
+  - `STD_TEMPLATES` 对齐实际 6 个模板/共享仓（NextJS / Electron / Package / Blueprints / Music-Player-APP + YanYuCloudCube/.github）；`PROJECT_TAGS` CI 列按本地扫描刷新（166 有 CI / 9 待补或历史）；`STD_PLAN` 六阶段按 12-30 基线重写；六域资产对齐 188 仓 + 138 深嵌套；
+  - 修正 `README.md` 中 Gitea 源仓名（`YYC3-YYC-CUBE-HUB`）。
+- `YYC3-项目域名总览.md` 同步 v1.0.5（154 条映射 / 146 唯一域复核无增删）；版本徽章 v1.3.1。
 
 ## [1.3.0] · 2026-12-30 · 门户对齐实况（175 档案 / 146 评分）
 
