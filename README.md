@@ -50,10 +50,10 @@
 
 ## 项目介绍
 
-**YYC³ Cube Hub**（GitHub 仓名 `YYC3-YYC-CUBE-HUB`；Gitea 源仓名 `YYC-CUBE-HUB`）是双组织（[YYC-Cube](https://github.com/YYC-Cube) / [YanYuCloudCube](https://github.com/YanYuCloudCube)）全部开源仓库的**自动清点看板**与**项目全景门户**：
+**YYC³ Cube Hub**（Gitea 源仓与 GitHub 镜像仓同名 `YYC3-YYC-CUBE-HUB`）是双组织（[YYC-Cube](https://github.com/YYC-Cube) / [YanYuCloudCube](https://github.com/YanYuCloudCube)）全部开源仓库的**自动清点看板**与**项目全景门户**：
 
 - **数据底座**：基于 GitHub REST API 清点全部仓库（stars / forks / 语言 / 最近推送 / Pages 状态 / 归档状态），落盘 `data/repos.json`，每次清点检测新增 / 移除 / 归档 / 取消归档，并生成自动仓库总览（数据刷新走 Gitea 分支 + PR）；
-- **全景门户**：提供单文件自包含的 [`YYC3-APP-HUB.html`](YYC3-APP-HUB.html)（175 份项目档案 · 146 项五维评分 · 154 条域名映射 · 自动化运维蓝图）；
+- **全景门户**：提供单文件自包含的 [`YYC3-APP-HUB.html`](YYC3-APP-HUB.html)（175 份项目档案 · 146 项五维评分 · 154 条域名映射；导航全部页面按 2026-12-30 三方实况对齐：本地 188 仓 + 138 深嵌套 · Gitea 181 · GitHub 178 · repo-map 163）；
 - **域名资产**：[`YYC3-项目域名总览.md`](YYC3-项目域名总览.md) 与 HUB 的 `REPO_SITES` 保持一致（154 条映射 / 146 唯一域名 / 4 主域：`yyc3.top` 69 · `yyc3.fun` 47 · `yyc3.vip` 37 · `yyc3.cn` 1）；
 - **工程保障**：Python 标准库零依赖、SSRF 白名单、16 项单元测试（覆盖率 97%）、GitHub Actions CI 与每周定时清点。
 
@@ -103,7 +103,7 @@ yyc3 yyc3-cube repo-inventory github-api dashboard python automation data-founda
 |---|---|---|
 | [![CI](https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-YYC-CUBE-HUB/ci.yml?style=flat-square&label=CI)](https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB/actions/workflows/ci.yml) | 持续集成：单元测试 + 编译检查 | [ci.yml](.github/workflows/ci.yml) |
 | [![repo-inventory](https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-YYC-CUBE-HUB/inventory.yml?style=flat-square&label=repo-inventory)](https://github.com/YYC-Cube/YYC3-YYC-CUBE-HUB/actions/workflows/inventory.yml) | 仓库清点校验（手动 dispatch · 只读 --check） | [inventory.yml](.github/workflows/inventory.yml) |
-| ![Version](https://img.shields.io/badge/version-v1.3.0-blue?style=flat-square) | 文档/仓库版本 | [CHANGELOG.md](docs/CHANGELOG.md) |
+| ![Version](https://img.shields.io/badge/version-v1.3.1-blue?style=flat-square) | 文档/仓库版本 | [CHANGELOG.md](docs/CHANGELOG.md) |
 | [![License](https://img.shields.io/github/license/YYC-Cube/YYC3-YYC-CUBE-HUB?style=flat-square)](LICENSE) | 开源许可证（MIT） | [LICENSE](LICENSE) |
 | ![Coverage](https://img.shields.io/badge/coverage-97%25-brightgreen?style=flat-square) | `inventory.py` 行覆盖率（`trace --missing` 实测 207 行） | [测试与覆盖率](docs/development.md#4-测试与覆盖率) |
 | ![Docs](https://img.shields.io/badge/docs-100%25%20complete-brightgreen?style=flat-square) | 文档架构完善度（架构/开发/数据/运维/参考/归档/日志） | [文档导航](#文档导航) |

@@ -3,7 +3,7 @@ file: YYC3-项目域名总览.md
 title: YYC³ 项目域名总览（2026-12-30 复核）
 description: 基于 YYC3-APP-HUB.html 的 REPO_SITES 映射导出的全部项目域名总览（154 条 / 146 唯一域）
 author: YYC³ Team <admin@0379.email>
-version: v1.0.4
+version: v1.0.5
 created: 2026-12-24
 updated: 2026-12-30
 status: active
@@ -14,7 +14,7 @@ audience: developers,managers,operations
 complexity: basic
 ---
 
-# YYC³ 项目域名总览（2026-12-24）
+# YYC³ 项目域名总览（2026-12-30 复核）
 
 > **_YYC³_**（YanYuCloudCube™ · 注册商标）
 > _言启象限 | 语枢未来_
@@ -26,8 +26,9 @@ complexity: basic
 
 - **数据来源**：`/Users/yanyu/YYC-Cube/docs/YYC3-APP-HUB.html` 的 `REPO_SITES` 映射（docs/ 权威副本；原根路径已随 2026-12-30 根清理移 `_archive/residue/`）。
 - **统计口径**：按 `REPO_SITES` 条目逐条导出（同一域名映射多个项目时保留多条）。
-- **生成日期**：2026-12-24。
+- **生成日期**：2026-12-24；**复核日期**：2026-12-30。
 - **更新记录**：
+  - 2026-12-30（v1.0.5）——导航页三方实况对齐复核：APP-HUB 导航全部页面按本地 188 仓 + 138 深嵌套、Gitea 181 仓（178 活跃 + 3 归档）、GitHub 178 仓（166 活跃 + 12 归档）、repo-map 163 条映射刷新；`REPO_SITES` 复核仍 **154 条映射 / 146 唯一域**（top 69 / fun 47 / vip 37 / cn 1，无增删）。
   - 2026-12-30（v1.0.4）——HUB 移除 3 个已删仓（YanYuCloud / YanYuCloudCube / YYC3-Claude-Code）历史 GUIDE 档案：**178→175 档案 / 149→146 评分**（排名分母 /146 同步重算）；域名映射复核仍 **154 条 / 146 唯一域**。
   - 2026-12-30（v1.0.3）——协同仓对齐续：`YYC3-AI-Family-API-Matrix` 空仓占位清理、`personal/` 与 `ops/` 归档 `_archive/retired/`、Gitea 3 仓改名对齐、GitHub only legacy 3 仓归档、MH3/OpenHarmony 镜像补录；`REPO_SITES` 复核仍 **154 条 / 146 唯一域**（无增删）。
   - 2026-12-30（v1.0.2）——来源路径随根清理改指 `docs/YYC3-APP-HUB.html`；复核 `REPO_SITES` 仍 **154 条映射 / 146 唯一域**（无增删）；同步说明：`YanYuCloud` / `YanYuCloudCube` / `YYC3-Claude-Code` 已删（Gitea 同名仓已清），GitHub 归档仓本地副本已移 `_archive/cold/`（域名登记保留为历史档案）。
@@ -244,6 +245,7 @@ complexity: basic
 
 - 2026-12-28 起清单与 HUB `REPO_SITES` 保持全量同步：原 2 条孤儿条目（`YYC3-Customer-Care-Cente` / `YYC3-Intelligent-Education-Platform`，在 HUB 指南条目中无对应 `titleEn` 记录）已随 HUB 侧清理同步移除（HUB 落地计划 4.1）。
 - `YYC3-Deckbeat`（`deckbeat.yyc3.fun` · `apps/media/YYC3-Deckbeat`）为 2026-12-28 新建仓：域名映射按仓内 `public/CNAME` 实证先行登记，HUB 项目档案卡待下轮审计补全。
+- 2026-12-30 复核：`YYC3-APPS`（`hub.yyc3.vip`）已无本地目录，映射按 HUB 历史档案保留；Gitea 侧空占位 `YYC3-APPS-HUB` 已清理（不影响本清单条目）。同日三方口径：本地 188 仓 + 138 深嵌套 / Gitea 181 仓 / GitHub 178 仓 / repo-map 163 条映射；本清单条目无增删。
 - 本清单仅导出 HUB `REPO_SITES` 中已登记的域名映射；未登记域名、待上线项目与暂缓项目请结合 HUB 的未部署/待处理清单与各仓 `public/CNAME` 核对。
 
 ---
